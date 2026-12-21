@@ -1,0 +1,1102 @@
+{
+  "H1.Z10": {
+    "BoostResidual": {
+      "file": "models/H1.Z10_BoostResidual.joblib",
+      "sha256": "d0650e385dbd001cb5b6788268455a1759827520b4d2e1e3cebf4b806c53afd2"
+    },
+    "RidgeResidual": {
+      "file": "models/H1.Z10_RidgeResidual.joblib",
+      "sha256": "93ae23d4a6f26acb16ba4955da8c831707562301188b7a89705b63e9b7a16e72"
+    },
+    "donors": [
+      "H1.Z18",
+      "H2.T.Z34",
+      "H2.Z64",
+      "H2.Z65",
+      "H1.Z14",
+      "H1.Z13",
+      "H3.Z71",
+      "H2.Z68",
+      "H1.Z12",
+      "H3.Z46"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 4613.714872455578
+  },
+  "H1.Z11": {
+    "BoostResidual": {
+      "file": "models/H1.Z11_BoostResidual.joblib",
+      "sha256": "8fdacb6c2d118d05da93d48626fb0af33cb4d42cd06ba033ef6f332b327a4e91"
+    },
+    "RidgeResidual": {
+      "file": "models/H1.Z11_RidgeResidual.joblib",
+      "sha256": "4e1fc5dc281a348c2bba8301c975556f32fea3b559228d0dc32de4ab841b26e4"
+    },
+    "donors": [
+      "H1.Z12",
+      "H2.Z63",
+      "H1.Z14",
+      "H1.Z22",
+      "H1.Z13",
+      "H2.T.Z32",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.Z36",
+      "H2.Z35"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 10770,
+    "scale_w": 5407.697806126941
+  },
+  "H1.Z12": {
+    "BoostResidual": {
+      "file": "models/H1.Z12_BoostResidual.joblib",
+      "sha256": "be192c5da94c181d8ee72b09c0b513b6d5b33b08f6af7a14a366a651fcef3724"
+    },
+    "RidgeResidual": {
+      "file": "models/H1.Z12_RidgeResidual.joblib",
+      "sha256": "b18a796a4dd60ed20b6de0aa1b226d9464c3f2f395b30a721ed9875b03102a07"
+    },
+    "donors": [
+      "H1.Z11",
+      "H2.Z63",
+      "H1.Z14",
+      "H1.Z13",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.Z61",
+      "H2.T.Z32",
+      "H1.Z22",
+      "H2.T.Z34"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 11025,
+    "scale_w": 5281.189970662424
+  },
+  "H1.Z13": {
+    "BoostResidual": {
+      "file": "models/H1.Z13_BoostResidual.joblib",
+      "sha256": "b8829072acfe43a578af547c50332b57220a9d87cd8caef4d0b70a43cb8d2701"
+    },
+    "RidgeResidual": {
+      "file": "models/H1.Z13_RidgeResidual.joblib",
+      "sha256": "00f7e767441bd1eea249a658bd5dcf15861d65c73cc37cca2c677768b5d5504d"
+    },
+    "donors": [
+      "H1.Z14",
+      "H1.Z21",
+      "H1.Z19",
+      "H1.Z25",
+      "H1.Z24",
+      "H1.Z12",
+      "H1.Z11",
+      "H1.Z18",
+      "H1.Z10",
+      "H2.Z63"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 11106.108302205133
+  },
+  "H1.Z14": {
+    "BoostResidual": {
+      "file": "models/H1.Z14_BoostResidual.joblib",
+      "sha256": "a52c495c39c4019b6b1a50bddc6426faea70743e0811ea0e21e9a607f9296830"
+    },
+    "RidgeResidual": {
+      "file": "models/H1.Z14_RidgeResidual.joblib",
+      "sha256": "af05600553e70ecdfdf205ce9fc0aeb1d8288be6b73578ec164f2ad27b5e9519"
+    },
+    "donors": [
+      "H1.Z13",
+      "H1.Z21",
+      "H1.Z19",
+      "H1.Z12",
+      "H1.Z25",
+      "H1.Z24",
+      "H1.Z11",
+      "H1.Z18",
+      "H1.Z10",
+      "H2.Z63"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 10493.986894573953
+  },
+  "H1.Z16": {
+    "BoostResidual": {
+      "file": "models/H1.Z16_BoostResidual.joblib",
+      "sha256": "7cd20e562902a66306d970ad8a592f254435464cd5e2405ab6543e8ab29fdea2"
+    },
+    "RidgeResidual": {
+      "file": "models/H1.Z16_RidgeResidual.joblib",
+      "sha256": "190af9cfccc4229c021ffdbe318f0be83fdf8ae46909f285ebd65388fb859bed"
+    },
+    "donors": [
+      "H2.Z36",
+      "H2.Z35",
+      "H2.Z62",
+      "H1.Z11",
+      "H1.Z12",
+      "H1.Z20",
+      "H3.Z48",
+      "H2.Z63",
+      "H2.Z69",
+      "H1.Z19"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 10260,
+    "scale_w": 1004.6358865816344
+  },
+  "H1.Z18": {
+    "BoostResidual": {
+      "file": "models/H1.Z18_BoostResidual.joblib",
+      "sha256": "711a9fdcf2fa988a3f7d2da75106fddc1b90ee9318ee2b84202cf9cc2a736ab1"
+    },
+    "RidgeResidual": {
+      "file": "models/H1.Z18_RidgeResidual.joblib",
+      "sha256": "272be542f3c3c629f96f2ee11b8d924354543517cea5a0e39321ef719ef0381a"
+    },
+    "donors": [
+      "H1.Z21",
+      "H1.Z14",
+      "H1.Z13",
+      "H1.Z10",
+      "H1.Z22",
+      "H2.T.Z34",
+      "H2.Z65",
+      "H2.Z64",
+      "H1.Z19",
+      "H2.Z63"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 1709.0119087267726
+  },
+  "H1.Z19": {
+    "BoostResidual": {
+      "file": "models/H1.Z19_BoostResidual.joblib",
+      "sha256": "b72706ae1171f39db0f348861c9eba23fa3f45e2e6e1eb5c0cc8f37bc71d6d44"
+    },
+    "RidgeResidual": {
+      "file": "models/H1.Z19_RidgeResidual.joblib",
+      "sha256": "b655c0758fa8fd710c067447a7f89f2d1a8e203a6d8b39f9c0762614955806da"
+    },
+    "donors": [
+      "H1.Z14",
+      "H1.Z13",
+      "H1.Z21",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.Z69",
+      "H1.Z11",
+      "H1.Z18",
+      "H2.Z61",
+      "H3.Z71"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 4488.072008158434
+  },
+  "H1.Z20": {
+    "BoostResidual": {
+      "file": "models/H1.Z20_BoostResidual.joblib",
+      "sha256": "d35a2748f3a3ea640c370b123802674facd9dc9406d3810aa81df49e027ab51d"
+    },
+    "RidgeResidual": {
+      "file": "models/H1.Z20_RidgeResidual.joblib",
+      "sha256": "755b9a5e9adade982f211c08905643ee692e63b06c3b3d61489fa400d0ed03e6"
+    },
+    "donors": [
+      "H2.Z69",
+      "H2.Z70",
+      "H2.Z61",
+      "H3.Z45",
+      "H1.Z23",
+      "H3.Z41",
+      "H2.T.Z33",
+      "H3.Z40",
+      "H1.Z12",
+      "H2.Z36"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 61789.68943061992
+  },
+  "H1.Z21": {
+    "BoostResidual": {
+      "file": "models/H1.Z21_BoostResidual.joblib",
+      "sha256": "9af9e61f5cbc670766da16f4e0dc68254f1f82f49f872c4e88665f09e8f821ef"
+    },
+    "RidgeResidual": {
+      "file": "models/H1.Z21_RidgeResidual.joblib",
+      "sha256": "583c6ac309737cbac9208c0648814ac6d8e661d738f6e7a4c496a41c81c51dc9"
+    },
+    "donors": [
+      "H1.Z25",
+      "H1.Z24",
+      "H1.Z23",
+      "H1.Z13",
+      "H1.Z14",
+      "H1.Z18",
+      "H1.Z19",
+      "H2.Z68",
+      "H1.Z22",
+      "H2.Z63"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 10515,
+    "scale_w": 376.24652463874685
+  },
+  "H1.Z22": {
+    "BoostResidual": {
+      "file": "models/H1.Z22_BoostResidual.joblib",
+      "sha256": "7e1c154ff18f103ef8837669a14fafd1748896b586205d8278e92956a5e29da1"
+    },
+    "RidgeResidual": {
+      "file": "models/H1.Z22_RidgeResidual.joblib",
+      "sha256": "026e8e12fc95d24d63061e0ad7dd7591f12dba5393895bdb1153d63935c794b7"
+    },
+    "donors": [
+      "H2.Z65",
+      "H2.T.Z34",
+      "H2.Z64",
+      "H2.Z63",
+      "H1.Z25",
+      "H1.Z24",
+      "H2.T.Z32",
+      "H1.Z11",
+      "H1.Z12",
+      "H2.Z36"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 10260,
+    "scale_w": 351.7187871634635
+  },
+  "H1.Z23": {
+    "BoostResidual": {
+      "file": "models/H1.Z23_BoostResidual.joblib",
+      "sha256": "23fe5669ec948f7b008df27ecbf48f626f6e82768d01c4081b6441d54161e026"
+    },
+    "RidgeResidual": {
+      "file": "models/H1.Z23_RidgeResidual.joblib",
+      "sha256": "fc535dfcff64c122959a67e698653d63aa24103f651fa32fa208059f86cd5a2f"
+    },
+    "donors": [
+      "H2.Z36",
+      "H2.Z35",
+      "H1.Z21",
+      "H2.Z63",
+      "H2.Z68",
+      "H2.Z61",
+      "H1.Z20",
+      "H2.Z64",
+      "H2.Z65",
+      "H3.Z41"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 2914.0329351637333
+  },
+  "H1.Z24": {
+    "BoostResidual": {
+      "file": "models/H1.Z24_BoostResidual.joblib",
+      "sha256": "49d2603431b677ebcab83399862fe2cecac29c0f9b04a75d9c6199a59b588853"
+    },
+    "RidgeResidual": {
+      "file": "models/H1.Z24_RidgeResidual.joblib",
+      "sha256": "06c9fa1a67a908c80efac74cdd799fc625fad9b6eda8e33be067044b709fc2cd"
+    },
+    "donors": [
+      "H1.Z25",
+      "H1.Z21",
+      "H1.Z22",
+      "H1.Z13",
+      "H1.Z14",
+      "H2.Z64",
+      "H2.Z65",
+      "H2.T.Z34",
+      "H1.Z11",
+      "H1.Z12"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 11535,
+    "scale_w": 4362.706679208139
+  },
+  "H1.Z25": {
+    "BoostResidual": {
+      "file": "models/H1.Z25_BoostResidual.joblib",
+      "sha256": "50c8a4b44c6972e5915f52e8b8a26ed7c2708ef0d1acea6b86a1823c542bf01d"
+    },
+    "RidgeResidual": {
+      "file": "models/H1.Z25_RidgeResidual.joblib",
+      "sha256": "283db289a1797f646073d0ca99ee1197596ebe931da7cbc3ac09b16d829f761c"
+    },
+    "donors": [
+      "H1.Z24",
+      "H1.Z21",
+      "H1.Z22",
+      "H1.Z13",
+      "H1.Z14",
+      "H2.Z64",
+      "H2.Z65",
+      "H2.T.Z34",
+      "H1.Z11",
+      "H1.Z12"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 11535,
+    "scale_w": 4184.873116842743
+  },
+  "H2.T.Z30": {
+    "BoostResidual": {
+      "file": "models/H2.T.Z30_BoostResidual.joblib",
+      "sha256": "a46b724803ecdffe041d42535cb201ac444008cd60ce2b0f4cfd489a42413681"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.T.Z30_RidgeResidual.joblib",
+      "sha256": "31d798b69685d9079e7f1fd54667c7d8b873fea32c8c22a9cc06b40089c7a5c8"
+    },
+    "donors": [
+      "H4.Z50",
+      "H4.Z51",
+      "H2.Z36",
+      "H2.Z35",
+      "H2.T.Z32",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.T.Z34",
+      "H3.Z71",
+      "H1.Z19"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 14578.254180148713
+  },
+  "H2.T.Z31": {
+    "BoostResidual": {
+      "file": "models/H2.T.Z31_BoostResidual.joblib",
+      "sha256": "a1ef4169963455651eaf78e327b3bbb93bbe572027b79ad33bb95fd455225e02"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.T.Z31_RidgeResidual.joblib",
+      "sha256": "729e389939e67595bb0ec006645a03c4f57a3a2e34c2b3d2025a6012059f90a4"
+    },
+    "donors": [
+      "H2.Z36",
+      "H2.Z35",
+      "H3.Z45",
+      "H2.Z68",
+      "H1.Z20",
+      "H1.Z11",
+      "H1.Z12",
+      "H3.Z42",
+      "H1.Z23",
+      "H1.Z14"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 8010.321336885078
+  },
+  "H2.T.Z32": {
+    "BoostResidual": {
+      "file": "models/H2.T.Z32_BoostResidual.joblib",
+      "sha256": "ed88c6d6658234ad8d84a1b610c94541406617dcce548221758b2c8c4fa77db7"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.T.Z32_RidgeResidual.joblib",
+      "sha256": "2ddc7098a121a4e215c3e9b6120e92d8aecd9a64f84968476d9765269de7321f"
+    },
+    "donors": [
+      "H2.Z64",
+      "H2.Z65",
+      "H2.T.Z34",
+      "H2.Z63",
+      "H1.Z22",
+      "H2.Z36",
+      "H2.Z35",
+      "H2.Z61",
+      "H1.Z11",
+      "H1.Z12"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 5304.97943808826
+  },
+  "H2.T.Z33": {
+    "BoostResidual": {
+      "file": "models/H2.T.Z33_BoostResidual.joblib",
+      "sha256": "ec375d7dd18d75953cb671f859d294882f3c7a8f0a6eb35a12bb04e38c5ce109"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.T.Z33_RidgeResidual.joblib",
+      "sha256": "792874f3ff1f31e809515df4dd12e30d5e40e9cc10aab82f3cfd63dde1601d04"
+    },
+    "donors": [
+      "H2.Z35",
+      "H2.Z36",
+      "H3.Z42",
+      "H3.Z48",
+      "H2.Z70",
+      "H3.Z40",
+      "H2.Z69",
+      "H3.Z41",
+      "H1.Z20",
+      "H2.Z61"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 36108.924180473194
+  },
+  "H2.T.Z34": {
+    "BoostResidual": {
+      "file": "models/H2.T.Z34_BoostResidual.joblib",
+      "sha256": "95135a4cffbccca33d01135783cc1cb6790e5aaf5b153e09ee8506e844dae64d"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.T.Z34_RidgeResidual.joblib",
+      "sha256": "db8dc2ec1af46cc4e59ec6d548e436f760f806038ccafdc9375217baa449624b"
+    },
+    "donors": [
+      "H2.Z65",
+      "H2.Z64",
+      "H2.Z36",
+      "H2.Z35",
+      "H1.Z22",
+      "H2.T.Z32",
+      "H3.Z71",
+      "H2.Z63",
+      "H2.Z61",
+      "H1.Z12"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 86251.59068468321
+  },
+  "H2.Z35": {
+    "BoostResidual": {
+      "file": "models/H2.Z35_BoostResidual.joblib",
+      "sha256": "1894f05f5460e427cf6cfee447ffd457eda6cfb1a133179042a86a2f5e6b9090"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.Z35_RidgeResidual.joblib",
+      "sha256": "d0de13645e1f875f98d24bad60b82580ee108da2fea557b26fc0099b895de58f"
+    },
+    "donors": [
+      "H2.Z36",
+      "H2.T.Z33",
+      "H2.T.Z34",
+      "H2.Z65",
+      "H2.Z64",
+      "H3.Z45",
+      "H2.Z63",
+      "H2.Z61",
+      "H1.Z23",
+      "H4.Z51"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 71226.36983898688
+  },
+  "H2.Z36": {
+    "BoostResidual": {
+      "file": "models/H2.Z36_BoostResidual.joblib",
+      "sha256": "f7efd2ffd52dd24a5953a9be7c04fbd5747255b97d1886126b58fc870eb3fbe4"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.Z36_RidgeResidual.joblib",
+      "sha256": "8d44acef1dec026f9707a052c7d4f57b38f382adec6eb6415ef21116d5fbe04d"
+    },
+    "donors": [
+      "H2.Z35",
+      "H2.T.Z34",
+      "H2.T.Z33",
+      "H2.Z65",
+      "H2.Z64",
+      "H3.Z45",
+      "H2.Z63",
+      "H2.Z61",
+      "H1.Z23",
+      "H4.Z51"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 70857.92901072491
+  },
+  "H2.Z61": {
+    "BoostResidual": {
+      "file": "models/H2.Z61_BoostResidual.joblib",
+      "sha256": "5c580057d83c05790f1a3e001733785902692af089e71b44a10cb54a1897f841"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.Z61_RidgeResidual.joblib",
+      "sha256": "2460b3e9d8b38f391b45a37454cd11b75be05465572dc14cfb71ddacba17cd35"
+    },
+    "donors": [
+      "H2.Z69",
+      "H2.Z36",
+      "H2.Z35",
+      "H2.Z70",
+      "H1.Z20",
+      "H3.Z45",
+      "H2.T.Z32",
+      "H2.Z65",
+      "H2.Z64",
+      "H3.Z41"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 13047.778886467853
+  },
+  "H2.Z62": {
+    "BoostResidual": {
+      "file": "models/H2.Z62_BoostResidual.joblib",
+      "sha256": "1bd0e8ebbc49ef5879a79a36d69adf39785ddeea1820ace5324793df780a5d3c"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.Z62_RidgeResidual.joblib",
+      "sha256": "3c573d63c036749f1c0b11c3af08d0f0fa4e29faf85762d46d4554eac8cec7fb"
+    },
+    "donors": [
+      "H1.Z16",
+      "H3.Z48",
+      "H2.Z69",
+      "H4.Z51",
+      "H2.Z68",
+      "H3.Z45",
+      "H2.Z70",
+      "H3.Z41",
+      "H3.Z46",
+      "H2.Z61"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 14.759176679393972
+  },
+  "H2.Z63": {
+    "BoostResidual": {
+      "file": "models/H2.Z63_BoostResidual.joblib",
+      "sha256": "ccb5a94f2975e455281edc00585dbe4fb61e9526f9b0b4794bed16ee6389732c"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.Z63_RidgeResidual.joblib",
+      "sha256": "0e5d35c78576b3a2ec285b3585562fcdfc1608b6ccc545ceca5d0de1373c1723"
+    },
+    "donors": [
+      "H2.Z36",
+      "H2.Z35",
+      "H2.Z65",
+      "H1.Z22",
+      "H2.Z64",
+      "H1.Z11",
+      "H2.T.Z34",
+      "H1.Z12",
+      "H1.Z23",
+      "H2.T.Z32"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 17114.009141302082
+  },
+  "H2.Z64": {
+    "BoostResidual": {
+      "file": "models/H2.Z64_BoostResidual.joblib",
+      "sha256": "48d0cbdd33e61768a3d9838350e31dca21af3c85b142c87ea9bd2b8d6e2d87df"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.Z64_RidgeResidual.joblib",
+      "sha256": "c84ad366b056845d8cd9cefedc31e4b3530415f8a603333d562bafbfeacf64c7"
+    },
+    "donors": [
+      "H2.Z65",
+      "H2.T.Z34",
+      "H2.Z36",
+      "H2.Z35",
+      "H2.T.Z32",
+      "H3.Z71",
+      "H1.Z22",
+      "H2.Z63",
+      "H2.Z61",
+      "H1.Z12"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 16207.202299057808
+  },
+  "H2.Z65": {
+    "BoostResidual": {
+      "file": "models/H2.Z65_BoostResidual.joblib",
+      "sha256": "e890521cada901419d59bdf719c04539f3bba7449287cf0db9c98807bf46f17d"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.Z65_RidgeResidual.joblib",
+      "sha256": "c9e5857e135249293386b3ac331f52f2921fe237e9214f9d8cec00e19b8fcb5b"
+    },
+    "donors": [
+      "H2.Z64",
+      "H2.T.Z34",
+      "H2.Z36",
+      "H2.Z35",
+      "H2.T.Z32",
+      "H3.Z71",
+      "H1.Z22",
+      "H2.Z63",
+      "H2.Z61",
+      "H1.Z12"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 16642.73750654061
+  },
+  "H2.Z66": {
+    "BoostResidual": {
+      "file": "models/H2.Z66_BoostResidual.joblib",
+      "sha256": "07769a4722edfed7bd57498525effc17299cab023486b9d7f4954e22d4f2d8db"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.Z66_RidgeResidual.joblib",
+      "sha256": "2719505ba1f522fb93d111014af1b89dfde8aeb584f928687558c871ab6b53aa"
+    },
+    "donors": [
+      "H2.Z67",
+      "H2.Z36",
+      "H2.Z35",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.T.Z34",
+      "H1.Z22",
+      "H3.Z71",
+      "H2.T.Z32",
+      "H2.Z61"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 10260,
+    "scale_w": 4115.387915741651
+  },
+  "H2.Z67": {
+    "BoostResidual": {
+      "file": "models/H2.Z67_BoostResidual.joblib",
+      "sha256": "725d1b1316ccba0778900e292522fb83f93f7ac015685f33bf30915146088465"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.Z67_RidgeResidual.joblib",
+      "sha256": "ab00adaf72957c4b9f118b8aa092dfd67f5de1003bc5471adf714f4beeb2348d"
+    },
+    "donors": [
+      "H2.Z66",
+      "H2.T.Z34",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.Z63",
+      "H2.T.Z32",
+      "H1.Z12",
+      "H1.Z11",
+      "H3.Z43",
+      "H1.Z14"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 10260,
+    "scale_w": 4046.651110629903
+  },
+  "H2.Z68": {
+    "BoostResidual": {
+      "file": "models/H2.Z68_BoostResidual.joblib",
+      "sha256": "8088fa827f11ce8bad145c0f58cf50740d0a381dafc7894cffa0f751d4e22a1f"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.Z68_RidgeResidual.joblib",
+      "sha256": "d2c31df0057d0f431ab416805db9ba840b049451b9f9e51e0a407931aa064645"
+    },
+    "donors": [
+      "H3.Z45",
+      "H1.Z23",
+      "H3.Z42",
+      "H4.Z51",
+      "H1.Z21",
+      "H2.Z69",
+      "H1.Z10",
+      "H2.Z35",
+      "H2.Z36",
+      "H2.Z63"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 2856.821223719417
+  },
+  "H2.Z69": {
+    "BoostResidual": {
+      "file": "models/H2.Z69_BoostResidual.joblib",
+      "sha256": "1adeb921f600fb7590afd6f50c4589a2bc38945c43d9ea47bfe21aba024c452e"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.Z69_RidgeResidual.joblib",
+      "sha256": "12f3e8dc3febc8d5eb99305b7ae0cc1314153a0868cb45e5f879edcf2f11efad"
+    },
+    "donors": [
+      "H2.Z70",
+      "H2.Z61",
+      "H3.Z45",
+      "H1.Z20",
+      "H3.Z41",
+      "H3.Z43",
+      "H3.Z46",
+      "H3.Z40",
+      "H1.Z12",
+      "H1.Z11"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 1906.031845958242
+  },
+  "H2.Z70": {
+    "BoostResidual": {
+      "file": "models/H2.Z70_BoostResidual.joblib",
+      "sha256": "2a6e748f6fcc6084112c460fe57dbf4eca833a25a219cbbd13a1edb00b012d9a"
+    },
+    "RidgeResidual": {
+      "file": "models/H2.Z70_RidgeResidual.joblib",
+      "sha256": "f62f7466b7a7ed5788c1bbe4f238ca2084a940d522c787edde6f0568132970da"
+    },
+    "donors": [
+      "H2.Z69",
+      "H2.Z61",
+      "H1.Z20",
+      "H3.Z45",
+      "H3.Z40",
+      "H3.Z41",
+      "H3.Z46",
+      "H3.Z43",
+      "H2.T.Z33",
+      "H1.Z12"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 1885.5992533804265
+  },
+  "H3.Z40": {
+    "BoostResidual": {
+      "file": "models/H3.Z40_BoostResidual.joblib",
+      "sha256": "d2a2ab5cf9e35390093344fd6ea3bb58d7915316b4f42a560ef834dee2536cb6"
+    },
+    "RidgeResidual": {
+      "file": "models/H3.Z40_RidgeResidual.joblib",
+      "sha256": "7e2e09e419bb7acb6db3afa2eb56672b4d9466159ae06e4fe3dd58fe0f23a433"
+    },
+    "donors": [
+      "H3.Z46",
+      "H3.Z71",
+      "H2.Z70",
+      "H3.Z41",
+      "H2.Z69",
+      "H2.Z61",
+      "H2.T.Z33",
+      "H3.Z43",
+      "H1.Z20",
+      "H3.Z42"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 8637.08186712085
+  },
+  "H3.Z41": {
+    "BoostResidual": {
+      "file": "models/H3.Z41_BoostResidual.joblib",
+      "sha256": "5c2f0ebc878db2637b37aeb02a3555c86d6cd45d68c2743e25729173a59eadc6"
+    },
+    "RidgeResidual": {
+      "file": "models/H3.Z41_RidgeResidual.joblib",
+      "sha256": "bf6ff9fc21dc23104324cb4ae8ae261f59762686325db40eb337832011e27688"
+    },
+    "donors": [
+      "H2.Z69",
+      "H2.Z70",
+      "H3.Z40",
+      "H2.Z61",
+      "H3.Z46",
+      "H1.Z20",
+      "H2.T.Z33",
+      "H3.Z45",
+      "H3.Z43",
+      "H1.Z23"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 4495.679992572906
+  },
+  "H3.Z42": {
+    "BoostResidual": {
+      "file": "models/H3.Z42_BoostResidual.joblib",
+      "sha256": "d902e5d67fa58ce830e729aebbb497cbd697528e64e32adeb740468a47a91c29"
+    },
+    "RidgeResidual": {
+      "file": "models/H3.Z42_RidgeResidual.joblib",
+      "sha256": "a6033af7165db27c68f454f2dd6207459451e571d68099c00564684e7ffa0e1e"
+    },
+    "donors": [
+      "H2.T.Z33",
+      "H2.Z68",
+      "H2.Z63",
+      "H3.Z40",
+      "H1.Z22",
+      "H3.Z41",
+      "H2.T.Z31",
+      "H3.Z71",
+      "H2.T.Z34",
+      "H2.Z70"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 11613.251430003442
+  },
+  "H3.Z43": {
+    "BoostResidual": {
+      "file": "models/H3.Z43_BoostResidual.joblib",
+      "sha256": "1e227e03aceff165455438e18819a9a5d951c30326580ea7d0945a2917ab0566"
+    },
+    "RidgeResidual": {
+      "file": "models/H3.Z43_RidgeResidual.joblib",
+      "sha256": "b722236b8e7c47b3519327514f6e632277060ae1a4a64a58e7ce4bd8d8da686a"
+    },
+    "donors": [
+      "H2.Z70",
+      "H2.Z69",
+      "H2.Z61",
+      "H3.Z46",
+      "H3.Z40",
+      "H3.Z44",
+      "H1.Z20",
+      "H3.Z41",
+      "H2.Z63",
+      "H2.Z64"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 4310.5862299284245
+  },
+  "H3.Z44": {
+    "BoostResidual": {
+      "file": "models/H3.Z44_BoostResidual.joblib",
+      "sha256": "fdcddd0b1aecfdafe9be258166793736de0c54ab4da2ed3fa500d85aa67d7ee4"
+    },
+    "RidgeResidual": {
+      "file": "models/H3.Z44_RidgeResidual.joblib",
+      "sha256": "d5428ea3e432ab0372397f6e59ffdd0ac5a577c975fae231a610fb6386eb0ac5"
+    },
+    "donors": [
+      "H3.Z43",
+      "H3.Z40",
+      "H3.Z46",
+      "H2.Z61",
+      "H1.Z23",
+      "H2.Z70",
+      "H2.T.Z32",
+      "H3.Z71",
+      "H2.Z69",
+      "H1.Z20"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 1941.6682342795048
+  },
+  "H3.Z45": {
+    "BoostResidual": {
+      "file": "models/H3.Z45_BoostResidual.joblib",
+      "sha256": "085240afe71f48f3de846bd965911b256997c096d948ad2dbd91466fb7347a42"
+    },
+    "RidgeResidual": {
+      "file": "models/H3.Z45_RidgeResidual.joblib",
+      "sha256": "ae26022a3ea1183b07c9d9c917825045b3e3586d4a49700f22a679d5a8b5bd06"
+    },
+    "donors": [
+      "H2.Z36",
+      "H2.Z35",
+      "H2.Z69",
+      "H2.Z70",
+      "H2.Z68",
+      "H2.Z61",
+      "H1.Z20",
+      "H1.Z11",
+      "H1.Z12",
+      "H3.Z41"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 2135.7776574415807
+  },
+  "H3.Z46": {
+    "BoostResidual": {
+      "file": "models/H3.Z46_BoostResidual.joblib",
+      "sha256": "ae3427a45b80776afae62f1b2f5001fa88a10bf1bd69476bb3a2c2cfd04c9f53"
+    },
+    "RidgeResidual": {
+      "file": "models/H3.Z46_RidgeResidual.joblib",
+      "sha256": "ad91599d82b74cea6b2cd16a28e76623508612e2c44a2bef8ce19b39ddbb441d"
+    },
+    "donors": [
+      "H3.Z40",
+      "H3.Z71",
+      "H2.Z70",
+      "H2.Z69",
+      "H3.Z43",
+      "H3.Z41",
+      "H2.Z61",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.T.Z34"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 5943.297446347317
+  },
+  "H3.Z47": {
+    "BoostResidual": {
+      "file": "models/H3.Z47_BoostResidual.joblib",
+      "sha256": "a2d66d78a611dde82d0e78994ebbd2e5f5b8f54d252a73f8d0b07cf081b101fa"
+    },
+    "RidgeResidual": {
+      "file": "models/H3.Z47_RidgeResidual.joblib",
+      "sha256": "86d2bb1d7c3b671311bd7d122b30c1b4466e93ecd29d9c6802d9590b7e7f7718"
+    },
+    "donors": [
+      "H3.Z49",
+      "H3.Z48",
+      "H2.T.Z32",
+      "H2.T.Z31",
+      "H2.Z36",
+      "H2.Z35",
+      "H2.Z63",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.T.Z34"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 4060.6307581027004
+  },
+  "H3.Z48": {
+    "BoostResidual": {
+      "file": "models/H3.Z48_BoostResidual.joblib",
+      "sha256": "838289c5aa1cde6e141f79316e5ff07675d1517ef0404541e4825a076d9f3caa"
+    },
+    "RidgeResidual": {
+      "file": "models/H3.Z48_RidgeResidual.joblib",
+      "sha256": "305b5111c67b488178db36b63a0464bb494ee953a4aed80075d77507e3090dc7"
+    },
+    "donors": [
+      "H2.T.Z33",
+      "H2.Z69",
+      "H3.Z49",
+      "H2.Z61",
+      "H2.Z70",
+      "H1.Z16",
+      "H2.Z63",
+      "H2.Z68",
+      "H3.Z45",
+      "H3.Z47"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 2610,
+    "scale_w": 8869.807588561114
+  },
+  "H3.Z49": {
+    "BoostResidual": {
+      "file": "models/H3.Z49_BoostResidual.joblib",
+      "sha256": "465da681175edde1e787af3191c6cd5ba4f140118a31d9da60e689b250e83b9a"
+    },
+    "RidgeResidual": {
+      "file": "models/H3.Z49_RidgeResidual.joblib",
+      "sha256": "8763e5be2d93015274f4cdf5c65121f638105ae43a0ab0b53b593c9ba8bd1979"
+    },
+    "donors": [
+      "H3.Z47",
+      "H3.Z48",
+      "H2.Z35",
+      "H2.Z36",
+      "H2.T.Z31",
+      "H1.Z20",
+      "H1.Z23",
+      "H2.Z70",
+      "H2.Z61",
+      "H2.Z69"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 407.63482702746563
+  },
+  "H3.Z71": {
+    "BoostResidual": {
+      "file": "models/H3.Z71_BoostResidual.joblib",
+      "sha256": "c091daefc867fba71081d7c94da9753ab8967dac8ed3fe569af6509e979eb13f"
+    },
+    "RidgeResidual": {
+      "file": "models/H3.Z71_RidgeResidual.joblib",
+      "sha256": "cd8d1daa49f71c7634177489a7aa22f75e0f95630eff7be87497cc3d88e5a5ee"
+    },
+    "donors": [
+      "H3.Z46",
+      "H2.Z65",
+      "H2.Z64",
+      "H3.Z40",
+      "H2.T.Z34",
+      "H2.Z63",
+      "H2.T.Z32",
+      "H1.Z22",
+      "H1.Z10",
+      "H2.Z36"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 7617.229718834782
+  },
+  "H4.Z50": {
+    "BoostResidual": {
+      "file": "models/H4.Z50_BoostResidual.joblib",
+      "sha256": "4dd8a915a7900f0883d6745e9b6e4739d3b3631ac70ee2982f119f512dbcb1ed"
+    },
+    "RidgeResidual": {
+      "file": "models/H4.Z50_RidgeResidual.joblib",
+      "sha256": "71c8a9b1fcd19cfdda055b43cd574594e0df2a9b262db785243621c99998cba9"
+    },
+    "donors": [
+      "H2.T.Z30",
+      "H2.Z36",
+      "H2.Z35",
+      "H4.Z51",
+      "H2.T.Z32",
+      "H1.Z19",
+      "H1.Z10",
+      "H3.Z48",
+      "H1.Z23",
+      "H2.Z65"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 3340.183518640862
+  },
+  "H4.Z51": {
+    "BoostResidual": {
+      "file": "models/H4.Z51_BoostResidual.joblib",
+      "sha256": "36729092e89759b3cb153314ec3b054070d51b1d271591f673476e5a2c1ebab8"
+    },
+    "RidgeResidual": {
+      "file": "models/H4.Z51_RidgeResidual.joblib",
+      "sha256": "74de4aad11da8f873e2a5d138fd2041502f227d554b0c4780af03be9e3243921"
+    },
+    "donors": [
+      "H2.T.Z30",
+      "H2.Z36",
+      "H2.Z35",
+      "H4.Z50",
+      "H2.Z68",
+      "H3.Z45",
+      "H2.Z69",
+      "H1.Z22",
+      "H2.Z63",
+      "H1.Z23"
+    ],
+    "fallback_reason": "",
+    "fit_examples": 12000,
+    "scale_w": 3900.737995343869
+  }
+}

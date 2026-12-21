@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="460" viewBox="0 0 980 460" role="img">
+<rect width="980" height="460" fill="#ffffff"/>
+<style>text { font-family: Inter, DejaVu Sans, Arial, sans-serif; fill: #1f2937; } .title { font-size: 16px; font-weight: 700; } .sub { font-size: 11.5px; fill: #4b5563; } .axis { font-size: 11px; fill: #374151; } .small { font-size: 10px; fill: #4b5563; } .panel { font-size: 12.5px; font-weight: 600; fill: #111827; } .foot { font-size: 10px; fill: #6b7280; }</style>
+<text x="28" y="30" class="title">Phân bố đợt thiếu tự nhiên Q03 (71 kênh) và chi phí suy luận Q4 theo phương pháp (T22)</text>
+<text x="28" y="48" class="sub">Trái: 136.514 đợt thực tế trên toàn lịch sử (103.239 đợt = 75,63% có ≥1 kênh khác hợp lệ suốt đợt) · Phải: 4.460 ca Q4 × 3 mức (469.062 ô–kịch bản/phương pháp)</text>
+<text x="268.5" y="80" text-anchor="middle" class="panel">A. Tỷ lệ đợt Q03 có kênh khác hợp lệ suốt đợt (%)</text>
+<rect x="66" y="90" width="405" height="250" fill="#f9fafb" stroke="#e5e7eb"/>
+<line x1="66" y1="340.0" x2="471" y2="340.0" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="58" y="343.5" text-anchor="end" class="small">0%</text>
+<line x1="66" y1="277.5" x2="471" y2="277.5" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="58" y="281.0" text-anchor="end" class="small">25%</text>
+<line x1="66" y1="215.0" x2="471" y2="215.0" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="58" y="218.5" text-anchor="end" class="small">50%</text>
+<line x1="66" y1="152.5" x2="471" y2="152.5" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="58" y="156.0" text-anchor="end" class="small">75%</text>
+<line x1="66" y1="90.0" x2="471" y2="90.0" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="58" y="93.5" text-anchor="end" class="small">100%</text>
+<text x="18" y="215.0" text-anchor="middle" class="axis" transform="rotate(-90 18 215.0)">Tỷ lệ có kênh liên tục (%)</text>
+<rect x="85.5" y="151.5" width="42" height="188.5" fill="#198071"/>
+<text x="106.5" y="146.5" text-anchor="middle" class="small">75,4%</text>
+<text x="106.5" y="355" text-anchor="middle" class="small">&lt;1 giờ</text>
+<text x="106.5" y="367" text-anchor="middle" class="foot">(1–3 ô)</text>
+<text x="106.5" y="380" text-anchor="middle" class="foot">n=132.718</text>
+<rect x="166.5" y="126.2" width="42" height="213.8" fill="#198071"/>
+<text x="187.5" y="121.2" text-anchor="middle" class="small">85,5%</text>
+<text x="187.5" y="355" text-anchor="middle" class="small">1–&lt;6 giờ</text>
+<text x="187.5" y="367" text-anchor="middle" class="foot">(4–23 ô)</text>
+<text x="187.5" y="380" text-anchor="middle" class="foot">n=2.683</text>
+<rect x="247.5" y="113.1" width="42" height="226.9" fill="#198071"/>
+<text x="268.5" y="108.1" text-anchor="middle" class="small">90,8%</text>
+<text x="268.5" y="355" text-anchor="middle" class="small">6–&lt;24 giờ</text>
+<text x="268.5" y="367" text-anchor="middle" class="foot">(24–95 ô)</text>
+<text x="268.5" y="380" text-anchor="middle" class="foot">n=715</text>
+<rect x="328.5" y="111.1" width="42" height="228.9" fill="#198071"/>
+<text x="349.5" y="106.1" text-anchor="middle" class="small">91,5%</text>
+<text x="349.5" y="355" text-anchor="middle" class="small">24–&lt;72 giờ</text>
+<text x="349.5" y="367" text-anchor="middle" class="foot">(96–287 ô)</text>
+<text x="349.5" y="380" text-anchor="middle" class="foot">n=142</text>
+<rect x="409.5" y="267.7" width="42" height="72.3" fill="#198071"/>
+<text x="430.5" y="262.7" text-anchor="middle" class="small">28,9%</text>
+<text x="430.5" y="355" text-anchor="middle" class="small">≥72 giờ</text>
+<text x="430.5" y="367" text-anchor="middle" class="foot">(≥288 ô)</text>
+<text x="430.5" y="380" text-anchor="middle" class="foot">n=256</text>
+<text x="752.5" y="80" text-anchor="middle" class="panel">B. Thời gian chạy cô lập Q4 (s) &amp; RSS đỉnh thực đo</text>
+<rect x="595" y="90" width="355" height="250" fill="#f9fafb" stroke="#e5e7eb"/>
+<line x1="595.0" y1="90" x2="595.0" y2="340" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="595.0" y="355" text-anchor="middle" class="small">0 s</text>
+<line x1="660.0" y1="90" x2="660.0" y2="340" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="660.0" y="355" text-anchor="middle" class="small">4 s</text>
+<line x1="725.0" y1="90" x2="725.0" y2="340" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="725.0" y="355" text-anchor="middle" class="small">8 s</text>
+<line x1="790.0" y1="90" x2="790.0" y2="340" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="790.0" y="355" text-anchor="middle" class="small">12 s</text>
+<line x1="855.0" y1="90" x2="855.0" y2="340" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="855.0" y="355" text-anchor="middle" class="small">16 s</text>
+<text x="587" y="109.6" text-anchor="end" class="small">Blend</text>
+<rect x="595" y="96.6" width="44.4" height="18.1" fill="#3b82a6"/>
+<text x="644.4" y="109.6" class="small">2,73s · 331 MiB</text>
+<text x="587" y="140.9" text-anchor="end" class="small">SeasonalAdjusted</text>
+<rect x="595" y="127.8" width="47.4" height="18.1" fill="#24826e"/>
+<text x="647.4" y="140.9" class="small">2,92s · 329 MiB</text>
+<text x="587" y="172.1" text-anchor="end" class="small">Seasonal</text>
+<rect x="595" y="159.1" width="50.0" height="18.1" fill="#5b6472"/>
+<text x="650.0" y="172.1" class="small">3,08s · 329 MiB</text>
+<text x="587" y="203.4" text-anchor="end" class="small">PCHIP</text>
+<rect x="595" y="190.3" width="56.0" height="18.1" fill="#6e52a3"/>
+<text x="656.0" y="203.4" class="small">3,44s · 329 MiB</text>
+<text x="587" y="234.6" text-anchor="end" class="small">Linear</text>
+<rect x="595" y="221.6" width="64.3" height="18.1" fill="#1f5a73"/>
+<text x="664.3" y="234.6" class="small">3,96s · 331 MiB</text>
+<text x="587" y="265.9" text-anchor="end" class="small">RidgeResidual</text>
+<rect x="595" y="252.8" width="74.3" height="18.1" fill="#b5851b"/>
+<text x="674.3" y="265.9" class="small">4,57s · 355 MiB</text>
+<text x="587" y="297.1" text-anchor="end" class="small">BoostResidual</text>
+<rect x="595" y="284.1" width="98.5" height="18.1" fill="#c95b1e"/>
+<text x="698.5" y="297.1" class="small">6,06s · 357 MiB</text>
+<text x="587" y="328.4" text-anchor="end" class="small">ExtraTrees</text>
+<rect x="595" y="315.3" width="232.1" height="18.1" fill="#b5364a"/>
+<text x="832.1" y="328.4" class="small">14,29s · 584 MiB</text>
+<text x="28" y="436" class="foot">Nguồn: q03_map_r2 (71 kênh, 11.906.542 ô T14) và t22_repro_r2 (Ryzen 7 7735HS, 1 luồng suy luận / 2 luồng fit).</text>
+<text x="28" y="450" class="foot">Lưu trữ mô hình: ExtraTrees 926,95 MiB · BoostResidual 3,56 MiB · RidgeResidual 0,07 MiB · Hồ sơ tuần dùng chung 0,98 MiB.</text>
+</svg>

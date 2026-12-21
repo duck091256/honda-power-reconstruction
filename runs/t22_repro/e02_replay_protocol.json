@@ -1,0 +1,17 @@
+{
+  "e01_manifest_sha256": "f6665aa0c0e8874df55de8672b482536a057395f476477aae21b1f34784c7006",
+  "methods": [
+    "Linear",
+    "PCHIP",
+    "SeasonalAdjusted",
+    "RidgeResidual",
+    "BoostResidual"
+  ],
+  "metric": "mean of the 15 equal-meter nMAE means",
+  "sensitivity_exclude_each": [
+    "H1.Z20",
+    "H2.Z62"
+  ],
+  "split": "test",
+  "t20_lock_sha256": "b77b04139435a0786775e1f092d5db61d6c886328841b797d16b649c91491419"
+}

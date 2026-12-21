@@ -1,0 +1,175 @@
+[
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t18_cases",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "T18 config matches v3.1",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t19_support",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "T19 config matches v3.1",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t20_training",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "T20 config matches v3.1",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t21_test_r2",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "T21 config matches v3.1",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/e01_methods_r3",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "E01 config matches v3.1",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/e02_test",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "E02 config matches v3.1",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t22_repro_r2",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "T22 config matches v3.1",
+    "status": "PASS"
+  },
+  {
+    "actual": 78,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t22_repro_r2/reproduction.json",
+    "expected": 78,
+    "name": "T22 reproduction checks all passed",
+    "status": "PASS"
+  },
+  {
+    "actual": [
+      true,
+      true
+    ],
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t22_repro_r2/reproduction.json",
+    "expected": [
+      true,
+      true
+    ],
+    "name": "T22 all within tolerance and budget",
+    "status": "PASS"
+  },
+  {
+    "actual": 0.0,
+    "evidence": "predictions_all.parquet",
+    "expected": 0.0,
+    "name": "T21 and E02 Linear predictions agree exactly",
+    "status": "PASS"
+  },
+  {
+    "actual": 3752496,
+    "evidence": "predictions_all.parquet",
+    "expected": 3752496,
+    "name": "unified predictions row count (8 methods x 3 levels x 156,354 bins)",
+    "status": "PASS"
+  },
+  {
+    "actual": 5,
+    "evidence": "q03_curated_episodes.json",
+    "expected": 5,
+    "name": "curated Q03 real episodes verified against T14 panel",
+    "status": "PASS"
+  },
+  {
+    "actual": [
+      24,
+      24,
+      24
+    ],
+    "evidence": "q03_curated_episodes.json",
+    "expected": [
+      24,
+      24,
+      24
+    ],
+    "name": "Q05 6h H1.Z11 episode matches 24/24 supported",
+    "status": "PASS"
+  },
+  {
+    "actual": [
+      24,
+      1,
+      [
+        36
+      ]
+    ],
+    "evidence": "q03_curated_episodes.json",
+    "expected": [
+      24,
+      1,
+      [
+        36
+      ]
+    ],
+    "name": "H1.Z21 6h episode matches 1/24 supported and T11 log index 36",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t23_delivery_r4/charts/nmae_by_duration_mask.svg",
+    "expected": true,
+    "name": "SVG chart valid XML nmae_by_duration_mask.svg",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t23_delivery_r4/charts/mask_effect_delta_nmae.svg",
+    "expected": true,
+    "name": "SVG chart valid XML mask_effect_delta_nmae.svg",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t23_delivery_r4/charts/sensitivity_meters_and_val_vs_q4.svg",
+    "expected": true,
+    "name": "SVG chart valid XML sensitivity_meters_and_val_vs_q4.svg",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t23_delivery_r4/charts/natural_episodes_and_costs.svg",
+    "expected": true,
+    "name": "SVG chart valid XML natural_episodes_and_costs.svg",
+    "status": "PASS"
+  },
+  {
+    "actual": null,
+    "evidence": "honda-phase3-demo.zip",
+    "expected": null,
+    "name": "ZIP CRC integrity",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "demo_smoke.log",
+    "expected": 0,
+    "name": "unpacked ZIP verify_demo.py passed",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t23_delivery_r4",
+    "expected": true,
+    "name": "T23 artifact size within 1024 MiB budget",
+    "status": "PASS"
+  }
+]

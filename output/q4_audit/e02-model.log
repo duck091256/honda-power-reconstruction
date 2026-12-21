@@ -1,0 +1,2 @@
+replay model/temporal counts {'Linear': 0, 'SeasonalAdjusted': 0, 'PCHIP': 0, 'RidgeResidual': 0, 'BoostResidual': 0} max_diff_W {'Linear': 0.0, 'SeasonalAdjusted': 0.0, 'PCHIP': 0.0, 'RidgeResidual': 5.820766091346741e-11, 'BoostResidual': 0.0} affected_case/meter Counter()
+meters 39 cases 4460 rows 469062 artifacts 11 upstream artifacts 218

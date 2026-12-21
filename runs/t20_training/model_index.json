@@ -1,0 +1,902 @@
+{
+  "H1.Z10": {
+    "donors": [
+      "H1.Z18",
+      "H2.T.Z34",
+      "H2.Z64",
+      "H2.Z65",
+      "H1.Z14",
+      "H1.Z13",
+      "H3.Z71",
+      "H2.Z68",
+      "H1.Z12",
+      "H3.Z46"
+    ],
+    "file": "models/H1.Z10.joblib",
+    "fit_examples": 12000,
+    "scale_w": 4613.714872455578,
+    "sha256": "d064381ba10ff0d4a7976fc2c4858214d273a68261b9e4deb191efcc3df2cfb3"
+  },
+  "H1.Z11": {
+    "donors": [
+      "H1.Z12",
+      "H2.Z63",
+      "H1.Z14",
+      "H1.Z22",
+      "H1.Z13",
+      "H2.T.Z32",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.Z36",
+      "H2.Z35"
+    ],
+    "file": "models/H1.Z11.joblib",
+    "fit_examples": 10770,
+    "scale_w": 5407.697806126941,
+    "sha256": "a376ac57069b391f7fa56e8115e9d68a553e8f848e37eff790b67dc089acf065"
+  },
+  "H1.Z12": {
+    "donors": [
+      "H1.Z11",
+      "H2.Z63",
+      "H1.Z14",
+      "H1.Z13",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.Z61",
+      "H2.T.Z32",
+      "H1.Z22",
+      "H2.T.Z34"
+    ],
+    "file": "models/H1.Z12.joblib",
+    "fit_examples": 11025,
+    "scale_w": 5281.189970662424,
+    "sha256": "384da9cecf049df4cd7213fa9ed18cf9b55a826230c5852ebc585e6aac6854c3"
+  },
+  "H1.Z13": {
+    "donors": [
+      "H1.Z14",
+      "H1.Z21",
+      "H1.Z19",
+      "H1.Z25",
+      "H1.Z24",
+      "H1.Z12",
+      "H1.Z11",
+      "H1.Z18",
+      "H1.Z10",
+      "H2.Z63"
+    ],
+    "file": "models/H1.Z13.joblib",
+    "fit_examples": 12000,
+    "scale_w": 11106.108302205133,
+    "sha256": "106ef62af2112468d903f8d86805dcf5d4b42ee33efc910e4174f907bdc10bf7"
+  },
+  "H1.Z14": {
+    "donors": [
+      "H1.Z13",
+      "H1.Z21",
+      "H1.Z19",
+      "H1.Z12",
+      "H1.Z25",
+      "H1.Z24",
+      "H1.Z11",
+      "H1.Z18",
+      "H1.Z10",
+      "H2.Z63"
+    ],
+    "file": "models/H1.Z14.joblib",
+    "fit_examples": 12000,
+    "scale_w": 10493.986894573953,
+    "sha256": "70b53998d88c8b01e111a90e61f84ec619b3240973072b22c646fe608f5cb95a"
+  },
+  "H1.Z15": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H1.Z16": {
+    "donors": [
+      "H2.Z36",
+      "H2.Z35",
+      "H2.Z62",
+      "H1.Z11",
+      "H1.Z12",
+      "H1.Z20",
+      "H3.Z48",
+      "H2.Z63",
+      "H2.Z69",
+      "H1.Z19"
+    ],
+    "file": "models/H1.Z16.joblib",
+    "fit_examples": 10260,
+    "scale_w": 1004.6358865816344,
+    "sha256": "9a2bc074a8119e411c195514d418ef85ad576cc97b00b804989102a6aa345127"
+  },
+  "H1.Z17": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H1.Z18": {
+    "donors": [
+      "H1.Z21",
+      "H1.Z14",
+      "H1.Z13",
+      "H1.Z10",
+      "H1.Z22",
+      "H2.T.Z34",
+      "H2.Z65",
+      "H2.Z64",
+      "H1.Z19",
+      "H2.Z63"
+    ],
+    "file": "models/H1.Z18.joblib",
+    "fit_examples": 12000,
+    "scale_w": 1709.0119087267726,
+    "sha256": "6ca20b9d551c229b7e1edc2a9f2fd242c0f63c7769ee59660bebb8cf51450770"
+  },
+  "H1.Z19": {
+    "donors": [
+      "H1.Z14",
+      "H1.Z13",
+      "H1.Z21",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.Z69",
+      "H1.Z11",
+      "H1.Z18",
+      "H2.Z61",
+      "H3.Z71"
+    ],
+    "file": "models/H1.Z19.joblib",
+    "fit_examples": 12000,
+    "scale_w": 4488.072008158434,
+    "sha256": "e78e93a009c3ac3b92e51ccd3e2d823a40ee05ca9446b12c934d02e0c622e810"
+  },
+  "H1.Z20": {
+    "donors": [
+      "H2.Z69",
+      "H2.Z70",
+      "H2.Z61",
+      "H3.Z45",
+      "H1.Z23",
+      "H3.Z41",
+      "H2.T.Z33",
+      "H3.Z40",
+      "H1.Z12",
+      "H2.Z36"
+    ],
+    "file": "models/H1.Z20.joblib",
+    "fit_examples": 12000,
+    "scale_w": 61789.68943061992,
+    "sha256": "34fee5042a168853aac5db3f633544ed9fc633ac3efad9a669a9177ec6265a90"
+  },
+  "H1.Z21": {
+    "donors": [
+      "H1.Z25",
+      "H1.Z24",
+      "H1.Z23",
+      "H1.Z13",
+      "H1.Z14",
+      "H1.Z18",
+      "H1.Z19",
+      "H2.Z68",
+      "H1.Z22",
+      "H2.Z63"
+    ],
+    "file": "models/H1.Z21.joblib",
+    "fit_examples": 10515,
+    "scale_w": 376.24652463874685,
+    "sha256": "84faa2a287583557a2c510a9fb031f76827f5e5e954f48ac99a20d6d79251f66"
+  },
+  "H1.Z22": {
+    "donors": [
+      "H2.Z65",
+      "H2.T.Z34",
+      "H2.Z64",
+      "H2.Z63",
+      "H1.Z25",
+      "H1.Z24",
+      "H2.T.Z32",
+      "H1.Z11",
+      "H1.Z12",
+      "H2.Z36"
+    ],
+    "file": "models/H1.Z22.joblib",
+    "fit_examples": 10260,
+    "scale_w": 351.7187871634635,
+    "sha256": "549610d9e91ca082ad59f745cee5f053acadaaa41edc9c4c4c78c89621485724"
+  },
+  "H1.Z23": {
+    "donors": [
+      "H2.Z36",
+      "H2.Z35",
+      "H1.Z21",
+      "H2.Z63",
+      "H2.Z68",
+      "H2.Z61",
+      "H1.Z20",
+      "H2.Z64",
+      "H2.Z65",
+      "H3.Z41"
+    ],
+    "file": "models/H1.Z23.joblib",
+    "fit_examples": 12000,
+    "scale_w": 2914.0329351637333,
+    "sha256": "fcc0ed85b3aa86fcb4ecca7dd08c40f0a166e5584b561bd4c4aeee397f54ab02"
+  },
+  "H1.Z24": {
+    "donors": [
+      "H1.Z25",
+      "H1.Z21",
+      "H1.Z22",
+      "H1.Z13",
+      "H1.Z14",
+      "H2.Z64",
+      "H2.Z65",
+      "H2.T.Z34",
+      "H1.Z11",
+      "H1.Z12"
+    ],
+    "file": "models/H1.Z24.joblib",
+    "fit_examples": 11535,
+    "scale_w": 4362.706679208139,
+    "sha256": "2527917a0da08690e2047f90e7446e3e8e20677bc5da39e53abb2d68aa1632ee"
+  },
+  "H1.Z25": {
+    "donors": [
+      "H1.Z24",
+      "H1.Z21",
+      "H1.Z22",
+      "H1.Z13",
+      "H1.Z14",
+      "H2.Z64",
+      "H2.Z65",
+      "H2.T.Z34",
+      "H1.Z11",
+      "H1.Z12"
+    ],
+    "file": "models/H1.Z25.joblib",
+    "fit_examples": 11535,
+    "scale_w": 4184.873116842743,
+    "sha256": "80bd75b6bf5c344838273cfbb2e5f5733ecfd6e20a8a410395e91575e9196070"
+  },
+  "H1.Z26": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H1.Z27": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H1.Z28": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H1.Z29": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H1.Z310": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H1.ZE20": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H2.T.Z30": {
+    "donors": [
+      "H4.Z50",
+      "H4.Z51",
+      "H2.Z36",
+      "H2.Z35",
+      "H2.T.Z32",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.T.Z34",
+      "H3.Z71",
+      "H1.Z19"
+    ],
+    "file": "models/H2.T.Z30.joblib",
+    "fit_examples": 12000,
+    "scale_w": 14578.254180148713,
+    "sha256": "5b1c0203c510481947fab75d672d4e3cd86c96739c8158bfbad8576c01e3598f"
+  },
+  "H2.T.Z31": {
+    "donors": [
+      "H2.Z36",
+      "H2.Z35",
+      "H3.Z45",
+      "H2.Z68",
+      "H1.Z20",
+      "H1.Z11",
+      "H1.Z12",
+      "H3.Z42",
+      "H1.Z23",
+      "H1.Z14"
+    ],
+    "file": "models/H2.T.Z31.joblib",
+    "fit_examples": 12000,
+    "scale_w": 8010.321336885078,
+    "sha256": "e2dc1ce9bc10205ff4ee67c66a8cb46c405ff6441ff9e5ec8b98ea208443141e"
+  },
+  "H2.T.Z32": {
+    "donors": [
+      "H2.Z64",
+      "H2.Z65",
+      "H2.T.Z34",
+      "H2.Z63",
+      "H1.Z22",
+      "H2.Z36",
+      "H2.Z35",
+      "H2.Z61",
+      "H1.Z11",
+      "H1.Z12"
+    ],
+    "file": "models/H2.T.Z32.joblib",
+    "fit_examples": 12000,
+    "scale_w": 5304.97943808826,
+    "sha256": "3bbffaec586cd5e9958fef6e2d0ac41c920c5c70d7d55fc7b624dc6c35366538"
+  },
+  "H2.T.Z33": {
+    "donors": [
+      "H2.Z35",
+      "H2.Z36",
+      "H3.Z42",
+      "H3.Z48",
+      "H2.Z70",
+      "H3.Z40",
+      "H2.Z69",
+      "H3.Z41",
+      "H1.Z20",
+      "H2.Z61"
+    ],
+    "file": "models/H2.T.Z33.joblib",
+    "fit_examples": 12000,
+    "scale_w": 36108.924180473194,
+    "sha256": "71cda57f6c1eb76e75c56d6f29ecc7a00990c146c0e3deb0eb8f2308d0e0830e"
+  },
+  "H2.T.Z34": {
+    "donors": [
+      "H2.Z65",
+      "H2.Z64",
+      "H2.Z36",
+      "H2.Z35",
+      "H1.Z22",
+      "H2.T.Z32",
+      "H3.Z71",
+      "H2.Z63",
+      "H2.Z61",
+      "H1.Z12"
+    ],
+    "file": "models/H2.T.Z34.joblib",
+    "fit_examples": 12000,
+    "scale_w": 86251.59068468321,
+    "sha256": "cfb3844ca39ad47475688f67fea9daf3d0a4997af6614ea4e5ea3437597bc816"
+  },
+  "H2.Z311": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H2.Z35": {
+    "donors": [
+      "H2.Z36",
+      "H2.T.Z33",
+      "H2.T.Z34",
+      "H2.Z65",
+      "H2.Z64",
+      "H3.Z45",
+      "H2.Z63",
+      "H2.Z61",
+      "H1.Z23",
+      "H4.Z51"
+    ],
+    "file": "models/H2.Z35.joblib",
+    "fit_examples": 12000,
+    "scale_w": 71226.36983898688,
+    "sha256": "84caa64aaed6349ca6c1bfdf876dd78633059de8d33a0b99be0cf54242b24d9c"
+  },
+  "H2.Z351": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H2.Z36": {
+    "donors": [
+      "H2.Z35",
+      "H2.T.Z34",
+      "H2.T.Z33",
+      "H2.Z65",
+      "H2.Z64",
+      "H3.Z45",
+      "H2.Z63",
+      "H2.Z61",
+      "H1.Z23",
+      "H4.Z51"
+    ],
+    "file": "models/H2.Z36.joblib",
+    "fit_examples": 12000,
+    "scale_w": 70857.92901072491,
+    "sha256": "d6acd7058ad0724d0dc7b719c2b7cee3f9be7b507bfa4d84b8b482b169ba794d"
+  },
+  "H2.Z361": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H2.Z61": {
+    "donors": [
+      "H2.Z69",
+      "H2.Z36",
+      "H2.Z35",
+      "H2.Z70",
+      "H1.Z20",
+      "H3.Z45",
+      "H2.T.Z32",
+      "H2.Z65",
+      "H2.Z64",
+      "H3.Z41"
+    ],
+    "file": "models/H2.Z61.joblib",
+    "fit_examples": 12000,
+    "scale_w": 13047.778886467853,
+    "sha256": "88eb2f151c3379e21991e74d7f4e32fce2d5df904c7a2e1483adc326959470d1"
+  },
+  "H2.Z62": {
+    "donors": [
+      "H1.Z16",
+      "H3.Z48",
+      "H2.Z69",
+      "H4.Z51",
+      "H2.Z68",
+      "H3.Z45",
+      "H2.Z70",
+      "H3.Z41",
+      "H3.Z46",
+      "H2.Z61"
+    ],
+    "file": "models/H2.Z62.joblib",
+    "fit_examples": 12000,
+    "scale_w": 14.759176679393972,
+    "sha256": "39df1213560f5a9b1fb1d62900c620afcb6121dc1e206781b49e142b9c5b0216"
+  },
+  "H2.Z63": {
+    "donors": [
+      "H2.Z36",
+      "H2.Z35",
+      "H2.Z65",
+      "H1.Z22",
+      "H2.Z64",
+      "H1.Z11",
+      "H2.T.Z34",
+      "H1.Z12",
+      "H1.Z23",
+      "H2.T.Z32"
+    ],
+    "file": "models/H2.Z63.joblib",
+    "fit_examples": 12000,
+    "scale_w": 17114.009141302082,
+    "sha256": "8c271400445956e7b120820c0ec28e2a286951a542c60702d45bd4d91d28c8c3"
+  },
+  "H2.Z64": {
+    "donors": [
+      "H2.Z65",
+      "H2.T.Z34",
+      "H2.Z36",
+      "H2.Z35",
+      "H2.T.Z32",
+      "H3.Z71",
+      "H1.Z22",
+      "H2.Z63",
+      "H2.Z61",
+      "H1.Z12"
+    ],
+    "file": "models/H2.Z64.joblib",
+    "fit_examples": 12000,
+    "scale_w": 16207.202299057808,
+    "sha256": "ccada4b4c6f56504e9d936361db4ba11b6fb846105135c6ae57a70f5697bbcc7"
+  },
+  "H2.Z65": {
+    "donors": [
+      "H2.Z64",
+      "H2.T.Z34",
+      "H2.Z36",
+      "H2.Z35",
+      "H2.T.Z32",
+      "H3.Z71",
+      "H1.Z22",
+      "H2.Z63",
+      "H2.Z61",
+      "H1.Z12"
+    ],
+    "file": "models/H2.Z65.joblib",
+    "fit_examples": 12000,
+    "scale_w": 16642.73750654061,
+    "sha256": "7ce4ab326c19a7a12f8326c5fda09db0fe1e70905d48e67c1ec471d1bf3a32f8"
+  },
+  "H2.Z66": {
+    "donors": [
+      "H2.Z67",
+      "H2.Z36",
+      "H2.Z35",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.T.Z34",
+      "H1.Z22",
+      "H3.Z71",
+      "H2.T.Z32",
+      "H2.Z61"
+    ],
+    "file": "models/H2.Z66.joblib",
+    "fit_examples": 10260,
+    "scale_w": 4115.387915741651,
+    "sha256": "24f9b83664335941a9010be729ea5f24071f1b28578e808dec63a11dbd2c0150"
+  },
+  "H2.Z67": {
+    "donors": [
+      "H2.Z66",
+      "H2.T.Z34",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.Z63",
+      "H2.T.Z32",
+      "H1.Z12",
+      "H1.Z11",
+      "H3.Z43",
+      "H1.Z14"
+    ],
+    "file": "models/H2.Z67.joblib",
+    "fit_examples": 10260,
+    "scale_w": 4046.651110629903,
+    "sha256": "9199b2252a32fbe65d6f4ef9053f353f0883d3d29925fa7b318c30193214fe7b"
+  },
+  "H2.Z68": {
+    "donors": [
+      "H3.Z45",
+      "H1.Z23",
+      "H3.Z42",
+      "H4.Z51",
+      "H1.Z21",
+      "H2.Z69",
+      "H1.Z10",
+      "H2.Z35",
+      "H2.Z36",
+      "H2.Z63"
+    ],
+    "file": "models/H2.Z68.joblib",
+    "fit_examples": 12000,
+    "scale_w": 2856.821223719417,
+    "sha256": "a3c564af791918afd0222af7ce7b7fa87aedfd64a8e8f875457eb08fc06da3c9"
+  },
+  "H2.Z69": {
+    "donors": [
+      "H2.Z70",
+      "H2.Z61",
+      "H3.Z45",
+      "H1.Z20",
+      "H3.Z41",
+      "H3.Z43",
+      "H3.Z46",
+      "H3.Z40",
+      "H1.Z12",
+      "H1.Z11"
+    ],
+    "file": "models/H2.Z69.joblib",
+    "fit_examples": 12000,
+    "scale_w": 1906.031845958242,
+    "sha256": "253d3ea48bfda509236a6dd73c368d722fb2ca9ac304e0c6086ba965e6c6de41"
+  },
+  "H2.Z70": {
+    "donors": [
+      "H2.Z69",
+      "H2.Z61",
+      "H1.Z20",
+      "H3.Z45",
+      "H3.Z40",
+      "H3.Z41",
+      "H3.Z46",
+      "H3.Z43",
+      "H2.T.Z33",
+      "H1.Z12"
+    ],
+    "file": "models/H2.Z70.joblib",
+    "fit_examples": 12000,
+    "scale_w": 1885.5992533804265,
+    "sha256": "5302b161fbf12bec1cc5b584e48f7648217b9917125f9f1a80a305e8a9247f9d"
+  },
+  "H2.ZE64": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H2.ZE65": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H2.ZE66": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H2.ZE67": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H2.ZE74": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H3.Z312": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H3.Z40": {
+    "donors": [
+      "H3.Z46",
+      "H3.Z71",
+      "H2.Z70",
+      "H3.Z41",
+      "H2.Z69",
+      "H2.Z61",
+      "H2.T.Z33",
+      "H3.Z43",
+      "H1.Z20",
+      "H3.Z42"
+    ],
+    "file": "models/H3.Z40.joblib",
+    "fit_examples": 12000,
+    "scale_w": 8637.08186712085,
+    "sha256": "b23368384ed6521b04d005f8ddce59d8117441a0cadfe81cf24fdd5e8205327e"
+  },
+  "H3.Z41": {
+    "donors": [
+      "H2.Z69",
+      "H2.Z70",
+      "H3.Z40",
+      "H2.Z61",
+      "H3.Z46",
+      "H1.Z20",
+      "H2.T.Z33",
+      "H3.Z45",
+      "H3.Z43",
+      "H1.Z23"
+    ],
+    "file": "models/H3.Z41.joblib",
+    "fit_examples": 12000,
+    "scale_w": 4495.679992572906,
+    "sha256": "ec658bfe88a763b733b3ed1517e366466636ec69108b410f76af72e2c5cbc96e"
+  },
+  "H3.Z42": {
+    "donors": [
+      "H2.T.Z33",
+      "H2.Z68",
+      "H2.Z63",
+      "H3.Z40",
+      "H1.Z22",
+      "H3.Z41",
+      "H2.T.Z31",
+      "H3.Z71",
+      "H2.T.Z34",
+      "H2.Z70"
+    ],
+    "file": "models/H3.Z42.joblib",
+    "fit_examples": 12000,
+    "scale_w": 11613.251430003442,
+    "sha256": "0b62252b16b6f5f184a50b188faf4d70f5dcb476ca3190258d37aa414219384e"
+  },
+  "H3.Z43": {
+    "donors": [
+      "H2.Z70",
+      "H2.Z69",
+      "H2.Z61",
+      "H3.Z46",
+      "H3.Z40",
+      "H3.Z44",
+      "H1.Z20",
+      "H3.Z41",
+      "H2.Z63",
+      "H2.Z64"
+    ],
+    "file": "models/H3.Z43.joblib",
+    "fit_examples": 12000,
+    "scale_w": 4310.5862299284245,
+    "sha256": "9f044e0a29ea2fb042055ed63e9fa76d3b40c654e4be9328f5ac0203d9a085bd"
+  },
+  "H3.Z44": {
+    "donors": [
+      "H3.Z43",
+      "H3.Z40",
+      "H3.Z46",
+      "H2.Z61",
+      "H1.Z23",
+      "H2.Z70",
+      "H2.T.Z32",
+      "H3.Z71",
+      "H2.Z69",
+      "H1.Z20"
+    ],
+    "file": "models/H3.Z44.joblib",
+    "fit_examples": 12000,
+    "scale_w": 1941.6682342795048,
+    "sha256": "00b3e386abde2d4b94ccdd1161cf6bbf6c894cc03ebb237914b53cbeb0a4b6ce"
+  },
+  "H3.Z45": {
+    "donors": [
+      "H2.Z36",
+      "H2.Z35",
+      "H2.Z69",
+      "H2.Z70",
+      "H2.Z68",
+      "H2.Z61",
+      "H1.Z20",
+      "H1.Z11",
+      "H1.Z12",
+      "H3.Z41"
+    ],
+    "file": "models/H3.Z45.joblib",
+    "fit_examples": 12000,
+    "scale_w": 2135.7776574415807,
+    "sha256": "642544757a6b0be9678edec48c6e04ee67050802e294f9978b80e81937d27f3a"
+  },
+  "H3.Z46": {
+    "donors": [
+      "H3.Z40",
+      "H3.Z71",
+      "H2.Z70",
+      "H2.Z69",
+      "H3.Z43",
+      "H3.Z41",
+      "H2.Z61",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.T.Z34"
+    ],
+    "file": "models/H3.Z46.joblib",
+    "fit_examples": 12000,
+    "scale_w": 5943.297446347317,
+    "sha256": "71827aa5a6fa48ebec90942f1d17acaa5a141e17d1e57ba3e8dfa9363cc8c348"
+  },
+  "H3.Z47": {
+    "donors": [
+      "H3.Z49",
+      "H3.Z48",
+      "H2.T.Z32",
+      "H2.T.Z31",
+      "H2.Z36",
+      "H2.Z35",
+      "H2.Z63",
+      "H2.Z65",
+      "H2.Z64",
+      "H2.T.Z34"
+    ],
+    "file": "models/H3.Z47.joblib",
+    "fit_examples": 12000,
+    "scale_w": 4060.6307581027004,
+    "sha256": "8e238c779e7ace53c2f0847e752c610542b78556240220f1d21bbf41f172e216"
+  },
+  "H3.Z48": {
+    "donors": [
+      "H2.T.Z33",
+      "H2.Z69",
+      "H3.Z49",
+      "H2.Z61",
+      "H2.Z70",
+      "H1.Z16",
+      "H2.Z63",
+      "H2.Z68",
+      "H3.Z45",
+      "H3.Z47"
+    ],
+    "file": "models/H3.Z48.joblib",
+    "fit_examples": 2610,
+    "scale_w": 8869.807588561114,
+    "sha256": "5bfe810a3a81534b32a79a7f30ad1d35f40e8fbcc0d4cdea5966ff1edc7b5f95"
+  },
+  "H3.Z49": {
+    "donors": [
+      "H3.Z47",
+      "H3.Z48",
+      "H2.Z35",
+      "H2.Z36",
+      "H2.T.Z31",
+      "H1.Z20",
+      "H1.Z23",
+      "H2.Z70",
+      "H2.Z61",
+      "H2.Z69"
+    ],
+    "file": "models/H3.Z49.joblib",
+    "fit_examples": 12000,
+    "scale_w": 407.63482702746563,
+    "sha256": "15e1d26454a9f544113a9281cb60042a534633f6e770b772626a7d34376440d6"
+  },
+  "H3.Z71": {
+    "donors": [
+      "H3.Z46",
+      "H2.Z65",
+      "H2.Z64",
+      "H3.Z40",
+      "H2.T.Z34",
+      "H2.Z63",
+      "H2.T.Z32",
+      "H1.Z22",
+      "H1.Z10",
+      "H2.Z36"
+    ],
+    "file": "models/H3.Z71.joblib",
+    "fit_examples": 12000,
+    "scale_w": 7617.229718834782,
+    "sha256": "677192e439ada9c2a62f4f1bef76ade1935fe71418f1fe59f781da388eec5798"
+  },
+  "H3.ZE40": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H3.ZE41": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H3.ZE43": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H3.ZE44": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H4.Z50": {
+    "donors": [
+      "H2.T.Z30",
+      "H2.Z36",
+      "H2.Z35",
+      "H4.Z51",
+      "H2.T.Z32",
+      "H1.Z19",
+      "H1.Z10",
+      "H3.Z48",
+      "H1.Z23",
+      "H2.Z65"
+    ],
+    "file": "models/H4.Z50.joblib",
+    "fit_examples": 12000,
+    "scale_w": 3340.183518640862,
+    "sha256": "f80ab0f5258afff789f4956c3f459f86e41c5c95c841c33d7a4bb300cbd74cba"
+  },
+  "H4.Z51": {
+    "donors": [
+      "H2.T.Z30",
+      "H2.Z36",
+      "H2.Z35",
+      "H4.Z50",
+      "H2.Z68",
+      "H3.Z45",
+      "H2.Z69",
+      "H1.Z22",
+      "H2.Z63",
+      "H1.Z23"
+    ],
+    "file": "models/H4.Z51.joblib",
+    "fit_examples": 12000,
+    "scale_w": 3900.737995343869,
+    "sha256": "d5c6ce83d71ed29f3b161018c35f7b73ce714995e9defc58b4140cdcb6588ed7"
+  },
+  "H4.ZE50": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "H4.ZE51": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "V.Z81": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "V.Z82": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "V.Z84": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  },
+  "V.ZE84": {
+    "fallback": "Linear",
+    "reason": "no_fit_cases"
+  }
+}

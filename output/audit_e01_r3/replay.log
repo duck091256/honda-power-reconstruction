@@ -1,0 +1,15 @@
+replay model/temporal counts {'Linear': 0, 'SeasonalAdjusted': 0, 'PCHIP': 0, 'RidgeResidual': 0, 'BoostResidual': 0} max_diff_W {'Linear': 0.0, 'SeasonalAdjusted': 0.0, 'PCHIP': 0.0, 'RidgeResidual': 7.275957614183426e-12, 'BoostResidual': 0.0} affected_case/meter Counter()
+abs_energy_kwh replay max delta 5.4569682106375694e-12
+mae_w replay max delta 2.3283064365386963e-10
+nmae replay max delta 2.2737367544323206e-13
+groups 360 comparison 24 all models 40 cases 4686 ticks 558432 scores 70290 112464 input artifacts 84 output artifacts 98
+                      nmae  paired_delta_nmae
+method                                       
+Blend             0.406090      -3.209767e-17
+BoostResidual     0.390255      -1.583489e-02
+ExtraTrees        5.815667       5.409577e+00
+Linear            0.406090       0.000000e+00
+PCHIP             0.414067       7.977348e-03
+RidgeResidual     2.434033       2.027943e+00
+Seasonal          6.050289       5.644199e+00
+SeasonalAdjusted  0.391511      -1.457858e-02

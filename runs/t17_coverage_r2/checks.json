@@ -1,0 +1,679 @@
+[
+  {
+    "actual": "f6b24157aa41c96ae9c6da73eaceaf7a98b388af1dc01533b8401abe63340a85",
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t17_coverage_r2/evaluation_config_v3.json",
+    "expected": "f6b24157aa41c96ae9c6da73eaceaf7a98b388af1dc01533b8401abe63340a85",
+    "name": "v3 config snapshot saved",
+    "status": "PASS"
+  },
+  {
+    "actual": "valid",
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t17_coverage_r2/evaluation_config_v3.json",
+    "expected": "valid",
+    "name": "v3 config valid",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "{'fit': ['2020-04-01T00:00:00Z', '2023-06-24T00:00:00Z'], 'val': ['2023-07-01T00:00:00Z', '2023-09-24T00:00:00Z'], 'test': ['2023-10-01T00:00:00Z', '2024-01-01T00:00:00Z']}",
+    "expected": true,
+    "name": "v3 splits disjoint, aligned, with >=7d buffers",
+    "status": "PASS"
+  },
+  {
+    "actual": "verified",
+    "evidence": "run_manifest.json",
+    "expected": "verified",
+    "name": "registered upstream runs verified",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q01_lock_r2/checks.json",
+    "expected": true,
+    "name": "Q01 upstream checks all PASS",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q03_map_r2/checks.json",
+    "expected": true,
+    "name": "Q03 upstream checks all PASS",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q05_delivery_r2/checks.json",
+    "expected": true,
+    "name": "Q05 upstream checks all PASS",
+    "status": "PASS"
+  },
+  {
+    "actual": [
+      "H1.Z10",
+      "H1.Z11",
+      "H1.Z12",
+      "H1.Z13",
+      "H1.Z14",
+      "H1.Z15",
+      "H1.Z16",
+      "H1.Z17",
+      "H1.Z18",
+      "H1.Z19",
+      "H1.Z20",
+      "H1.Z21",
+      "H1.Z22",
+      "H1.Z23",
+      "H1.Z24",
+      "H1.Z25",
+      "H1.Z26",
+      "H1.Z27",
+      "H1.Z28",
+      "H1.Z29",
+      "H1.Z310",
+      "H1.ZE20",
+      "H2.T.Z30",
+      "H2.T.Z31",
+      "H2.T.Z32",
+      "H2.T.Z33",
+      "H2.T.Z34",
+      "H2.Z311",
+      "H2.Z35",
+      "H2.Z351",
+      "H2.Z36",
+      "H2.Z361",
+      "H2.Z61",
+      "H2.Z62",
+      "H2.Z63",
+      "H2.Z64",
+      "H2.Z65",
+      "H2.Z66",
+      "H2.Z67",
+      "H2.Z68",
+      "H2.Z69",
+      "H2.Z70",
+      "H2.ZE64",
+      "H2.ZE65",
+      "H2.ZE66",
+      "H2.ZE67",
+      "H2.ZE74",
+      "H3.Z312",
+      "H3.Z40",
+      "H3.Z41",
+      "H3.Z42",
+      "H3.Z43",
+      "H3.Z44",
+      "H3.Z45",
+      "H3.Z46",
+      "H3.Z47",
+      "H3.Z48",
+      "H3.Z49",
+      "H3.Z71",
+      "H3.ZE40",
+      "H3.ZE41",
+      "H3.ZE43",
+      "H3.ZE44",
+      "H4.Z50",
+      "H4.Z51",
+      "H4.ZE50",
+      "H4.ZE51",
+      "V.Z81",
+      "V.Z82",
+      "V.Z84",
+      "V.ZE84"
+    ],
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full/panel",
+    "expected": [
+      "H1.Z10",
+      "H1.Z11",
+      "H1.Z12",
+      "H1.Z13",
+      "H1.Z14",
+      "H1.Z15",
+      "H1.Z16",
+      "H1.Z17",
+      "H1.Z18",
+      "H1.Z19",
+      "H1.Z20",
+      "H1.Z21",
+      "H1.Z22",
+      "H1.Z23",
+      "H1.Z24",
+      "H1.Z25",
+      "H1.Z26",
+      "H1.Z27",
+      "H1.Z28",
+      "H1.Z29",
+      "H1.Z310",
+      "H1.ZE20",
+      "H2.T.Z30",
+      "H2.T.Z31",
+      "H2.T.Z32",
+      "H2.T.Z33",
+      "H2.T.Z34",
+      "H2.Z311",
+      "H2.Z35",
+      "H2.Z351",
+      "H2.Z36",
+      "H2.Z361",
+      "H2.Z61",
+      "H2.Z62",
+      "H2.Z63",
+      "H2.Z64",
+      "H2.Z65",
+      "H2.Z66",
+      "H2.Z67",
+      "H2.Z68",
+      "H2.Z69",
+      "H2.Z70",
+      "H2.ZE64",
+      "H2.ZE65",
+      "H2.ZE66",
+      "H2.ZE67",
+      "H2.ZE74",
+      "H3.Z312",
+      "H3.Z40",
+      "H3.Z41",
+      "H3.Z42",
+      "H3.Z43",
+      "H3.Z44",
+      "H3.Z45",
+      "H3.Z46",
+      "H3.Z47",
+      "H3.Z48",
+      "H3.Z49",
+      "H3.Z71",
+      "H3.ZE40",
+      "H3.ZE41",
+      "H3.ZE43",
+      "H3.ZE44",
+      "H4.Z50",
+      "H4.Z51",
+      "H4.ZE50",
+      "H4.ZE51",
+      "V.Z81",
+      "V.Z82",
+      "V.Z84",
+      "V.ZE84"
+    ],
+    "name": "T14 panel matches T11 registered channels",
+    "status": "PASS"
+  },
+  {
+    "actual": 71,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full/panel",
+    "expected": 71,
+    "name": "T14 registered channel count",
+    "status": "PASS"
+  },
+  {
+    "actual": {
+      "cap_per_meter_per_duration": 30,
+      "gap_bins": [
+        1,
+        4,
+        24
+      ],
+      "seed": 42,
+      "test_end_utc": "2024-01-01T00:00:00Z",
+      "test_start_utc": "2023-10-01T00:00:00Z"
+    },
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full/evaluation_config.json",
+    "expected": {
+      "cap_per_meter_per_duration": 30,
+      "gap_bins": [
+        1,
+        4,
+        24
+      ],
+      "seed": 42,
+      "test_end_utc": "2024-01-01T00:00:00Z",
+      "test_start_utc": "2023-10-01T00:00:00Z"
+    },
+    "name": "T14 evaluation_config test scope matches v3",
+    "status": "PASS"
+  },
+  {
+    "actual": 11906542,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full/coverage.csv",
+    "expected": 11906542,
+    "name": "T14 coverage total grid cells",
+    "status": "PASS"
+  },
+  {
+    "actual": 4717365,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full/coverage.csv",
+    "expected": 4717365,
+    "name": "T14 coverage valid cells",
+    "status": "PASS"
+  },
+  {
+    "actual": {
+      "clock_unverified": 3148629,
+      "issue_interval": 802818,
+      "missing_minute": 270254,
+      "off_minute_grid": 2967476,
+      "valid": 4717365
+    },
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q01_lock_r2/quality_config.json",
+    "expected": {
+      "clock_unverified": 3148629,
+      "issue_interval": 802818,
+      "missing_minute": 270254,
+      "off_minute_grid": 2967476,
+      "valid": 4717365
+    },
+    "name": "Q01 lock bins_by_reason matches T14 coverage",
+    "status": "PASS"
+  },
+  {
+    "actual": 11906542,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q01_lock_r2/lock.json",
+    "expected": 11906542,
+    "name": "Q01 lock level 71 total bins",
+    "status": "PASS"
+  },
+  {
+    "actual": {
+      "episode_reasons": {
+        "rows": 138354,
+        "sha256": "20b3512de164f7b0b29cbf1bbcf9892311239038c234ca062a184fd22fef5311"
+      },
+      "episodes": {
+        "rows": 136514,
+        "sha256": "873298865ba4a8724a7551e1ebc0eb7185dbe6dcb9ecda6f19f516de811e9fa1"
+      },
+      "log_links": {
+        "rows": 126941,
+        "sha256": "c614cfac7abbf507d05e590dd6a7dea86945918e8d949c017e9449dc89f99650"
+      },
+      "support": {
+        "rows": 136514,
+        "sha256": "e0696f8cce17839a4ace7bee48b78a5f0ca076279be095bf5697b0d9b09c1bd2"
+      },
+      "timeline": {
+        "rows": 210336,
+        "sha256": "b7f3e843f2545f1ecee2f0e25e216cbf1c3e6dc4f8238adce5db475305b3a3ec"
+      }
+    },
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q03_map_r2/level_71/tables",
+    "expected": {
+      "episode_reasons": {
+        "rows": 138354,
+        "sha256": "20b3512de164f7b0b29cbf1bbcf9892311239038c234ca062a184fd22fef5311"
+      },
+      "episodes": {
+        "rows": 136514,
+        "sha256": "873298865ba4a8724a7551e1ebc0eb7185dbe6dcb9ecda6f19f516de811e9fa1"
+      },
+      "log_links": {
+        "rows": 126941,
+        "sha256": "c614cfac7abbf507d05e590dd6a7dea86945918e8d949c017e9449dc89f99650"
+      },
+      "support": {
+        "rows": 136514,
+        "sha256": "e0696f8cce17839a4ace7bee48b78a5f0ca076279be095bf5697b0d9b09c1bd2"
+      },
+      "timeline": {
+        "rows": 210336,
+        "sha256": "b7f3e843f2545f1ecee2f0e25e216cbf1c3e6dc4f8238adce5db475305b3a3ec"
+      }
+    },
+    "name": "Q03 level 71 tables match Q03 audit signature",
+    "status": "PASS"
+  },
+  {
+    "actual": 11906542,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q03_map_r2/level_71/audit.json",
+    "expected": 11906542,
+    "name": "Q03 valid plus invalid equals T14 total bins",
+    "status": "PASS"
+  },
+  {
+    "actual": {
+      "episode_reasons": {
+        "rows": 138354,
+        "sha256": "20b3512de164f7b0b29cbf1bbcf9892311239038c234ca062a184fd22fef5311"
+      },
+      "episodes": {
+        "rows": 136514,
+        "sha256": "873298865ba4a8724a7551e1ebc0eb7185dbe6dcb9ecda6f19f516de811e9fa1"
+      },
+      "log_links": {
+        "rows": 126941,
+        "sha256": "c614cfac7abbf507d05e590dd6a7dea86945918e8d949c017e9449dc89f99650"
+      },
+      "support": {
+        "rows": 136514,
+        "sha256": "e0696f8cce17839a4ace7bee48b78a5f0ca076279be095bf5697b0d9b09c1bd2"
+      },
+      "timeline": {
+        "rows": 210336,
+        "sha256": "b7f3e843f2545f1ecee2f0e25e216cbf1c3e6dc4f8238adce5db475305b3a3ec"
+      }
+    },
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q05_delivery_r2/reproduction.json",
+    "expected": {
+      "episode_reasons": {
+        "rows": 138354,
+        "sha256": "20b3512de164f7b0b29cbf1bbcf9892311239038c234ca062a184fd22fef5311"
+      },
+      "episodes": {
+        "rows": 136514,
+        "sha256": "873298865ba4a8724a7551e1ebc0eb7185dbe6dcb9ecda6f19f516de811e9fa1"
+      },
+      "log_links": {
+        "rows": 126941,
+        "sha256": "c614cfac7abbf507d05e590dd6a7dea86945918e8d949c017e9449dc89f99650"
+      },
+      "support": {
+        "rows": 136514,
+        "sha256": "e0696f8cce17839a4ace7bee48b78a5f0ca076279be095bf5697b0d9b09c1bd2"
+      },
+      "timeline": {
+        "rows": 210336,
+        "sha256": "b7f3e843f2545f1ecee2f0e25e216cbf1c3e6dc4f8238adce5db475305b3a3ec"
+      }
+    },
+    "name": "Q05 reproduction original matches Q03 signature",
+    "status": "PASS"
+  },
+  {
+    "actual": {
+      "episode_reasons": {
+        "rows": 138354,
+        "sha256": "20b3512de164f7b0b29cbf1bbcf9892311239038c234ca062a184fd22fef5311"
+      },
+      "episodes": {
+        "rows": 136514,
+        "sha256": "873298865ba4a8724a7551e1ebc0eb7185dbe6dcb9ecda6f19f516de811e9fa1"
+      },
+      "log_links": {
+        "rows": 126941,
+        "sha256": "c614cfac7abbf507d05e590dd6a7dea86945918e8d949c017e9449dc89f99650"
+      },
+      "support": {
+        "rows": 136514,
+        "sha256": "e0696f8cce17839a4ace7bee48b78a5f0ca076279be095bf5697b0d9b09c1bd2"
+      },
+      "timeline": {
+        "rows": 210336,
+        "sha256": "b7f3e843f2545f1ecee2f0e25e216cbf1c3e6dc4f8238adce5db475305b3a3ec"
+      }
+    },
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q05_delivery_r2/reproduction.json",
+    "expected": {
+      "episode_reasons": {
+        "rows": 138354,
+        "sha256": "20b3512de164f7b0b29cbf1bbcf9892311239038c234ca062a184fd22fef5311"
+      },
+      "episodes": {
+        "rows": 136514,
+        "sha256": "873298865ba4a8724a7551e1ebc0eb7185dbe6dcb9ecda6f19f516de811e9fa1"
+      },
+      "log_links": {
+        "rows": 126941,
+        "sha256": "c614cfac7abbf507d05e590dd6a7dea86945918e8d949c017e9449dc89f99650"
+      },
+      "support": {
+        "rows": 136514,
+        "sha256": "e0696f8cce17839a4ace7bee48b78a5f0ca076279be095bf5697b0d9b09c1bd2"
+      },
+      "timeline": {
+        "rows": 210336,
+        "sha256": "b7f3e843f2545f1ecee2f0e25e216cbf1c3e6dc4f8238adce5db475305b3a3ec"
+      }
+    },
+    "name": "Q05 reproduction replay matches Q03 signature",
+    "status": "PASS"
+  },
+  {
+    "actual": {
+      "episode_reasons": {
+        "rows": 138354,
+        "sha256": "20b3512de164f7b0b29cbf1bbcf9892311239038c234ca062a184fd22fef5311"
+      },
+      "episodes": {
+        "rows": 136514,
+        "sha256": "873298865ba4a8724a7551e1ebc0eb7185dbe6dcb9ecda6f19f516de811e9fa1"
+      },
+      "log_links": {
+        "rows": 126941,
+        "sha256": "c614cfac7abbf507d05e590dd6a7dea86945918e8d949c017e9449dc89f99650"
+      },
+      "support": {
+        "rows": 136514,
+        "sha256": "e0696f8cce17839a4ace7bee48b78a5f0ca076279be095bf5697b0d9b09c1bd2"
+      },
+      "timeline": {
+        "rows": 210336,
+        "sha256": "b7f3e843f2545f1ecee2f0e25e216cbf1c3e6dc4f8238adce5db475305b3a3ec"
+      }
+    },
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q05_delivery_r2/bundle/bundle_manifest.json",
+    "expected": {
+      "episode_reasons": {
+        "rows": 138354,
+        "sha256": "20b3512de164f7b0b29cbf1bbcf9892311239038c234ca062a184fd22fef5311"
+      },
+      "episodes": {
+        "rows": 136514,
+        "sha256": "873298865ba4a8724a7551e1ebc0eb7185dbe6dcb9ecda6f19f516de811e9fa1"
+      },
+      "log_links": {
+        "rows": 126941,
+        "sha256": "c614cfac7abbf507d05e590dd6a7dea86945918e8d949c017e9449dc89f99650"
+      },
+      "support": {
+        "rows": 136514,
+        "sha256": "e0696f8cce17839a4ace7bee48b78a5f0ca076279be095bf5697b0d9b09c1bd2"
+      },
+      "timeline": {
+        "rows": 210336,
+        "sha256": "b7f3e843f2545f1ecee2f0e25e216cbf1c3e6dc4f8238adce5db475305b3a3ec"
+      }
+    },
+    "name": "Q05 bundle manifest table hashes match Q03 signature",
+    "status": "PASS"
+  },
+  {
+    "actual": {
+      "episode_reasons": {
+        "rows": 138354,
+        "sha256": "20b3512de164f7b0b29cbf1bbcf9892311239038c234ca062a184fd22fef5311"
+      },
+      "episodes": {
+        "rows": 136514,
+        "sha256": "873298865ba4a8724a7551e1ebc0eb7185dbe6dcb9ecda6f19f516de811e9fa1"
+      },
+      "log_links": {
+        "rows": 126941,
+        "sha256": "c614cfac7abbf507d05e590dd6a7dea86945918e8d949c017e9449dc89f99650"
+      },
+      "support": {
+        "rows": 136514,
+        "sha256": "e0696f8cce17839a4ace7bee48b78a5f0ca076279be095bf5697b0d9b09c1bd2"
+      },
+      "timeline": {
+        "rows": 210336,
+        "sha256": "b7f3e843f2545f1ecee2f0e25e216cbf1c3e6dc4f8238adce5db475305b3a3ec"
+      }
+    },
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q05_delivery_r2/bundle/tables",
+    "expected": {
+      "episode_reasons": {
+        "rows": 138354,
+        "sha256": "20b3512de164f7b0b29cbf1bbcf9892311239038c234ca062a184fd22fef5311"
+      },
+      "episodes": {
+        "rows": 136514,
+        "sha256": "873298865ba4a8724a7551e1ebc0eb7185dbe6dcb9ecda6f19f516de811e9fa1"
+      },
+      "log_links": {
+        "rows": 126941,
+        "sha256": "c614cfac7abbf507d05e590dd6a7dea86945918e8d949c017e9449dc89f99650"
+      },
+      "support": {
+        "rows": 136514,
+        "sha256": "e0696f8cce17839a4ace7bee48b78a5f0ca076279be095bf5697b0d9b09c1bd2"
+      },
+      "timeline": {
+        "rows": 210336,
+        "sha256": "b7f3e843f2545f1ecee2f0e25e216cbf1c3e6dc4f8238adce5db475305b3a3ec"
+      }
+    },
+    "name": "Q05 bundle parquet tables match Q03 signature",
+    "status": "PASS"
+  },
+  {
+    "actual": {
+      "artifacts_sha256": {
+        "sources.json": "4a15f77366fc3c12afce5d676a5353c4b0b9c44622561535c2d516e785aa4834"
+      },
+      "manifest_sha256": "bcdd97d785af0acbfadb0f7975c5fac0898afd712914d7e84b124424a555c1f3"
+    },
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q01_lock_r2/run_manifest.json",
+    "expected": {
+      "artifacts_sha256": {
+        "sources.json": "4a15f77366fc3c12afce5d676a5353c4b0b9c44622561535c2d516e785aa4834"
+      },
+      "manifest_sha256": "bcdd97d785af0acbfadb0f7975c5fac0898afd712914d7e84b124424a555c1f3"
+    },
+    "name": "Q01 upstream T11 matches T11",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q01_lock_r2/run_manifest.json",
+    "expected": true,
+    "name": "Q01 upstream T14 manifest/panel/coverage match T14",
+    "status": "PASS"
+  },
+  {
+    "actual": {
+      "artifacts_sha256": {
+        "sources.json": "4a15f77366fc3c12afce5d676a5353c4b0b9c44622561535c2d516e785aa4834"
+      },
+      "manifest_sha256": "bcdd97d785af0acbfadb0f7975c5fac0898afd712914d7e84b124424a555c1f3"
+    },
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q03_map_r2/run_manifest.json",
+    "expected": {
+      "artifacts_sha256": {
+        "sources.json": "4a15f77366fc3c12afce5d676a5353c4b0b9c44622561535c2d516e785aa4834"
+      },
+      "manifest_sha256": "bcdd97d785af0acbfadb0f7975c5fac0898afd712914d7e84b124424a555c1f3"
+    },
+    "name": "Q03 upstream T11 matches T11",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q03_map_r2/run_manifest.json",
+    "expected": true,
+    "name": "Q03 upstream T14 manifest/panel/coverage match T14",
+    "status": "PASS"
+  },
+  {
+    "actual": {
+      "artifacts_sha256": {
+        "sources.json": "4a15f77366fc3c12afce5d676a5353c4b0b9c44622561535c2d516e785aa4834"
+      },
+      "manifest_sha256": "bcdd97d785af0acbfadb0f7975c5fac0898afd712914d7e84b124424a555c1f3"
+    },
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q05_delivery_r2/run_manifest.json",
+    "expected": {
+      "artifacts_sha256": {
+        "sources.json": "4a15f77366fc3c12afce5d676a5353c4b0b9c44622561535c2d516e785aa4834"
+      },
+      "manifest_sha256": "bcdd97d785af0acbfadb0f7975c5fac0898afd712914d7e84b124424a555c1f3"
+    },
+    "name": "Q05 upstream T11 matches T11",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/q05_delivery_r2/run_manifest.json",
+    "expected": true,
+    "name": "Q05 upstream T14 manifest/panel/coverage match T14",
+    "status": "PASS"
+  },
+  {
+    "actual": [
+      true,
+      true
+    ],
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t17_coverage_r2/environment.json",
+    "expected": [
+      true,
+      true
+    ],
+    "name": "machine capacity meets tree RSS and scratch budget",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t17_coverage_r2/environment.json",
+    "expected": true,
+    "name": "Java and Spark runtime available",
+    "status": "PASS"
+  },
+  {
+    "actual": [],
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full/cases.csv",
+    "expected": [],
+    "name": "T14 cases.csv only contains expected [1, 4, 24] durations",
+    "status": "PASS"
+  },
+  {
+    "actual": [],
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full/cases.csv",
+    "expected": [],
+    "name": "T14 cases.csv timestamps and case_ids consistent",
+    "status": "PASS"
+  },
+  {
+    "actual": {
+      "cases": 1170,
+      "meters": 39,
+      "sha256": "784a0b5dd4b0ef7b3cba70496ab0b76bd7129da17cb62a771a4162d7e0528901"
+    },
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full/cases.csv",
+    "expected": {
+      "cases": 1170,
+      "meters": 39,
+      "sha256": "784a0b5dd4b0ef7b3cba70496ab0b76bd7129da17cb62a771a4162d7e0528901"
+    },
+    "name": "test gap=1 case_ids match T14 exactly",
+    "status": "PASS"
+  },
+  {
+    "actual": {
+      "cases": 1170,
+      "meters": 39,
+      "sha256": "800de7eb4c7cb281457296e3ce5c32bb8f6daa880def79e3d93da5e07192ff1d"
+    },
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full/cases.csv",
+    "expected": {
+      "cases": 1170,
+      "meters": 39,
+      "sha256": "800de7eb4c7cb281457296e3ce5c32bb8f6daa880def79e3d93da5e07192ff1d"
+    },
+    "name": "test gap=4 case_ids match T14 exactly",
+    "status": "PASS"
+  },
+  {
+    "actual": {
+      "cases": 1147,
+      "meters": 39,
+      "sha256": "063d92d1c4455571b34526979bd94973a032a7cce0ee5201ab233808067a69b4"
+    },
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full/cases.csv",
+    "expected": {
+      "cases": 1147,
+      "meters": 39,
+      "sha256": "063d92d1c4455571b34526979bd94973a032a7cce0ee5201ab233808067a69b4"
+    },
+    "name": "test gap=24 case_ids match T14 exactly",
+    "status": "PASS"
+  }
+]

@@ -1,0 +1,1704 @@
+[
+  {
+    "bins": 24,
+    "channels": [
+      {
+        "channel": "H2.T.Z30",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.T.Z31",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.T.Z32",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": -0.3044241434609214,
+        "t19_rank": 6,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.T.Z33",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.T.Z34",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z61",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z62",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z63",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": -0.443884868575059,
+        "t19_rank": 2,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z64",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": 0.2914496394419376,
+        "t19_rank": 8,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z65",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": 0.2930979945967808,
+        "t19_rank": 7,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z66",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z68",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z69",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z70",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z40",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z41",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z42",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z43",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z46",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z47",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z49",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z71",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H4.Z50",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H4.Z51",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H1.Z10",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z13",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": 0.3066216799724309,
+        "t19_rank": 5,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z14",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": 0.3192634644437027,
+        "t19_rank": 3,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z18",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z19",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z20",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z22",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": 0.3121815060073594,
+        "t19_rank": 4,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z23",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H3.Z44",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H3.Z45",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z12",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": 0.9806774815507124,
+        "t19_rank": 1,
+        "valid_bins": 22
+      },
+      {
+        "channel": "H1.Z24",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 22
+      },
+      {
+        "channel": "H1.Z25",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 22
+      },
+      {
+        "channel": "H2.Z67",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 22
+      },
+      {
+        "channel": "H1.Z16",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 21
+      },
+      {
+        "channel": "H1.Z21",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 21
+      }
+    ],
+    "continuous_channels": 24,
+    "end_us": 1607094000000000,
+    "label": "6 gi\u1edd \u00b7 H1.Z11 (v\u00ed d\u1ee5 Q05, 24/24 \u00f4 h\u1ed7 tr\u1ee3)",
+    "logs": [],
+    "meter_id": "H1.Z11",
+    "reasons": [
+      [
+        "missing_minute",
+        23
+      ],
+      [
+        "off_minute_grid",
+        1
+      ]
+    ],
+    "start_us": 1607072400000000,
+    "supported_bins": 24,
+    "top10_continuous_count": 4,
+    "top10_total": 10
+  },
+  {
+    "bins": 96,
+    "channels": [
+      {
+        "channel": "H1.Z10",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H1.Z13",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H1.Z20",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H2.T.Z30",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H2.T.Z31",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H2.T.Z33",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": -0.2755725710441401,
+        "t19_rank": 1,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H2.T.Z34",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H2.Z61",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": 0.1994657360782947,
+        "t19_rank": 4,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H2.Z62",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H2.Z63",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": -0.1724190071324292,
+        "t19_rank": 7,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H2.Z64",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H2.Z65",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H2.Z69",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": -0.2184224573622996,
+        "t19_rank": 2,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H2.Z70",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": -0.1969619918088744,
+        "t19_rank": 5,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H3.Z40",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H3.Z41",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H3.Z42",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H3.Z46",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H3.Z47",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": 0.1459911960045798,
+        "t19_rank": 10,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H3.Z49",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": 0.2035108452821265,
+        "t19_rank": 3,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H4.Z50",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H4.Z51",
+        "continuous": true,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 96
+      },
+      {
+        "channel": "H1.Z14",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 95
+      },
+      {
+        "channel": "H1.Z24",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 95
+      },
+      {
+        "channel": "H1.Z25",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 95
+      },
+      {
+        "channel": "H2.T.Z32",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 95
+      },
+      {
+        "channel": "H3.Z45",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": 0.1618053840808155,
+        "t19_rank": 9,
+        "valid_bins": 95
+      },
+      {
+        "channel": "H3.Z71",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 95
+      },
+      {
+        "channel": "H1.Z18",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 94
+      },
+      {
+        "channel": "H2.Z68",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": 0.1715207840994437,
+        "t19_rank": 8,
+        "valid_bins": 94
+      },
+      {
+        "channel": "H3.Z44",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 93
+      },
+      {
+        "channel": "H3.Z43",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 91
+      },
+      {
+        "channel": "H1.Z16",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": 0.1743386406587949,
+        "t19_rank": 6,
+        "valid_bins": 90
+      },
+      {
+        "channel": "H1.Z11",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 89
+      },
+      {
+        "channel": "H1.Z12",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 86
+      },
+      {
+        "channel": "H2.Z66",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 86
+      },
+      {
+        "channel": "H1.Z21",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 75
+      },
+      {
+        "channel": "H1.Z22",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 69
+      },
+      {
+        "channel": "H2.Z67",
+        "continuous": false,
+        "episode_bins": 96,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 67
+      }
+    ],
+    "continuous_channels": 22,
+    "end_us": 1675182600000000,
+    "label": "24 gi\u1edd \u00b7 H3.Z48 (96/96 \u00f4 h\u1ed7 tr\u1ee3, 22 k\u00eanh li\u00ean t\u1ee5c)",
+    "logs": [],
+    "meter_id": "H3.Z48",
+    "reasons": [
+      [
+        "missing_minute",
+        96
+      ]
+    ],
+    "start_us": 1675096200000000,
+    "supported_bins": 96,
+    "top10_continuous_count": 7,
+    "top10_total": 10
+  },
+  {
+    "bins": 290,
+    "channels": [
+      {
+        "channel": "H2.T.Z30",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H2.T.Z32",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H2.T.Z33",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": -0.2755725710441401,
+        "t19_rank": 1,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H2.T.Z34",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H2.Z61",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": 0.1994657360782947,
+        "t19_rank": 4,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H2.Z63",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": -0.1724190071324292,
+        "t19_rank": 7,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H2.Z64",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H2.Z65",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H2.Z68",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": 0.1715207840994437,
+        "t19_rank": 8,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H3.Z40",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H3.Z41",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H3.Z42",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H3.Z44",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H4.Z50",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H4.Z51",
+        "continuous": true,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 290
+      },
+      {
+        "channel": "H1.Z10",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 289
+      },
+      {
+        "channel": "H1.Z13",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 289
+      },
+      {
+        "channel": "H1.Z14",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 289
+      },
+      {
+        "channel": "H1.Z20",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 289
+      },
+      {
+        "channel": "H3.Z43",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 289
+      },
+      {
+        "channel": "H3.Z46",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 289
+      },
+      {
+        "channel": "H3.Z47",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": 0.1459911960045798,
+        "t19_rank": 10,
+        "valid_bins": 289
+      },
+      {
+        "channel": "H2.Z69",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": -0.2184224573622996,
+        "t19_rank": 2,
+        "valid_bins": 288
+      },
+      {
+        "channel": "H3.Z45",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": 0.1618053840808155,
+        "t19_rank": 9,
+        "valid_bins": 287
+      },
+      {
+        "channel": "H3.Z49",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": 0.2035108452821265,
+        "t19_rank": 3,
+        "valid_bins": 285
+      },
+      {
+        "channel": "H1.Z25",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 283
+      },
+      {
+        "channel": "H2.Z62",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 283
+      },
+      {
+        "channel": "H1.Z11",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 282
+      },
+      {
+        "channel": "H2.Z70",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": -0.1969619918088744,
+        "t19_rank": 5,
+        "valid_bins": 278
+      },
+      {
+        "channel": "H1.Z12",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 277
+      },
+      {
+        "channel": "H1.Z24",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 277
+      },
+      {
+        "channel": "H2.T.Z31",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 275
+      },
+      {
+        "channel": "H1.Z16",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": 0.1743386406587949,
+        "t19_rank": 6,
+        "valid_bins": 273
+      },
+      {
+        "channel": "H2.Z67",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 273
+      },
+      {
+        "channel": "H3.Z71",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 268
+      },
+      {
+        "channel": "H2.Z66",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 260
+      },
+      {
+        "channel": "H1.Z18",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 258
+      },
+      {
+        "channel": "H1.Z21",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 88
+      },
+      {
+        "channel": "H1.Z22",
+        "continuous": false,
+        "episode_bins": 290,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 50
+      }
+    ],
+    "continuous_channels": 15,
+    "end_us": 1681736400000000,
+    "label": "72,5 gi\u1edd \u00b7 H3.Z48 (290/290 \u00f4 h\u1ed7 tr\u1ee3, 15 k\u00eanh li\u00ean t\u1ee5c)",
+    "logs": [],
+    "meter_id": "H3.Z48",
+    "reasons": [
+      [
+        "missing_minute",
+        290
+      ]
+    ],
+    "start_us": 1681475400000000,
+    "supported_bins": 290,
+    "top10_continuous_count": 4,
+    "top10_total": 10
+  },
+  {
+    "bins": 24,
+    "channels": [
+      {
+        "channel": "H1.Z10",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H1.Z11",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H1.Z12",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H1.Z13",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": 0.4322906840498818,
+        "t19_rank": 4,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H1.Z14",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": 0.4273652643480229,
+        "t19_rank": 5,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H1.Z18",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": 0.2908753534746768,
+        "t19_rank": 6,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H1.Z20",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H1.Z22",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": 0.2004511041032435,
+        "t19_rank": 9,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H1.Z24",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": 0.4985884882044459,
+        "t19_rank": 2,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H1.Z25",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": 0.5290798456812041,
+        "t19_rank": 1,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H2.T.Z30",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H2.T.Z31",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H2.T.Z32",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H2.T.Z33",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H2.T.Z34",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H2.Z61",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H2.Z62",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H2.Z63",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": -0.1876114491499424,
+        "t19_rank": 10,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H2.Z64",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H2.Z65",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H2.Z66",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H2.Z67",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H2.Z69",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H2.Z70",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H3.Z42",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H3.Z43",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H3.Z44",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H3.Z45",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H3.Z47",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      },
+      {
+        "channel": "H3.Z49",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 1
+      }
+    ],
+    "continuous_channels": 0,
+    "end_us": 1682762400000000,
+    "label": "6 gi\u1edd \u00b7 H1.Z21 (1/24 \u00f4 h\u1ed7 tr\u1ee3, c\u00f3 li\u00ean k\u1ebft nh\u1eadt k\u00fd T11)",
+    "logs": [
+      [
+        36,
+        1682740800000000,
+        1682760840000000
+      ]
+    ],
+    "meter_id": "H1.Z21",
+    "reasons": [
+      [
+        "issue_interval",
+        23
+      ],
+      [
+        "missing_minute",
+        1
+      ]
+    ],
+    "start_us": 1682740800000000,
+    "supported_bins": 1,
+    "top10_continuous_count": 0,
+    "top10_total": 10
+  },
+  {
+    "bins": 294,
+    "channels": [],
+    "continuous_channels": 0,
+    "end_us": 1695026700000000,
+    "label": "73,5 gi\u1edd \u00b7 H3.Z71 (0/294 \u00f4 h\u1ed7 tr\u1ee3, 80 kho\u1ea3ng nh\u1eadt k\u00fd T11)",
+    "logs": [
+      [
+        5456,
+        1694835600000000,
+        1694850000000000
+      ],
+      [
+        5457,
+        1694848500000000,
+        1694851800000000
+      ],
+      [
+        5458,
+        1694850240000000,
+        1694853600000000
+      ],
+      [
+        5459,
+        1694851920000000,
+        1694855400000000
+      ],
+      [
+        5460,
+        1694857320000000,
+        1694860800000000
+      ],
+      [
+        5461,
+        1694859360000000,
+        1694862600000000
+      ],
+      [
+        5462,
+        1694862900000000,
+        1694866200000000
+      ],
+      [
+        5463,
+        1694864700000000,
+        1694868000000000
+      ],
+      [
+        5464,
+        1694866500000000,
+        1694869800000000
+      ],
+      [
+        5465,
+        1694868300000000,
+        1694871600000000
+      ],
+      [
+        5466,
+        1694870100000000,
+        1694873400000000
+      ],
+      [
+        5467,
+        1694871840000000,
+        1694875200000000
+      ],
+      [
+        5468,
+        1694873640000000,
+        1694877000000000
+      ],
+      [
+        5469,
+        1694875440000000,
+        1694878800000000
+      ],
+      [
+        5470,
+        1694877300000000,
+        1694880600000000
+      ],
+      [
+        5471,
+        1694882640000000,
+        1694886000000000
+      ],
+      [
+        5472,
+        1694888100000000,
+        1694891400000000
+      ],
+      [
+        5473,
+        1694889900000000,
+        1694893200000000
+      ],
+      [
+        5474,
+        1694891700000000,
+        1694895000000000
+      ],
+      [
+        5475,
+        1694893500000000,
+        1694896800000000
+      ],
+      [
+        5476,
+        1694895300000000,
+        1694898600000000
+      ],
+      [
+        5477,
+        1694897100000000,
+        1694900400000000
+      ],
+      [
+        5478,
+        1694902500000000,
+        1694905800000000
+      ],
+      [
+        5479,
+        1694904300000000,
+        1694907600000000
+      ],
+      [
+        5480,
+        1694913300000000,
+        1694916600000000
+      ],
+      [
+        5481,
+        1694922300000000,
+        1694925600000000
+      ],
+      [
+        5482,
+        1694924040000000,
+        1694927400000000
+      ],
+      [
+        5483,
+        1694925900000000,
+        1694929200000000
+      ],
+      [
+        5484,
+        1694927700000000,
+        1694931000000000
+      ],
+      [
+        5485,
+        1694929500000000,
+        1694932800000000
+      ],
+      [
+        5486,
+        1694931300000000,
+        1694934600000000
+      ],
+      [
+        5487,
+        1694933100000000,
+        1694936400000000
+      ],
+      [
+        5488,
+        1694935260000000,
+        1694938200000000
+      ],
+      [
+        5489,
+        1694937060000000,
+        1694940000000000
+      ],
+      [
+        5490,
+        1694938860000000,
+        1694941800000000
+      ],
+      [
+        5491,
+        1694940660000000,
+        1694943600000000
+      ],
+      [
+        5492,
+        1694942400000000,
+        1694945400000000
+      ],
+      [
+        5493,
+        1694944260000000,
+        1694947200000000
+      ],
+      [
+        5494,
+        1694946060000000,
+        1694949000000000
+      ],
+      [
+        5495,
+        1694947860000000,
+        1694950800000000
+      ],
+      [
+        5496,
+        1694949660000000,
+        1694952600000000
+      ],
+      [
+        5497,
+        1694951460000000,
+        1694954400000000
+      ],
+      [
+        5498,
+        1694953200000000,
+        1694956200000000
+      ],
+      [
+        5499,
+        1694955060000000,
+        1694958000000000
+      ],
+      [
+        5500,
+        1694956860000000,
+        1694959800000000
+      ],
+      [
+        5501,
+        1694958660000000,
+        1694961600000000
+      ],
+      [
+        5502,
+        1694960460000000,
+        1694963400000000
+      ],
+      [
+        5503,
+        1694962320000000,
+        1694965200000000
+      ],
+      [
+        5504,
+        1694964060000000,
+        1694967000000000
+      ],
+      [
+        5505,
+        1694965860000000,
+        1694968800000000
+      ],
+      [
+        5506,
+        1694967660000000,
+        1694970600000000
+      ],
+      [
+        5507,
+        1694971260000000,
+        1694974200000000
+      ],
+      [
+        5508,
+        1694973000000000,
+        1694976000000000
+      ],
+      [
+        5509,
+        1694974860000000,
+        1694977800000000
+      ],
+      [
+        5510,
+        1694976660000000,
+        1694979600000000
+      ],
+      [
+        5511,
+        1694978460000000,
+        1694981400000000
+      ],
+      [
+        5512,
+        1694980260000000,
+        1694983200000000
+      ],
+      [
+        5513,
+        1694982060000000,
+        1694985000000000
+      ],
+      [
+        5514,
+        1694983860000000,
+        1694986800000000
+      ],
+      [
+        5515,
+        1694985660000000,
+        1694988600000000
+      ],
+      [
+        5516,
+        1694987460000000,
+        1694990400000000
+      ],
+      [
+        5517,
+        1694989080000000,
+        1694992200000000
+      ],
+      [
+        5518,
+        1694991060000000,
+        1694994000000000
+      ],
+      [
+        5519,
+        1694992860000000,
+        1694995800000000
+      ],
+      [
+        5520,
+        1694994660000000,
+        1694997600000000
+      ],
+      [
+        5521,
+        1694996460000000,
+        1694999400000000
+      ],
+      [
+        5522,
+        1694998260000000,
+        1695001200000000
+      ],
+      [
+        5523,
+        1695000060000000,
+        1695003000000000
+      ],
+      [
+        5524,
+        1695002160000000,
+        1695004800000000
+      ],
+      [
+        5525,
+        1695003660000000,
+        1695006600000000
+      ],
+      [
+        5526,
+        1695005460000000,
+        1695008400000000
+      ],
+      [
+        5527,
+        1695007260000000,
+        1695010200000000
+      ],
+      [
+        5528,
+        1695009060000000,
+        1695012000000000
+      ],
+      [
+        5529,
+        1695010860000000,
+        1695013800000000
+      ],
+      [
+        5530,
+        1695012660000000,
+        1695015600000000
+      ],
+      [
+        5531,
+        1695014460000000,
+        1695017400000000
+      ],
+      [
+        5532,
+        1695018360000000,
+        1695021000000000
+      ],
+      [
+        5533,
+        1695020220000000,
+        1695022800000000
+      ],
+      [
+        5534,
+        1695022020000000,
+        1695024600000000
+      ],
+      [
+        5535,
+        1695023760000000,
+        1695026400000000
+      ]
+    ],
+    "meter_id": "H3.Z71",
+    "reasons": [
+      [
+        "issue_interval",
+        195
+      ],
+      [
+        "missing_minute",
+        99
+      ]
+    ],
+    "start_us": 1694762100000000,
+    "supported_bins": 0,
+    "top10_continuous_count": 0,
+    "top10_total": 10
+  }
+]

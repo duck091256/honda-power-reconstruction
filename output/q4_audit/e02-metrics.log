@@ -1,0 +1,25 @@
+case_scores 66900 {'mae_w': 3.4924596548080444e-10, 'nmae': 3.410605131648481e-13, 'scale_w': 0.0, 'abs_energy_kwh': 7.275957614183426e-12, 'fallback_bins': 0.0}
+mask_deltas 66900 {'fallback_bins': 0.0, 'delta_mask_nmae': 3.410605131648481e-13, 'delta_linear_nmae': 3.410605131648481e-13}
+by_meter 7605 {'cases': 0.0, 'predicted': 0.0, 'paired_cases': 0.0, 'nmae_cases': 0.0, 'fallback_cases': 0.0, 'fallback_bins': 0.0, 'mae_w': 5.820766091346741e-11, 'nmae': 5.684341886080802e-14, 'abs_energy_kwh': 1.3642420526593924e-12}
+summary 225 {'cases': 0.0, 'meters': 0.0, 'predicted': 0.0, 'paired_cases': 0.0, 'paired_meters': 0.0, 'nmae_cases': 0.0, 'fallback_cases': 0.0, 'fallback_bins': 0.0, 'meter_mae_w': 5.4569682106375694e-12, 'meter_nmae': 3.552713678800501e-15, 'meter_abs_energy_kwh': 8.526512829121202e-14, 'case_mae_w': 3.637978807091713e-12, 'case_nmae': 1.7763568394002505e-15, 'case_abs_energy_kwh': 2.842170943040401e-14, 'prediction_rate': 0.0}
+comparison 15 {'scored_groups': 0.0, 'equal_group_nmae': 8.881784197001252e-16}
+mask_effect 150 {'cases': 0.0, 'changed_cases': 0.0, 'scored_pairs': 0.0, 'scored_meters': 0.0, 'case_delta_nmae': 5.329070518200751e-15, 'meter_delta_nmae': 7.105427357601002e-15}
+         scope           method  scored_groups  equal_group_nmae
+           all    BoostResidual             15          0.505407
+           all           Linear             15          0.484914
+           all            PCHIP             15          0.506026
+           all    RidgeResidual             15          3.809741
+           all SeasonalAdjusted             15          0.515505
+without_H1.Z20    BoostResidual             15          0.498615
+without_H1.Z20           Linear             15          0.478658
+without_H1.Z20            PCHIP             15          0.500246
+without_H1.Z20    RidgeResidual             15          3.887407
+without_H1.Z20 SeasonalAdjusted             15          0.508631
+without_H2.Z62    BoostResidual             15          0.317774
+without_H2.Z62           Linear             15          0.296377
+without_H2.Z62            PCHIP             15          0.298799
+without_H2.Z62    RidgeResidual             15          3.709395
+without_H2.Z62 SeasonalAdjusted             15          0.328379
+by length {1: {'cases': 1170, 'meters': 39}, 4: {'cases': 1170, 'meters': 39}, 24: {'cases': 1147, 'meters': 39}, 96: {'cases': 819, 'meters': 37}, 288: {'cases': 154, 'meters': 18}}
+counts 4460 39 156354 2345310 66900 all_fallback {'BoostResidual': 0, 'Linear': 0, 'PCHIP': 3, 'RidgeResidual': 0, 'SeasonalAdjusted': 0} 11 218
+nmae_delta_mask {('BoostResidual', 50): 0.002494822082263163, ('BoostResidual', 100): -0.0066165238838339635, ('Linear', 50): 0.0, ('Linear', 100): 0.0, ('PCHIP', 50): 0.0, ('PCHIP', 100): 0.0, ('RidgeResidual', 50): -9.071102722429451, ('RidgeResidual', 100): -9.32835602563763, ('SeasonalAdjusted', 50): 0.0, ('SeasonalAdjusted', 100): 0.0}

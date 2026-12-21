@@ -1,0 +1,51 @@
+[
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t17_coverage_r2",
+    "expected": true,
+    "name": "T17 checks passed",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full",
+    "expected": true,
+    "name": "T14 is the input verified by T17",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t17_coverage_r2",
+    "expected": true,
+    "name": "counts match T17 by split and length",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "candidate_counts.csv",
+    "expected": true,
+    "name": "candidate reasons account for every start",
+    "status": "PASS"
+  },
+  {
+    "actual": 15365,
+    "evidence": "cases.csv",
+    "expected": 15365,
+    "name": "case ids unique",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full/cases.csv",
+    "expected": true,
+    "name": "test case keys match T14",
+    "status": "PASS"
+  },
+  {
+    "actual": 783690,
+    "evidence": "truth.parquet",
+    "expected": 783690,
+    "name": "one truth value per hidden bin",
+    "status": "PASS"
+  }
+]

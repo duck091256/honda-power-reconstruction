@@ -1,0 +1,145 @@
+[
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t18_cases",
+    "expected": true,
+    "name": "T20 lineage t18_cases",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t19_support",
+    "expected": true,
+    "name": "T20 lineage t19_support",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full",
+    "expected": true,
+    "name": "T20 lineage t14_full",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "evaluation_config.json",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "T20 lock evaluation_config.json",
+    "status": "PASS"
+  },
+  {
+    "actual": "2144ebfe66e84fe4c3aa740ccc4c326cbbf16e38e15aa5a354b5329c62c62ee0",
+    "evidence": "model_index.json",
+    "expected": "2144ebfe66e84fe4c3aa740ccc4c326cbbf16e38e15aa5a354b5329c62c62ee0",
+    "name": "T20 lock model_index.json",
+    "status": "PASS"
+  },
+  {
+    "actual": "4ba6c612c0301cee3fbc5a382bf366cc7d3ac480def875ebd449d54381df4000",
+    "evidence": "profiles.json",
+    "expected": "4ba6c612c0301cee3fbc5a382bf366cc7d3ac480def875ebd449d54381df4000",
+    "name": "T20 lock profiles.json",
+    "status": "PASS"
+  },
+  {
+    "actual": "bb5e1ea7c03c3550db8af0c6790e1fc6da8b7c10193e1376acea711903e8d8ff",
+    "evidence": "selection.json",
+    "expected": "bb5e1ea7c03c3550db8af0c6790e1fc6da8b7c10193e1376acea711903e8d8ff",
+    "name": "T20 lock selection.json",
+    "status": "PASS"
+  },
+  {
+    "actual": {
+      "joblib": "1.6.0",
+      "numpy": "2.5.5",
+      "pyarrow": "26.0.1",
+      "scikit-learn": "1.9.1"
+    },
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t20_training",
+    "expected": {
+      "joblib": "1.6.0",
+      "numpy": "2.5.5",
+      "pyarrow": "26.0.1",
+      "scikit-learn": "1.9.1"
+    },
+    "name": "T20 environment",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "evaluation_config.json",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "evaluation config",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "predictions.parquet",
+    "expected": 0,
+    "name": "exact truth keys",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "predictions.parquet",
+    "expected": 0,
+    "name": "exact mask keys",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "predictions.parquet",
+    "expected": 0,
+    "name": "exact prediction keys",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "predictions.parquet",
+    "expected": 0,
+    "name": "finite predictions or explained missing",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "truth.parquet",
+    "expected": 0,
+    "name": "finite scoring truth",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "predictions.parquet",
+    "expected": 0,
+    "name": "Linear invariant by mask",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "predictions.parquet",
+    "expected": 0,
+    "name": "Seasonal invariant by mask",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "predictions.parquet",
+    "expected": 0,
+    "name": "Blend invariant by mask",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "predictions.parquet",
+    "expected": 0,
+    "name": "T14 Linear keys",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "predictions.parquet",
+    "expected": true,
+    "name": "T14 Linear matches within W tolerance",
+    "status": "PASS"
+  }
+]

@@ -1,0 +1,66 @@
+stage,artifact,comparison_type,rows_baseline,rows_repro,exact_match,within_tolerance,max_abs_diff,max_rel_diff,notes
+T18,evaluation_config.json,exact_sha256,,,True,True,0.0,0.0,sha256=5a615cddbc83b9fd
+T18,cases.csv,exact_sha256,,,True,True,0.0,0.0,sha256=0ebc4e888105b22a
+T18,candidate_counts.csv,exact_sha256,,,True,True,0.0,0.0,sha256=63769b1a6981b981
+T18,masked.parquet,exact_sha256,,,True,True,0.0,0.0,sha256=f5901fcaed38e950
+T18,truth.parquet,exact_sha256,,,True,True,0.0,0.0,sha256=20381c4fc68bec16
+T18,summary.json,exact_sha256,,,True,True,0.0,0.0,sha256=230a4097ec0287dd
+T19,evaluation_config.json,exact_sha256,,,True,True,0.0,0.0,sha256=5a615cddbc83b9fd
+T19,scales.csv,exact_sha256,,,True,True,0.0,0.0,sha256=854978c802e7707d
+T19,support_graph.csv,exact_sha256,,,True,True,0.0,0.0,sha256=d151fbb4c82bf737
+T19,masks.parquet,exact_sha256,,,True,True,0.0,0.0,sha256=6676efa72ccb8f18
+T19,mask_bins.parquet,exact_sha256,,,True,True,0.0,0.0,sha256=ccfbde478025c5b4
+T19,pair_counts.csv,exact_sha256,,,True,True,0.0,0.0,sha256=168937880307cfef
+T19,summary.json,exact_sha256,,,True,True,0.0,0.0,sha256=29eedf0a97dec1dc
+T20,evaluation_config.json,exact_sha256,,,True,True,0.0,0.0,sha256=5a615cddbc83b9fd
+T20,profiles.json,exact_sha256,,,True,True,0.0,0.0,sha256=4ba6c612c0301cee
+T20,selection.json,exact_sha256,,,True,True,0.0,0.0,sha256=bb5e1ea7c03c3550
+T20,seasonal_usage.csv,exact_sha256,,,True,True,0.0,0.0,sha256=18b62ea5a821f25b
+T20,model_index.json,model_index_structure,71,71,True,True,0.0,0.0,"structural_diffs=0, exact_joblib_sha256=44/44"
+T20,validation_cases.csv,csv_exact_sha256,89034,89034,True,True,0.0,0.0,exact SHA-256 match
+T20,validation_groups.csv,csv_exact_sha256,95,95,True,True,0.0,0.0,exact SHA-256 match
+T21,evaluation_config.json,exact_sha256,,,True,True,0.0,0.0,sha256=5a615cddbc83b9fd
+T21,predictions.parquet,parquet_predictions_all,1876248,1876248,True,True,0.0,0.0,"unmatched_keys=0, meta_diff=0, value_viols=0"
+T21,predictions.parquet[Blend],parquet_method_pred_w,469062,469062,True,True,0.0,0.0,viols=0
+T21,predictions.parquet[ExtraTrees],parquet_method_pred_w,469062,469062,True,True,0.0,0.0,viols=0
+T21,predictions.parquet[Linear],parquet_method_pred_w,469062,469062,True,True,0.0,0.0,viols=0
+T21,predictions.parquet[Seasonal],parquet_method_pred_w,469062,469062,True,True,0.0,0.0,viols=0
+T21,case_scores.csv,csv_exact_sha256,53520,53520,True,True,0.0,0.0,exact SHA-256 match
+T21,mask_deltas.csv,csv_exact_sha256,53520,53520,True,True,0.0,0.0,exact SHA-256 match
+T21,by_meter.csv,csv_tolerance,4080,4080,False,True,2.9103830456733704e-11,8.70959489921775e-16,within tolerance
+T21,summary.csv,csv_tolerance,120,120,False,True,1.8189894035458565e-12,7.338220998092849e-16,within tolerance
+T21,mask_effect.csv,csv_tolerance,80,80,False,True,1.3877787807814457e-17,1.1362493403879367e-15,within tolerance
+T21,comparison.csv,csv_tolerance,8,8,False,True,8.881784197001252e-16,1.1630162875966664e-16,within tolerance
+T21_audit,independent_recompute:t22_repro_t21/case_scores.csv,independent_pandas_recompute,53520,53520,False,True,8.731149137020111e-11,3.860398442383703e-13,viols=0
+T21_audit,independent_recompute:t22_repro_t21/summary.csv,independent_pandas_recompute,120,120,False,True,2.7284841053187847e-12,7.338220998092849e-16,viols=0
+T21_audit,independent_recompute:t22_repro_t21/comparison.csv,independent_pandas_recompute,8,8,False,True,8.881784197001252e-16,1.15972461969934e-16,viols=0
+T21_audit,independent_recompute:t22_repro_t21/mask_effect.csv,independent_pandas_recompute,80,80,False,True,1.2975731600306517e-15,5.467630255227906e-13,viols=0
+E01,evaluation_config.json,exact_sha256,,,True,True,0.0,0.0,sha256=5a615cddbc83b9fd
+E01,experiment.json,exact_sha256,,,True,True,0.0,0.0,sha256=8158bbde77b3d544
+E01,model_index.json,model_index_structure,44,44,True,True,0.0,0.0,"structural_diffs=0, exact_joblib_sha256=88/88"
+E01,predictions.parquet,parquet_wide_all,558432,558432,True,True,0.0,0.0,"unmatched_keys=0, total_viols=0"
+E01,predictions.parquet[Linear],parquet_wide_pred_w,558432,558432,True,True,0.0,0.0,viols=0
+E01,predictions.parquet[PCHIP],parquet_wide_pred_w,558432,558432,True,True,0.0,0.0,viols=0
+E01,predictions.parquet[SeasonalAdjusted],parquet_wide_pred_w,558432,558432,True,True,0.0,0.0,viols=0
+E01,predictions.parquet[RidgeResidual],parquet_wide_pred_w,558432,558432,True,True,0.0,0.0,viols=0
+E01,predictions.parquet[BoostResidual],parquet_wide_pred_w,558432,558432,True,True,0.0,0.0,viols=0
+E01,validation_cases.csv,csv_exact_sha256,70290,70290,True,True,0.0,0.0,exact SHA-256 match
+E01,validation_groups.csv,csv_tolerance,360,360,False,True,3.637978807091713e-12,1.495496567158549e-14,within tolerance
+E01,comparison.csv,csv_tolerance,24,24,False,True,8.881784197001252e-16,1.367901890161582e-15,within tolerance
+E02,evaluation_config.json,exact_sha256,,,True,True,0.0,0.0,sha256=5a615cddbc83b9fd
+E02,predictions.parquet,parquet_predictions_all,2345310,2345310,True,True,0.0,0.0,"unmatched_keys=0, meta_diff=0, value_viols=0"
+E02,predictions.parquet[BoostResidual],parquet_method_pred_w,469062,469062,True,True,0.0,0.0,viols=0
+E02,predictions.parquet[Linear],parquet_method_pred_w,469062,469062,True,True,0.0,0.0,viols=0
+E02,predictions.parquet[PCHIP],parquet_method_pred_w,469062,469062,True,True,0.0,0.0,viols=0
+E02,predictions.parquet[RidgeResidual],parquet_method_pred_w,469062,469062,True,True,0.0,0.0,viols=0
+E02,predictions.parquet[SeasonalAdjusted],parquet_method_pred_w,469062,469062,True,True,0.0,0.0,viols=0
+E02,case_scores.csv,csv_exact_sha256,66900,66900,True,True,0.0,0.0,exact SHA-256 match
+E02,mask_deltas.csv,csv_exact_sha256,66900,66900,True,True,0.0,0.0,exact SHA-256 match
+E02,by_meter.csv,csv_tolerance,7605,7605,False,True,1.1641532182693481e-10,1.0049958877034109e-15,within tolerance
+E02,summary.csv,csv_tolerance,225,225,False,True,5.4569682106375694e-12,7.466191807150257e-16,within tolerance
+E02,mask_effect.csv,csv_tolerance,150,150,False,True,5.329070518200751e-15,7.84252079600925e-16,within tolerance
+E02,comparison.csv,csv_tolerance,15,15,False,True,1.3322676295501878e-15,3.497003506614127e-16,within tolerance
+E02_audit,independent_recompute:t22_repro_e02/case_scores.csv,independent_pandas_recompute,66900,66900,False,True,3.4924596548080444e-10,9.287108907004508e-12,viols=0
+E02_audit,independent_recompute:t22_repro_e02/summary.csv,independent_pandas_recompute,225,225,False,True,5.4569682106375694e-12,5.972953445720206e-16,viols=0
+E02_audit,independent_recompute:t22_repro_e02/comparison.csv,independent_pandas_recompute,15,15,False,True,4.440892098500626e-16,2.1966907213147197e-16,viols=0
+E02_audit,independent_recompute:t22_repro_e02/mask_effect.csv,independent_pandas_recompute,150,150,False,True,5.329070518200751e-15,2.4357622870142054e-13,viols=0

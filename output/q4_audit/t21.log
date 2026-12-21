@@ -1,0 +1,18 @@
+case_scores 53520 {'mae_w': 8.731149137020111e-11, 'nmae': 2.8421709430404007e-13, 'scale_w': 0.0, 'abs_energy_kwh': 2.0463630789890885e-12, 'fallback_bins': 0.0}
+mask_deltas 53520 {'fallback_bins': 0.0, 'delta_mask_nmae': 3.694822225952521e-13, 'delta_linear_nmae': 2.8421709430404007e-13}
+by_meter 4080 {'cases': 0.0, 'predicted': 0.0, 'paired_cases': 0.0, 'nmae_cases': 0.0, 'fallback_cases': 0.0, 'fallback_bins': 0.0, 'mae_w': 2.9103830456733704e-11, 'nmae': 1.1368683772161603e-13, 'abs_energy_kwh': 2.0463630789890885e-12}
+summary 120 {'cases': 0.0, 'meters': 0.0, 'predicted': 0.0, 'paired_cases': 0.0, 'paired_meters': 0.0, 'nmae_cases': 0.0, 'fallback_cases': 0.0, 'fallback_bins': 0.0, 'meter_mae_w': 2.7284841053187847e-12, 'meter_nmae': 5.329070518200751e-15, 'meter_abs_energy_kwh': 1.7053025658242404e-13, 'case_mae_w': 1.8189894035458565e-12, 'case_nmae': 7.105427357601002e-15, 'case_abs_energy_kwh': 2.842170943040401e-14, 'prediction_rate': 0.0}
+comparison 8 {'scored_groups': 0.0, 'equal_group_nmae': 8.881784197001252e-16}
+mask_effect 80 {'cases': 0.0, 'changed_cases': 0.0, 'scored_pairs': 0.0, 'scored_meters': 0.0, 'case_delta_nmae': 1.2975731600306517e-15, 'meter_delta_nmae': 9.43689570931383e-16}
+         scope     method  scored_groups  equal_group_nmae
+           all      Blend             15          0.484914
+           all ExtraTrees             15          7.636853
+           all     Linear             15          0.484914
+           all   Seasonal             15          7.708579
+without_H1.Z20      Blend             15          0.478658
+without_H1.Z20 ExtraTrees             15          7.754081
+without_H1.Z20     Linear             15          0.478658
+without_H1.Z20   Seasonal             15          7.803764
+by length {1: {'cases': 1170, 'meters': 39}, 4: {'cases': 1170, 'meters': 39}, 24: {'cases': 1147, 'meters': 39}, 96: {'cases': 819, 'meters': 37}, 288: {'cases': 154, 'meters': 18}}
+counts 4460 39 156354 1876248 53520 all_fallback {'Blend': 0, 'ExtraTrees': 0, 'Linear': 0, 'Seasonal': 0} 10 127
+nmae_delta_mask {('Blend', 50): 0.0, ('Blend', 100): 0.0, ('ExtraTrees', 50): 0.034411201848264, ('ExtraTrees', 100): 0.025236410019176193, ('Linear', 50): 0.0, ('Linear', 100): 0.0, ('Seasonal', 50): 0.0, ('Seasonal', 100): 0.0}

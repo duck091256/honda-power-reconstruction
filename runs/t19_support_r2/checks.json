@@ -1,0 +1,57 @@
+[
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full",
+    "expected": true,
+    "name": "panel lineage matches T18",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t18_cases",
+    "expected": true,
+    "name": "T18 checks passed",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t19_support_r2/evaluation_config.json",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "same config as locked T18",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "support_graph.csv",
+    "expected": true,
+    "name": "unique non-self donors",
+    "status": "PASS"
+  },
+  {
+    "actual": [
+      15365,
+      15365
+    ],
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t18_cases",
+    "expected": [
+      15365,
+      15365
+    ],
+    "name": "unique T18 cases",
+    "status": "PASS"
+  },
+  {
+    "actual": 783690,
+    "evidence": "mask_bins.parquet",
+    "expected": 783690,
+    "name": "all gap bins covered",
+    "status": "PASS"
+  },
+  {
+    "actual": 46095,
+    "evidence": "masks.parquet",
+    "expected": 46095,
+    "name": "three scenarios per case",
+    "status": "PASS"
+  }
+]

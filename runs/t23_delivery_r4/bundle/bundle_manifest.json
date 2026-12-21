@@ -1,0 +1,424 @@
+{
+  "charts": [
+    "mask_effect_delta_nmae.svg",
+    "natural_episodes_and_costs.svg",
+    "nmae_by_duration_mask.svg",
+    "sensitivity_meters_and_val_vs_q4.svg"
+  ],
+  "config_sha256": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+  "delivery_run": "t23_delivery_r4",
+  "example_case": {
+    "boost_nmae_0": 0.1269010928827335,
+    "boost_nmae_100": 0.24196515654135303,
+    "boost_nmae_50": 0.21677246632532687,
+    "case_id": "00c656b13951812abc1451a5c030781b2f0e754513a2e9bf9def08764c6020bf",
+    "k": 10,
+    "masked_100": 10,
+    "masked_50": 5,
+    "meter_id": "H3.Z46",
+    "n_bins": 288,
+    "start_us": 1701306000000000
+  },
+  "example_empty": {
+    "dominant_invalid_reason": "off_minute_grid",
+    "longest_valid_streak_bins": 192,
+    "meter_id": "H1.Z10",
+    "n_bins": 288,
+    "reason": "max_streak_shorter_than_gap_plus_edges"
+  },
+  "example_fallback": {
+    "case_id": "20cd81def4f35bf61f771b6c959002a871d999400dd3560c8ffceb7157a1d336",
+    "fallback": "only_two_edges",
+    "meter_id": "H3.Z48",
+    "method": "PCHIP",
+    "n_bins": 4
+  },
+  "example_real_episode": {
+    "bins": 24,
+    "channels": [
+      {
+        "channel": "H2.T.Z30",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.T.Z31",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.T.Z32",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": -0.3044241434609214,
+        "t19_rank": 6,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.T.Z33",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.T.Z34",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z61",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z62",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z63",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": -0.443884868575059,
+        "t19_rank": 2,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z64",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": 0.2914496394419376,
+        "t19_rank": 8,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z65",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": 0.2930979945967808,
+        "t19_rank": 7,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z66",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z68",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z69",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H2.Z70",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z40",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z41",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z42",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z43",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z46",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z47",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z49",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H3.Z71",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H4.Z50",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H4.Z51",
+        "continuous": true,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 24
+      },
+      {
+        "channel": "H1.Z10",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z13",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": 0.3066216799724309,
+        "t19_rank": 5,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z14",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": 0.3192634644437027,
+        "t19_rank": 3,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z18",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z19",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z20",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z22",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": 0.3121815060073594,
+        "t19_rank": 4,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z23",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H3.Z44",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H3.Z45",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 23
+      },
+      {
+        "channel": "H1.Z12",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": 0.9806774815507124,
+        "t19_rank": 1,
+        "valid_bins": 22
+      },
+      {
+        "channel": "H1.Z24",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 22
+      },
+      {
+        "channel": "H1.Z25",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 22
+      },
+      {
+        "channel": "H2.Z67",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 22
+      },
+      {
+        "channel": "H1.Z16",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 21
+      },
+      {
+        "channel": "H1.Z21",
+        "continuous": false,
+        "episode_bins": 24,
+        "spearman_rho": null,
+        "t19_rank": null,
+        "valid_bins": 21
+      }
+    ],
+    "continuous_channels": 24,
+    "end_us": 1607094000000000,
+    "label": "6 gi\u1edd \u00b7 H1.Z11 (v\u00ed d\u1ee5 Q05, 24/24 \u00f4 h\u1ed7 tr\u1ee3)",
+    "logs": [],
+    "meter_id": "H1.Z11",
+    "reasons": [
+      [
+        "missing_minute",
+        23
+      ],
+      [
+        "off_minute_grid",
+        1
+      ]
+    ],
+    "start_us": 1607072400000000,
+    "supported_bins": 24,
+    "top10_continuous_count": 4,
+    "top10_total": 10
+  },
+  "hashes": {
+    "by_meter_all.parquet": "a3907a4bd2895f107fa3da39b105de096b15cfc8cdb73542ba0da526c1a32100",
+    "candidate_counts_test.csv": "7119c7574303ebb723f45fb4a68a3d618c6d4c210a41117f4ed175691d2b297a",
+    "case_scores_all.parquet": "2bcbf0b0b07d79e35083a41dc91877284f207c656d7476376385a3b11e529bc0",
+    "cases_test.parquet": "d3e91fb186dbd32666959498075c93897ba41e257d64be66d993a980b2ccb64e",
+    "charts/mask_effect_delta_nmae.svg": "ed9be480b230bb22006a477c3220d9432b67ea0eb974de4808667f695d89bb5c",
+    "charts/natural_episodes_and_costs.svg": "74142a6c0c6153527b9ec34aa4cb6d848d71a7b7d87fc0825b858703633c39c6",
+    "charts/nmae_by_duration_mask.svg": "f5a2bbea35ae8c55302f6a54b755e8183be77f16f83817b484b8f38c840cc1e0",
+    "charts/sensitivity_meters_and_val_vs_q4.svg": "34a160c92d48018c5ffc59b03dc392edc9c400900504aa58ec482faa42399e35",
+    "comparison_all.csv": "da662618d2e7f7929327e1183234add77f579e6da0fa09c80359b4611db2dd24",
+    "discrepancies.csv": "f8f578c72f231cf73499a9dc7ef677525aeab0fc97032f4a010142b083830430",
+    "evaluation_config.json": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "mask_effect_all.csv": "27536e725778adb1fd5b464d0ccdfdc49d402bb0f63f029cbda3f1fbfe176bac",
+    "masked_test.parquet": "e6a028fe9893c8eb55cec7de5b10f019e4e7b43b2e896b0470de7e3230e350e4",
+    "masks_test.parquet": "f1a9f1200a66308e5d533b2160928490329c631c4d549eea72606d048926d262",
+    "method_costs.csv": "3d68a084bccfc832421abba754f44bb69c7dfbf0431ac729f0c6f60f7274694e",
+    "predictions_all.parquet": "e32d904577cffd3a33e951361101801fa66c3fa0ad1b629a5ce4746fe2bd4edb",
+    "q03_bucket_summary.csv": "285b202c6608cbfa27d6a53acc98475b445a800ab65bc58bf616e32544c1fc5f",
+    "q03_curated_episodes.json": "f665a9f9f3e56d82f306e9699e07ea5c6eb48417e621cead19ef1d7a3ae0d369",
+    "q03_tables/episode_reasons.parquet": "b5e76d499568891ead51a194b939b68c552ab2fadec73cdb84267072bdc6361e",
+    "q03_tables/episodes.parquet": "3f5a1c709e29bf44f0df4e68ffdb635f28e81f0060916fdd0c920c2a28007d5b",
+    "q03_tables/log_links.parquet": "8e973b8026c6290a56491e9719131ea370e473bf9ac9fcb9c06ccdd9a3c0db92",
+    "q03_tables/support.parquet": "655562da8e102ae8bdb6982515814455d06b6239bfa3e82e01a6c5afbd9cbed0",
+    "reproduction.json": "b12863f5649adbfe61fc71ecce48ab8398d4e56128acab3ec5ac41d93a838b2f",
+    "scales.csv": "854978c802e7707d9ceb00d3daac8d8086fa08f0b9323d4e3c1ec992e9cebfc1",
+    "selection.json": "bb5e1ea7c03c3550db8af0c6790e1fc6da8b7c10193e1376acea711903e8d8ff",
+    "stage_costs.csv": "02d9a0606c97f5776d39ba4d4e8759a2d39a6f01ba17ed9c7c34ad4fe90d7e76",
+    "summary_all.csv": "ebfe9d396daeab9099825e7ab2be587ba61565464a89fbc40758f30458a2ad3b",
+    "support_graph.csv": "d151fbb4c82bf737cb6b1285aeec4e71303cc38838e898460c1f36acb3d1a44d",
+    "truth_test.parquet": "504f33692174eccaab4bd3bd665655cc2131dd377651825648d4a30c086e50ed"
+  },
+  "kind": "honda_phase3",
+  "runs": {
+    "E01": "e01_methods_r3",
+    "E02": "e02_test",
+    "Q03": "q03_map_r2",
+    "T11": "t11_inventory",
+    "T14": "t14_full",
+    "T18": "t18_cases",
+    "T19": "t19_support",
+    "T20": "t20_training",
+    "T21": "t21_test_r2",
+    "T22": "t22_repro_r2"
+  }
+}

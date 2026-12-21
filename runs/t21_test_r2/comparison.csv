@@ -1,0 +1,9 @@
+scope,method,scored_groups,equal_group_nmae
+all,Blend,15,0.4849144261300884
+all,Linear,15,0.48491442613008845
+all,ExtraTrees,15,7.636852803975048
+all,Seasonal,15,7.7085790251850925
+without_H1.Z20,Blend,15,0.4786580390580063
+without_H1.Z20,Linear,15,0.4786580390580063
+without_H1.Z20,ExtraTrees,15,7.754080560739623
+without_H1.Z20,Seasonal,15,7.80376449471536

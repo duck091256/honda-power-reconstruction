@@ -1,0 +1,132 @@
+{
+  "all_within_budget": true,
+  "all_within_tolerance": true,
+  "baseline_runs": {
+    "E01": "e01_methods_r3",
+    "E02": "e02_test",
+    "T17": "t17_coverage_r2",
+    "T18": "t18_cases",
+    "T19": "t19_support",
+    "T20": "t20_training",
+    "T21": "t21_test_r2"
+  },
+  "checks_passed": 96,
+  "checks_total": 96,
+  "config_sha256": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+  "discrepancies_checked": 65,
+  "isolated_method_benchmarks": {
+    "Blend": {
+      "bin_scenarios": 469062,
+      "cases": 4460,
+      "finite_bin_scenarios": 469062,
+      "method": "Blend",
+      "peak_tree_rss_bytes": 1262219264,
+      "predict_seconds": 0.1545586079982968,
+      "ru_maxrss_bytes": 1262219264,
+      "wall_seconds": 2.9693277789992862
+    },
+    "BoostResidual": {
+      "bin_scenarios": 469062,
+      "cases": 4460,
+      "finite_bin_scenarios": 469062,
+      "method": "BoostResidual",
+      "peak_tree_rss_bytes": 1262219264,
+      "predict_seconds": 1.311556628001199,
+      "ru_maxrss_bytes": 1262219264,
+      "wall_seconds": 7.331937257999925
+    },
+    "ExtraTrees": {
+      "bin_scenarios": 469062,
+      "cases": 4460,
+      "finite_bin_scenarios": 469062,
+      "method": "ExtraTrees",
+      "peak_tree_rss_bytes": 1262219264,
+      "predict_seconds": 2.9740716610012896,
+      "ru_maxrss_bytes": 1262219264,
+      "wall_seconds": 16.624248135000016
+    },
+    "Linear": {
+      "bin_scenarios": 469062,
+      "cases": 4460,
+      "finite_bin_scenarios": 469062,
+      "method": "Linear",
+      "peak_tree_rss_bytes": 1262219264,
+      "predict_seconds": 0.1287444180015882,
+      "ru_maxrss_bytes": 1262219264,
+      "wall_seconds": 2.888434755000162
+    },
+    "PCHIP": {
+      "bin_scenarios": 469062,
+      "cases": 4460,
+      "finite_bin_scenarios": 469062,
+      "method": "PCHIP",
+      "peak_tree_rss_bytes": 1262219264,
+      "predict_seconds": 1.1405995800005257,
+      "ru_maxrss_bytes": 1262219264,
+      "wall_seconds": 4.106673135999699
+    },
+    "RidgeResidual": {
+      "bin_scenarios": 469062,
+      "cases": 4460,
+      "finite_bin_scenarios": 469062,
+      "method": "RidgeResidual",
+      "peak_tree_rss_bytes": 1262219264,
+      "predict_seconds": 0.151926720004667,
+      "ru_maxrss_bytes": 1262219264,
+      "wall_seconds": 5.806767770999613
+    },
+    "Seasonal": {
+      "bin_scenarios": 469062,
+      "cases": 4460,
+      "finite_bin_scenarios": 469062,
+      "method": "Seasonal",
+      "peak_tree_rss_bytes": 1262219264,
+      "predict_seconds": 0.1352073929974722,
+      "ru_maxrss_bytes": 1262219264,
+      "wall_seconds": 2.797775639000065
+    },
+    "SeasonalAdjusted": {
+      "bin_scenarios": 469062,
+      "cases": 4460,
+      "finite_bin_scenarios": 469062,
+      "method": "SeasonalAdjusted",
+      "peak_tree_rss_bytes": 1262219264,
+      "predict_seconds": 0.3862363490006828,
+      "ru_maxrss_bytes": 1262219264,
+      "wall_seconds": 3.283595380999941
+    }
+  },
+  "machine": {
+    "cpu": "AMD Ryzen 7 7735HS with Radeon Graphics",
+    "host": "duck-ASUS-TUF-Gaming-A15-FA507NV-FA507NV",
+    "logical_cpus": 16,
+    "packages": {
+      "duckdb": "1.4.3",
+      "joblib": "1.6.0",
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "psutil": "7.2.2",
+      "pyarrow": "26.0.1",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "streamlit": "1.50.0"
+    },
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+    "ram_bytes": 15423602688
+  },
+  "max_independent_recompute_diff": 3.4924596548080444e-10,
+  "max_prediction_diff_w": 0.0,
+  "repro_runs": {
+    "E01": "t22_repro_e01",
+    "E02": "t22_repro_e02",
+    "T18": "t22_repro_t18",
+    "T19": "t22_repro_t19",
+    "T20": "t22_repro_t20",
+    "T21": "t22_repro_t21"
+  },
+  "tolerance": {
+    "absolute": 1e-08,
+    "relative": 1e-12
+  }
+}

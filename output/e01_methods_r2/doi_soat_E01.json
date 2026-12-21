@@ -1,0 +1,20 @@
+{
+  "run": "e01_methods_r2",
+  "checks": "PASS",
+  "byte_identical_to_first": {
+    "predictions.parquet": "f816f250b67ad7e12cafe7ec813d88c51880cbe331ad785caa3d39fa74a624ce",
+    "model_index.json": "ae5d1526673f1913313ca183d9ac5406228a29451ee23fba0a9d2d8705f7c22c",
+    "experiment.json": "8158bbde77b3d544ff676366963059963a12d1b5f381f72a95e0a9e76f0fde82"
+  },
+  "models": 88,
+  "val_cases": 4686,
+  "val_meters": 40,
+  "val_gap_bins": 186144,
+  "scenario_ticks": 558432,
+  "replayed_case_scores": 70290,
+  "experiment_sha256": "8158bbde77b3d544ff676366963059963a12d1b5f381f72a95e0a9e76f0fde82",
+  "fit_seconds_max": 0.3350226309994468,
+  "val_cases_using_linear_fallback": 0,
+  "artifact_manifest_sha256": "7f589e763616d2d00fed5beaeb7a0b0ce20a415dc00950df24d2d78a88f324c4",
+  "max_mae_w_disagreement": 2.3283064365386963e-10
+}

@@ -1,0 +1,10 @@
+{
+  "cases": 15365,
+  "directed_edges": 440,
+  "gap_bins": 783690,
+  "k_zero_cases": 0,
+  "meters": 71,
+  "meters_with_graph": 44,
+  "meters_with_scale": 44,
+  "scenarios": 46095
+}

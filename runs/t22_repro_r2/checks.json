@@ -1,0 +1,548 @@
+[
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t18_cases",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "original T18 config matches v3.1",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t19_support",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "original T19 config matches v3.1",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t20_training",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "original T20 config matches v3.1",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t21_test_r2",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "original T21 config matches v3.1",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "t18_cases vs t22_repro_t18",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "T18 exact SHA-256 evaluation_config.json",
+    "status": "PASS"
+  },
+  {
+    "actual": "0ebc4e888105b22a9b32f18f8863980e9a12d6cb9f1ffdc475a3fd01f1b1638f",
+    "evidence": "t18_cases vs t22_repro_t18",
+    "expected": "0ebc4e888105b22a9b32f18f8863980e9a12d6cb9f1ffdc475a3fd01f1b1638f",
+    "name": "T18 exact SHA-256 cases.csv",
+    "status": "PASS"
+  },
+  {
+    "actual": "63769b1a6981b981ea1c3c5a9af42eed52582bc0f9120eab7cf505b685c57846",
+    "evidence": "t18_cases vs t22_repro_t18",
+    "expected": "63769b1a6981b981ea1c3c5a9af42eed52582bc0f9120eab7cf505b685c57846",
+    "name": "T18 exact SHA-256 candidate_counts.csv",
+    "status": "PASS"
+  },
+  {
+    "actual": "f5901fcaed38e9503d7913fb3225fe92795ae72e2a10a012465a0437a3c63eea",
+    "evidence": "t18_cases vs t22_repro_t18",
+    "expected": "f5901fcaed38e9503d7913fb3225fe92795ae72e2a10a012465a0437a3c63eea",
+    "name": "T18 exact SHA-256 masked.parquet",
+    "status": "PASS"
+  },
+  {
+    "actual": "20381c4fc68bec16e166d98fd672f028e06878c76d1387c18bbf94d71a20432c",
+    "evidence": "t18_cases vs t22_repro_t18",
+    "expected": "20381c4fc68bec16e166d98fd672f028e06878c76d1387c18bbf94d71a20432c",
+    "name": "T18 exact SHA-256 truth.parquet",
+    "status": "PASS"
+  },
+  {
+    "actual": "230a4097ec0287dd7f3c287123348d286f68cd1be1cf295eb3e30c6ffc54ac4e",
+    "evidence": "t18_cases vs t22_repro_t18",
+    "expected": "230a4097ec0287dd7f3c287123348d286f68cd1be1cf295eb3e30c6ffc54ac4e",
+    "name": "T18 exact SHA-256 summary.json",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "t19_support vs t22_repro_t19",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "T19 exact SHA-256 evaluation_config.json",
+    "status": "PASS"
+  },
+  {
+    "actual": "854978c802e7707d9ceb00d3daac8d8086fa08f0b9323d4e3c1ec992e9cebfc1",
+    "evidence": "t19_support vs t22_repro_t19",
+    "expected": "854978c802e7707d9ceb00d3daac8d8086fa08f0b9323d4e3c1ec992e9cebfc1",
+    "name": "T19 exact SHA-256 scales.csv",
+    "status": "PASS"
+  },
+  {
+    "actual": "d151fbb4c82bf737cb6b1285aeec4e71303cc38838e898460c1f36acb3d1a44d",
+    "evidence": "t19_support vs t22_repro_t19",
+    "expected": "d151fbb4c82bf737cb6b1285aeec4e71303cc38838e898460c1f36acb3d1a44d",
+    "name": "T19 exact SHA-256 support_graph.csv",
+    "status": "PASS"
+  },
+  {
+    "actual": "6676efa72ccb8f18da521855224f2c89324730c027567e191a0da587bf9d5835",
+    "evidence": "t19_support vs t22_repro_t19",
+    "expected": "6676efa72ccb8f18da521855224f2c89324730c027567e191a0da587bf9d5835",
+    "name": "T19 exact SHA-256 masks.parquet",
+    "status": "PASS"
+  },
+  {
+    "actual": "ccfbde478025c5b4f8996ea36d8e727a74cbf1267fa450da0e5d3b08a72c9762",
+    "evidence": "t19_support vs t22_repro_t19",
+    "expected": "ccfbde478025c5b4f8996ea36d8e727a74cbf1267fa450da0e5d3b08a72c9762",
+    "name": "T19 exact SHA-256 mask_bins.parquet",
+    "status": "PASS"
+  },
+  {
+    "actual": "168937880307cfef44c02977f59fbed1ff3abe261b949f7a5f4f78c6a4f5022d",
+    "evidence": "t19_support vs t22_repro_t19",
+    "expected": "168937880307cfef44c02977f59fbed1ff3abe261b949f7a5f4f78c6a4f5022d",
+    "name": "T19 exact SHA-256 pair_counts.csv",
+    "status": "PASS"
+  },
+  {
+    "actual": "29eedf0a97dec1dc6e8094ab09ab1bbd8518e9e9dd38a16702b8e6d7e59fb3ef",
+    "evidence": "t19_support vs t22_repro_t19",
+    "expected": "29eedf0a97dec1dc6e8094ab09ab1bbd8518e9e9dd38a16702b8e6d7e59fb3ef",
+    "name": "T19 exact SHA-256 summary.json",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "t20_training vs t22_repro_t20",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "T20 exact SHA-256 evaluation_config.json",
+    "status": "PASS"
+  },
+  {
+    "actual": "4ba6c612c0301cee3fbc5a382bf366cc7d3ac480def875ebd449d54381df4000",
+    "evidence": "t20_training vs t22_repro_t20",
+    "expected": "4ba6c612c0301cee3fbc5a382bf366cc7d3ac480def875ebd449d54381df4000",
+    "name": "T20 exact SHA-256 profiles.json",
+    "status": "PASS"
+  },
+  {
+    "actual": "bb5e1ea7c03c3550db8af0c6790e1fc6da8b7c10193e1376acea711903e8d8ff",
+    "evidence": "t20_training vs t22_repro_t20",
+    "expected": "bb5e1ea7c03c3550db8af0c6790e1fc6da8b7c10193e1376acea711903e8d8ff",
+    "name": "T20 exact SHA-256 selection.json",
+    "status": "PASS"
+  },
+  {
+    "actual": "18b62ea5a821f25b0b3305b45f4ae4d6aa73149a73bea169331ed1e0027d2edf",
+    "evidence": "t20_training vs t22_repro_t20",
+    "expected": "18b62ea5a821f25b0b3305b45f4ae4d6aa73149a73bea169331ed1e0027d2edf",
+    "name": "T20 exact SHA-256 seasonal_usage.csv",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "structural_diffs=0, exact_joblib_sha256=44/44",
+    "expected": true,
+    "name": "T20 model_index structure",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "exact SHA-256 match",
+    "expected": true,
+    "name": "T20 validation_cases.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "exact SHA-256 match",
+    "expected": true,
+    "name": "T20 validation_groups.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "t21_test_r2 vs t22_repro_t21",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "T21 exact SHA-256 evaluation_config.json",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "unmatched_keys=0, meta_diff=0, value_viols=0",
+    "expected": true,
+    "name": "T21 predictions.parquet within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "T21 predictions.parquet[Blend] within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "T21 predictions.parquet[ExtraTrees] within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "T21 predictions.parquet[Linear] within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "T21 predictions.parquet[Seasonal] within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "exact SHA-256 match",
+    "expected": true,
+    "name": "T21 case_scores.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "exact SHA-256 match",
+    "expected": true,
+    "name": "T21 mask_deltas.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "within tolerance",
+    "expected": true,
+    "name": "T21 by_meter.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "within tolerance",
+    "expected": true,
+    "name": "T21 summary.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "within tolerance",
+    "expected": true,
+    "name": "T21 mask_effect.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "within tolerance",
+    "expected": true,
+    "name": "T21 comparison.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "independent_recompute:t22_repro_t21/case_scores.csv matches exported",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "independent_recompute:t22_repro_t21/summary.csv matches exported",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "independent_recompute:t22_repro_t21/comparison.csv matches exported",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "independent_recompute:t22_repro_t21/mask_effect.csv matches exported",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "e01_methods_r3 vs t22_repro_e01",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "E01 exact SHA-256 evaluation_config.json",
+    "status": "PASS"
+  },
+  {
+    "actual": "8158bbde77b3d544ff676366963059963a12d1b5f381f72a95e0a9e76f0fde82",
+    "evidence": "e01_methods_r3 vs t22_repro_e01",
+    "expected": "8158bbde77b3d544ff676366963059963a12d1b5f381f72a95e0a9e76f0fde82",
+    "name": "E01 exact SHA-256 experiment.json",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "structural_diffs=0, exact_joblib_sha256=88/88",
+    "expected": true,
+    "name": "E01 model_index structure",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "unmatched_keys=0, total_viols=0",
+    "expected": true,
+    "name": "E01 predictions.parquet within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "E01 predictions.parquet[Linear] within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "E01 predictions.parquet[PCHIP] within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "E01 predictions.parquet[SeasonalAdjusted] within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "E01 predictions.parquet[RidgeResidual] within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "E01 predictions.parquet[BoostResidual] within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "exact SHA-256 match",
+    "expected": true,
+    "name": "E01 validation_cases.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "within tolerance",
+    "expected": true,
+    "name": "E01 validation_groups.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "within tolerance",
+    "expected": true,
+    "name": "E01 comparison.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "e02_test vs t22_repro_e02",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "E02 exact SHA-256 evaluation_config.json",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "transfer_protocol.json",
+    "expected": true,
+    "name": "E02 transfer protocol semantics match",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "unmatched_keys=0, meta_diff=0, value_viols=0",
+    "expected": true,
+    "name": "E02 predictions.parquet within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "E02 predictions.parquet[BoostResidual] within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "E02 predictions.parquet[Linear] within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "E02 predictions.parquet[PCHIP] within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "E02 predictions.parquet[RidgeResidual] within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "E02 predictions.parquet[SeasonalAdjusted] within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "exact SHA-256 match",
+    "expected": true,
+    "name": "E02 case_scores.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "exact SHA-256 match",
+    "expected": true,
+    "name": "E02 mask_deltas.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "within tolerance",
+    "expected": true,
+    "name": "E02 by_meter.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "within tolerance",
+    "expected": true,
+    "name": "E02 summary.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "within tolerance",
+    "expected": true,
+    "name": "E02 mask_effect.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "within tolerance",
+    "expected": true,
+    "name": "E02 comparison.csv within tolerance",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "independent_recompute:t22_repro_e02/case_scores.csv matches exported",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "independent_recompute:t22_repro_e02/summary.csv matches exported",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "independent_recompute:t22_repro_e02/comparison.csv matches exported",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "viols=0",
+    "expected": true,
+    "name": "independent_recompute:t22_repro_e02/mask_effect.csv matches exported",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t22_repro_r2/bench_Linear.log",
+    "expected": 0,
+    "name": "per-method bench Linear exit code",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t22_repro_r2/bench_Seasonal.log",
+    "expected": 0,
+    "name": "per-method bench Seasonal exit code",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t22_repro_r2/bench_Blend.log",
+    "expected": 0,
+    "name": "per-method bench Blend exit code",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t22_repro_r2/bench_ExtraTrees.log",
+    "expected": 0,
+    "name": "per-method bench ExtraTrees exit code",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t22_repro_r2/bench_PCHIP.log",
+    "expected": 0,
+    "name": "per-method bench PCHIP exit code",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t22_repro_r2/bench_SeasonalAdjusted.log",
+    "expected": 0,
+    "name": "per-method bench SeasonalAdjusted exit code",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t22_repro_r2/bench_RidgeResidual.log",
+    "expected": 0,
+    "name": "per-method bench RidgeResidual exit code",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t22_repro_r2/bench_BoostResidual.log",
+    "expected": 0,
+    "name": "per-method bench BoostResidual exit code",
+    "status": "PASS"
+  }
+]

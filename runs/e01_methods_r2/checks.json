@@ -1,0 +1,105 @@
+[
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full",
+    "expected": true,
+    "name": "locked upstream t14_full",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t18_cases",
+    "expected": true,
+    "name": "locked upstream t18_cases",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t19_support",
+    "expected": true,
+    "name": "T19 checks passed",
+    "status": "PASS"
+  },
+  {
+    "actual": [
+      "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+      "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456"
+    ],
+    "evidence": "evaluation_config.json",
+    "expected": [
+      "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+      "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456"
+    ],
+    "name": "configuration agrees across stages",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t19_support",
+    "expected": true,
+    "name": "T20 upstream t19_support",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t18_cases",
+    "expected": true,
+    "name": "T20 upstream t18_cases",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full",
+    "expected": true,
+    "name": "T20 upstream t14_full",
+    "status": "PASS"
+  },
+  {
+    "actual": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "evidence": "experiment.json",
+    "expected": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+    "name": "v3.1 protocol pinned",
+    "status": "PASS"
+  },
+  {
+    "actual": [
+      "fit",
+      "val"
+    ],
+    "evidence": "experiment.json",
+    "expected": [
+      "fit",
+      "val"
+    ],
+    "name": "registered domains",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "predictions.parquet",
+    "expected": 0,
+    "name": "prediction keys exactly match T18 val and T19 levels",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "validation_cases.csv",
+    "expected": true,
+    "name": "Linear reproduces T20 case MAE within 1e-8 W",
+    "status": "PASS"
+  },
+  {
+    "actual": 0,
+    "evidence": "validation_groups.csv",
+    "expected": 0,
+    "name": "eight paired methods have finite scores",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "run_manifest.json",
+    "expected": true,
+    "name": "run artifacts within budget",
+    "status": "PASS"
+  }
+]

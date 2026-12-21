@@ -1,0 +1,50 @@
+[
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t14_full",
+    "expected": true,
+    "name": "locked upstream t14_full",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t18_cases",
+    "expected": true,
+    "name": "locked upstream t18_cases",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "/home/duck/Downloads/Vice - Download/StudyWithVKU/StudyWithVKU/ThirdYear/big-data/honda-power-reconstruction/runs/t19_support",
+    "expected": true,
+    "name": "T19 checks passed",
+    "status": "PASS"
+  },
+  {
+    "actual": [
+      "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+      "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456"
+    ],
+    "evidence": "evaluation_config.json",
+    "expected": [
+      "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+      "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456"
+    ],
+    "name": "configuration agrees across stages",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "pilot.json",
+    "expected": true,
+    "name": "four pilots trained and validated",
+    "status": "PASS"
+  },
+  {
+    "actual": true,
+    "evidence": "model_index.json",
+    "expected": true,
+    "name": "indexed models reload",
+    "status": "PASS"
+  }
+]

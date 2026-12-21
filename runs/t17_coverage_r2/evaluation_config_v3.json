@@ -1,0 +1,119 @@
+{
+  "version": "v3",
+  "splits": {
+    "fit": {
+      "start_utc": "2020-04-01T00:00:00Z",
+      "end_utc": "2023-06-24T00:00:00Z"
+    },
+    "val": {
+      "start_utc": "2023-07-01T00:00:00Z",
+      "end_utc": "2023-09-24T00:00:00Z"
+    },
+    "test": {
+      "start_utc": "2023-10-01T00:00:00Z",
+      "end_utc": "2024-01-01T00:00:00Z"
+    },
+    "buffer_days": 7
+  },
+  "gap_bins": [
+    1,
+    4,
+    24,
+    96,
+    288
+  ],
+  "cap_per_meter_per_duration": 30,
+  "seed": 42,
+  "selection": "ascending SHA-256 of seed|meter|start UTC|n_bins; disjoint hidden bins within split, meter and duration; all gap bins and one valid edge bin on each side within the same split",
+  "context_each_side_bins": 4,
+  "support_graph": {
+    "residual_baseline": "fit_weekday_quarter_median",
+    "min_common_fit_bins": 1000,
+    "max_donors": 10,
+    "ranking": "descending abs(spearman_rho), tie-break ascending meter_id",
+    "mask_levels": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "mask_rule": "ceil(K * level) top ranked available donors with >=1 valid_ref bin inside target gap"
+  },
+  "methods": [
+    "Linear",
+    "Seasonal",
+    "Blend",
+    "ExtraTrees"
+  ],
+  "seasonal_fallback": [
+    "weekday_slot",
+    "slot",
+    "meter"
+  ],
+  "blend": {
+    "alpha_grid": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "selection_mask_level": 0.0,
+    "selection_metric": "equal_meter_mean_nmae",
+    "tie_break": "largest_alpha"
+  },
+  "extratrees": {
+    "param_grid": [
+      {
+        "n_estimators": 100,
+        "min_samples_leaf": 2
+      },
+      {
+        "n_estimators": 100,
+        "min_samples_leaf": 10
+      },
+      {
+        "n_estimators": 200,
+        "min_samples_leaf": 2
+      },
+      {
+        "n_estimators": 200,
+        "min_samples_leaf": 10
+      }
+    ],
+    "seed": 42,
+    "training_mask_levels": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "max_fit_cases_per_meter_per_duration": 30,
+    "max_examples_per_case": 256,
+    "max_fit_examples_per_meter": 12000,
+    "min_fit_examples_per_meter": 64,
+    "selection_metric": "equal_group_mean_of_equal_meter_mean_nmae",
+    "tie_break": "smaller n_estimators, then larger min_samples_leaf",
+    "pilot_meters": [
+      "H1.Z11",
+      "H1.Z12",
+      "H1.Z20",
+      "H1.Z24"
+    ]
+  },
+  "scale": {
+    "floor_w": 1.0,
+    "definition": "max(1.0, mean_fit_valid(|power_w|))"
+  },
+  "tolerance": {
+    "relative": 1e-12,
+    "absolute": 1e-08
+  },
+  "budget": {
+    "threads": 2,
+    "spark_master": "local[2]",
+    "driver_heap_mib": 512,
+    "tree_rss_limit_bytes": 3221225472,
+    "scratch_limit_bytes": 4294967296,
+    "artifact_cap_mib_per_run": 1024,
+    "fit_seconds_per_meter_limit": 120
+  }
+}
