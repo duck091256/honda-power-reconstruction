@@ -1,1 +1,6 @@
 streamlit==1.50.0
+duckdb==1.4.3
+pyarrow==26.0.1
+pandas==2.3.3
+altair==5.5.0
+numpy==2.5.5

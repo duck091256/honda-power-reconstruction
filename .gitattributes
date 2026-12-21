@@ -1,0 +1,10 @@
+# Keep source and configuration hashes stable across checkouts.
+*.py text eol=lf
+configs/*.json text eol=lf
+
+# Preserve bytes registered in run manifests, including CSV line endings.
+runs/** -text
+runs/**/*.csv -text whitespace=cr-at-eol
+output/** -text
+# Pandas aligns printed tables with spaces in captured audit logs.
+output/**/*.log whitespace=-blank-at-eol
