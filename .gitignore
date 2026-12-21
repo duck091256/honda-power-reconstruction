@@ -1,9 +1,11 @@
 .venv/
 .runtime/
-runs/
 __pycache__/
 .pytest_cache/
-
-output/playwright/
-
+.ruff_cache/
 .playwright-cli/
+
+# Keep generated files local unless explicitly selected for the dev branch.
+runs/
+output/
+*.joblib

@@ -1,0 +1,13 @@
+{
+  "id": "E01",
+  "evaluation_config_sha256": "5a615cddbc83b9fd9b8aa357f9f4a481b7247a31e3cf1f587df2135532b7c456",
+  "training_split": "fit",
+  "evaluation_split": "val",
+  "temporal_methods": ["PCHIP", "SeasonalAdjusted"],
+  "ridge": {"alpha": 10.0, "solver": "svd"},
+  "boosting": {"loss": "absolute_error", "max_iter": 100, "learning_rate": 0.06, "max_leaf_nodes": 15, "min_samples_leaf": 30, "l2_regularization": 1.0, "early_stopping": false, "random_state": 42},
+  "residual_target": "(reference - linear) / target_fit_scale",
+  "primary_metric": "mean across five lengths and three mask levels of equal-meter mean case nMAE",
+  "sensitivity_exclude_each": ["H2.Z62", "H1.Z20"],
+  "selection": "fixed settings; no grid search or validation refit"
+}

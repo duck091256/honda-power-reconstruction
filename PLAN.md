@@ -18,7 +18,7 @@ Nguồn P + metadata + nhật ký → kiểm tra và chuẩn hóa UTC → Spark 
 
 **Rủi ro ảnh hưởng quyết định.** Thiếu bằng chứng đơn vị, timezone hoặc cách tạo tham chiếu sẽ chặn tính sai số Honda. Thiếu RAM/đĩa thì chia việc đọc theo tệp hoặc kỳ thời gian, ghi quy mô đã xử lý. Nếu rubric yêu cầu cluster, ghi ở T01 rồi bổ sung bước kiểm tra triển khai trên hạ tầng được cấp. Quy mô 57 kênh trong bài báo dùng để đối chiếu thiết kế.
 
-**Chỗ bắt đầu đọc.** Bài chính §3.1, §4.1–4.2 giải thích tham chiếu, điện năng và hai baseline. Phụ lục S1–S2, S7–S8 giải thích đơn vị, chia thời gian, cách báo chi phí và phạm vi tái tạo. Hai bản thảo trên máy chuẩn bị là [bài chính](/home/duck/Downloads/main_paper.md) và [phụ lục](/home/duck/Downloads/supplementary_material.md). Khi chuyển máy, đăng ký lại vị trí tài liệu và nguồn dữ liệu tại T01.
+**Chỗ bắt đầu đọc.** Bài chính §3.1, §4.1–4.2 giải thích tham chiếu, điện năng và hai baseline. Phụ lục S1–S2, S7–S8 giải thích đơn vị, chia thời gian, cách báo chi phí và phạm vi tái tạo. Hai bản thảo trên máy chuẩn bị là `main_paper.md` và `supplementary_material.md`. Khi chuyển máy, đăng ký lại vị trí tài liệu và nguồn dữ liệu tại T01.
 
 T01–T02 chốt pilot bốn kênh điện trong quý I/2023 UTC trên bản nguồn cục bộ. ETL xử lý tuần tự trong ngân sách Spark local hai luồng và heap 512 MiB. Benchmark báo thời gian trên đúng panel pilot này. Rubric chính thức chưa có trong workspace. Xem [kiểm kê](docs/feasibility.md).
 
@@ -32,3 +32,15 @@ Kiểm kê theo bảng thiết bị Honda, mở rộng xử lý theo công tơ, 
 Khóa panel T14 và khoảng nhật ký T11. Xác minh đợt chất lượng và kênh hỗ trợ trên fixture với hai công cụ, rồi dựng và đối soát theo thứ tự 4, 16 và 71 kênh trên toàn lịch sử từng kênh. Đo dựng bảng và tra chi tiết riêng trên cùng đầu vào. Đóng gói demo theo tháng sau khi so nội dung của lượt tái tạo. Tiêu chí nghiệm thu theo [đề xuất](docs/de_xuat_ban_do_chat_luong.md).
 
 Lượt Q03 đầu gặp giới hạn bộ nhớ nội bộ DuckDB khi tính hai cửa sổ cho 71 kênh. Dùng một cửa sổ xác định đợt bằng hiệu giữa mốc UTC và vị trí trong luồng cùng công tơ/trạng thái. Các phép đếm và ngân sách giữ theo Q01. Spark và DuckDB dùng cùng truy vấn logic và kiểm lại fixture.
+
+## Giai đoạn 3 · T16–T23
+
+[Đặc tả](SPEC.md#giai-doan-3) và [sổ công việc](TASK.md#giai-doan-3) ghi cách chọn ca dài đến 72 giờ, xếp hạng công tơ hỗ trợ và so sánh ba mức che. T20 chọn cấu hình trên kiểm định. T21 chấm quý IV/2023. T22 dựng lại chuỗi xử lý và T23 bàn giao demo cùng [kết quả đã đối soát](STATUS.md).
+
+### E01 · Thử nghiệm bổ sung sau T20
+
+So bốn phương pháp mới với các phương pháp T20 trên cùng khóa kiểm định. Xem mức che và khoảng trống dài riêng, kiểm độ nhạy theo công tơ. T21 dùng giao thức và khóa T20 đã đăng ký.
+
+### E02 · Kiểm tra trên quý IV sau audit E01
+
+T21 chấm bốn phương pháp T20. E02 là lượt riêng cho cả bốn phương pháp E01 so với Linear, dùng nguyên mô hình, tham số và ba mặt nạ. Đăng ký trước khi chấm Q4 để kiểm tra liệu lợi thế 24–72 giờ ở kiểm định có lặp lại. [Giao thức và hash](configs/extension_e02.json)
