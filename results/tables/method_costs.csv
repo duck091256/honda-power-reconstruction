@@ -1,0 +1,9 @@
+method,study,fit_meters,fit_examples_total,fit_total_s_orig,fit_max_meter_s_orig,fit_total_s_repro,fit_max_meter_s_repro,model_storage_mib,q4_cases,q4_bin_scenarios,q4_predict_s_orig,q4_predict_s_repro,isolated_q4_wall_s,isolated_q4_predict_s,isolated_q4_peak_rss_mib,notes
+Linear,T21,0,0,0.0,0.0,0.0,0.0,0.0,4460,469062,,,3.9562,0.1325,331.06,Target-only; no learned model weights
+Seasonal,T21,0,0,0.0,0.0,0.0,0.0,0.981,4460,469062,,,3.0764,0.1328,329.29,Target-only; no learned model weights; shares fit profiles.json (0.98 MiB)
+Blend,T21,0,0,0.0,0.0,0.0,0.0,0.981,4460,469062,,,2.7346,0.1371,331.34,Target-only; no learned model weights; shares fit profiles.json (0.98 MiB); alpha=1.0 on all 5 lengths (identical predictions to Linear)
+ExtraTrees,T21,44,507030,56.984,1.5616,58.699,1.6604,926.951,4460,469062,3.2793,2.8182,14.2859,2.6738,583.7,"grid+refit orig=228.64s (max 6.79s/meter), repro=237.85s (max 7.07s/meter)"
+PCHIP,E02,0,0,0.0,0.0,0.0,0.0,0.0,4460,469062,,,3.444,1.0428,329.23,Target-only; no learned model weights
+SeasonalAdjusted,E02,0,0,0.0,0.0,0.0,0.0,0.981,4460,469062,,,2.916,0.3676,329.32,Target-only; no learned model weights; shares fit profiles.json (0.98 MiB)
+RidgeResidual,E02,44,507030,13.1126,0.4349,13.8745,0.4226,0.066,4460,469062,0.1676,0.1425,4.5726,0.0981,354.82,E01 costs.csv records combined Ridge+Boost fit_s per meter; Q4 inference_cost.csv is per-model
+BoostResidual,E02,44,507030,13.1126,0.4349,13.8745,0.4226,3.56,4460,469062,1.4505,1.3119,6.0635,1.1641,357.34,E01 costs.csv records combined Ridge+Boost fit_s per meter; Q4 inference_cost.csv is per-model

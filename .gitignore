@@ -9,3 +9,12 @@ __pycache__/
 runs/
 output/
 *.joblib
+
+# Local tools and private settings
+graphify-out/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.py[cod]
+.DS_Store

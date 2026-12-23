@@ -1,10 +1,10 @@
 # Tổng kết và hướng dẫn bảo vệ đồ án Big Data Honda
 
-Đồ án đã có pipeline Spark, bộ đánh giá có thể tái tạo và demo Streamlit để bảo vệ kỹ thuật. Sổ việc ghi hoàn tất T01–T23, Q01–Q05 và E01–E02. Bài nói dưới đây giả định **8 phút, gồm 2 phút demo**. Đối chiếu thời lượng, mẫu slide và yêu cầu về cụm Spark với rubric của học phần. [Sổ công việc](../TASK.md) · [Nghiệm thu](../REVIEW.md) · [Yêu cầu học phần đã kiểm](feasibility.md)
+Đồ án đã có pipeline Spark, bộ đánh giá có thể tái tạo và demo Streamlit để bảo vệ kỹ thuật. Sổ việc ghi hoàn tất T01–T23, Q01–Q05 và E01–E02. Bài nói dưới đây giả định **8 phút, gồm 2 phút demo**. Đối chiếu thời lượng, mẫu slide và yêu cầu về cụm Spark với rubric của học phần. [Sổ công việc](project/TASK.md) · [Nghiệm thu](project/REVIEW.md) · [Yêu cầu học phần đã kiểm](project/feasibility.md)
 
 ## Bài toán và kết quả
 
-Chuyên viên năng lượng cần ước lượng lại công suất và điện năng của một công tơ sau khi một khoảng gián đoạn đã kết thúc. Nhóm dựng bảng công suất tác dụng 15 phút từ dữ liệu Honda, thử tám phương pháp trên các khoảng có đáp án, rồi đo ảnh hưởng khi dữ liệu từ các công tơ hỗ trợ cũng bị che. [Đặc tả](../SPEC.md)
+Chuyên viên năng lượng cần ước lượng lại công suất và điện năng của một công tơ sau khi một khoảng gián đoạn đã kết thúc. Nhóm dựng bảng công suất tác dụng 15 phút từ dữ liệu Honda, thử tám phương pháp trên các khoảng có đáp án, rồi đo ảnh hưởng khi dữ liệu từ các công tơ hỗ trợ cũng bị che. [Đặc tả](project/SPEC.md)
 
 ```text
 71 tệp gzip công suất P
@@ -17,11 +17,11 @@ Chuyên viên năng lượng cần ước lượng lại công suất và điệ
 
 | Nội dung | Kết quả để trình bày |
 | --- | --- |
-| Quy mô xử lý | **208.746.721 dòng đầu vào từ 71 tệp P**. Các số **71 nguồn P**, **51 công tơ có ô tham chiếu** và **39 công tơ có ca Q4** là ba mẫu số ở ba bước. Bản thảo báo cáo **57 kênh** trong panel đã kiểm định của bài báo. [Manifest T14](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t14_full/run_manifest.json) · [Phễu dữ liệu T23](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t23_delivery_r4/report.md) |
+| Quy mô xử lý | **208.746.721 dòng đầu vào từ 71 tệp P**. Các số **71 nguồn P**, **51 công tơ có ô tham chiếu** và **39 công tơ có ca Q4** là ba mẫu số ở ba bước. Bản thảo báo cáo **57 kênh** trong panel đã kiểm định của bài báo. [Manifest T14](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t14_full/run_manifest.json) · [Phễu dữ liệu T23](../results/report.md) |
 | Phần Big Data | Spark chạy `local[2]`, chia việc theo công tơ và ghi Parquet kèm checkpoint. Ở phép đo T13 với **16 công tơ × 12 tháng**, **7.145.599 dòng trong kỳ**, dựng và ghi panel trung vị **2,815 giây Spark / 7,262 giây DuckDB**, truy vấn **0,164 / 0,012 giây**. Hai công cụ dùng hai luồng, mỗi số là trung vị ba lượt trên máy cục bộ. [Mã dựng panel](../src/honda/scale.py) · [Benchmark T13/T15](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t15_delivery/report.md) |
-| So sánh Q4/2023 | **4.460 ca**, **39 công tơ**, **156.354 ô tham chiếu**, trải trên 5 độ dài và 3 mức che. **Linear và Blend 0,4849**, **BoostResidual 0,5054**, **PCHIP 0,5060**. Đây là nMAE tổng hợp, thấp hơn là tốt hơn. Blend chọn trọng số 1 cho Linear ở cả 5 độ dài. Cả tám phương pháp có dự đoán cho toàn bộ ca đã chọn ở cả ba mức. [Audit Q4](https://github.com/duck091256/honda-power-reconstruction/blob/dev/output/q4_audit/ket_qua_Q4.md) · [Bảng xếp hạng](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t23_delivery_r4/bundle/comparison_all.csv) |
-| Khi mất kênh hỗ trợ | Với BoostResidual, che 100% so với 0% làm nMAE **tăng 0,0253** ở nhóm **72 giờ** (154 ca, 18 công tơ), và **giảm 0,0129** ở nhóm **24 giờ** (819 ca, 37 công tơ). Hai phép so ghép cặp trên cùng ca, lấy trung bình đều theo công tơ. [Biểu đồ ΔnMAE](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t23_delivery_r4/charts/mask_effect_delta_nmae.svg) |
-| Đợt thiếu tự nhiên | Trong **136.514 đợt** toàn lịch sử, **97,22%** dài dưới 1 giờ. **103.239/136.514 đợt (75,63%)** có ít nhất một công tơ khác hợp lệ suốt đợt. Riêng nhóm từ 72 giờ chỉ có **74/256 đợt (28,91%)** đạt điều kiện này. Đây là số đo độ phủ quan sát. [Bảng Q03](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t23_delivery_r4/bundle/q03_bucket_summary.csv) |
+| So sánh Q4/2023 | **4.460 ca**, **39 công tơ**, **156.354 ô tham chiếu**, trải trên 5 độ dài và 3 mức che. **Linear và Blend 0,4849**, **BoostResidual 0,5054**, **PCHIP 0,5060**. Đây là nMAE tổng hợp, thấp hơn là tốt hơn. Blend chọn trọng số 1 cho Linear ở cả 5 độ dài. Cả tám phương pháp có dự đoán cho toàn bộ ca đã chọn ở cả ba mức. [Audit Q4](https://github.com/duck091256/honda-power-reconstruction/blob/dev/output/q4_audit/ket_qua_Q4.md) · [Bảng xếp hạng](../results/tables/comparison_all.csv) |
+| Khi mất kênh hỗ trợ | Với BoostResidual, che 100% so với 0% làm nMAE **tăng 0,0253** ở nhóm **72 giờ** (154 ca, 18 công tơ), và **giảm 0,0129** ở nhóm **24 giờ** (819 ca, 37 công tơ). Hai phép so ghép cặp trên cùng ca, lấy trung bình đều theo công tơ. [Biểu đồ ΔnMAE](../results/charts/mask_effect_delta_nmae.svg) |
+| Đợt thiếu tự nhiên | Trong **136.514 đợt** toàn lịch sử, **97,22%** dài dưới 1 giờ. **103.239/136.514 đợt (75,63%)** có ít nhất một công tơ khác hợp lệ suốt đợt. Riêng nhóm từ 72 giờ chỉ có **74/256 đợt (28,91%)** đạt điều kiện này. Đây là số đo độ phủ quan sát. [Bảng Q03](../results/tables/q03_bucket_summary.csv) |
 | Tái tạo | T22 dựng lại từ bảng 15 phút qua sáu bước, đạt **78/78 kiểm tra** ở lượt đối soát r2. Sai khác lớn nhất giữa các dự đoán Q4 gốc và tái tạo là **0,0 W**. [Báo cáo T22](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t22_repro_r2/reproduction.json) |
 
 ## Kịch bản 8 phút
@@ -44,7 +44,7 @@ Chuyên viên năng lượng cần ước lượng lại công suất và điệ
 
 ## Demo trên máy bảo vệ
 
-Từ thư mục gốc nhánh `dev` đã có `.venv`, chạy lệnh dưới đây. Trên máy khác, giải nén ZIP, cài trước phụ thuộc Python 3.12 theo README đi kèm, chạy `verify_demo.py` rồi mở Streamlit. Demo đọc các bảng đã xuất và chạy cục bộ. [Gói ZIP T23](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t23_delivery_r4/honda-phase3-demo.zip) · [Hướng dẫn dự án](../README.md)
+Từ thư mục gốc nhánh `dev` đã có `.venv`, chạy lệnh dưới đây. Trên máy khác, giải nén ZIP, cài trước phụ thuộc Python 3.12 theo README đi kèm, chạy `verify_demo.py` rồi mở Streamlit. Demo đọc các bảng đã xuất và chạy cục bộ. [Gói ZIP T23](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t23_delivery_r4/honda-phase3-demo.zip) · [Hướng dẫn dự án](reproduce.md)
 
 ```bash
 .venv/bin/python -m streamlit run app/main.py --server.address=127.0.0.1 --browser.gatherUsageStats=false -- --bundle runs/t23_delivery_r4/bundle
@@ -56,7 +56,7 @@ Từ thư mục gốc nhánh `dev` đã có `.venv`, chạy lệnh dưới đây
 4. Mở tab **Đợt thiếu tự nhiên thực tế**. Chọn ví dụ **H3.Z48, 72,5 giờ** có **290/290 ô** được ít nhất một kênh khác hỗ trợ. Nếu còn thời gian, chọn **H3.Z71, 73,5 giờ**, có **0/294 ô** được hỗ trợ. Trình bày số kênh và nguyên nhân loại ô. Các đợt này thiếu tham chiếu để chấm sai số.
 5. Nếu hội đồng hỏi về nhóm rỗng, chọn **H1.Z10**, **72 giờ**. Chuỗi hợp lệ dài nhất là **192 ô**, trong khi một ca cần **288 ô che + 2 ô biên = 290 ô**.
 
-Mở sẵn [ảnh demo](https://github.com/duck091256/honda-power-reconstruction/blob/dev/output/playwright/honda-phase3-demo.png) và [biểu đồ sai số theo độ dài](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t23_delivery_r4/charts/nmae_by_duration_mask.svg) để dự phòng. Gói ZIP đã được kiểm lại sau giải nén, gồm hash của 29 tệp, đổi mức che, bật tham chiếu, nhóm rỗng, hai ví dụ đợt thật và bốn SVG.
+Mở sẵn [ảnh demo](https://github.com/duck091256/honda-power-reconstruction/blob/dev/output/playwright/honda-phase3-demo.png) và [biểu đồ sai số theo độ dài](../results/charts/nmae_by_duration_mask.svg) để dự phòng. Gói ZIP đã được kiểm lại sau giải nén, gồm hash của 29 tệp, đổi mức che, bật tham chiếu, nhóm rỗng, hai ví dụ đợt thật và bốn SVG.
 
 ## Câu phản biện và câu trả lời
 
@@ -66,7 +66,7 @@ Mở sẵn [ảnh demo](https://github.com/duck091256/honda-power-reconstruction
 
 **Có rò rỉ dữ liệu khi dùng điểm sau khoảng trống?** Bài toán được đặt sau khi khoảng gián đoạn kết thúc, nên hai ô sát biên nằm trong dữ liệu được phép dùng. Các giá trị thật bên trong khoảng che được giữ riêng đến bước chấm. Với yêu cầu dự báo theo thời gian thực, cần thiết kế quy trình chỉ dùng dữ liệu đến thời điểm dự đoán.
 
-**nMAE 0,4849 nghĩa là gì?** Với mỗi ca, lấy MAE theo W chia cho thang của công tơ, là trung bình `|P|` trên miền fit với sàn 1 W. Sau đó lấy trung bình ca trong từng công tơ, trung bình đều giữa các công tơ đủ điểm, rồi trung bình đều qua 15 nhóm độ dài × mức che. Đây là sai số chuẩn hóa không đơn vị. `H2.Z62` có thang fit 14,76 W. Khi tính độ nhạy bằng cách bỏ công tơ này, điểm Linear tổng hợp đổi từ 0,4849 xuống 0,2964. Riêng nhóm 72 giờ, nMAE đều công tơ sau khi bỏ là 0,1684 trên 140 ca và 17 công tơ. [Cách tính và độ nhạy](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t23_delivery_r4/report.md)
+**nMAE 0,4849 nghĩa là gì?** Với mỗi ca, lấy MAE theo W chia cho thang của công tơ, là trung bình `|P|` trên miền fit với sàn 1 W. Sau đó lấy trung bình ca trong từng công tơ, trung bình đều giữa các công tơ đủ điểm, rồi trung bình đều qua 15 nhóm độ dài × mức che. Đây là sai số chuẩn hóa không đơn vị. `H2.Z62` có thang fit 14,76 W. Khi tính độ nhạy bằng cách bỏ công tơ này, điểm Linear tổng hợp đổi từ 0,4849 xuống 0,2964. Riêng nhóm 72 giờ, nMAE đều công tơ sau khi bỏ là 0,1684 trên 140 ca và 17 công tơ. [Cách tính và độ nhạy](../results/report.md)
 
 **Vì sao 50% che năm công tơ trong demo? Chọn công tơ hỗ trợ bằng cách nào?** Nhóm bỏ hồ sơ theo thứ và ô giờ rồi tính Spearman trên phần dư tại các mốc cả hai cùng hợp lệ trong miền fit. Giữ tối đa 10 công tơ theo độ lớn của tương quan, yêu cầu ít nhất 1.000 mốc chung. Trong mỗi ca, dùng thứ hạng đó để che một nửa số công tơ còn quan sát, làm tròn lên. Ca demo có 10 công tơ nên che 5. Tương quan mô tả liên hệ thống kê.
 
@@ -76,10 +76,10 @@ Mở sẵn [ảnh demo](https://github.com/duck091256/honda-power-reconstruction
 
 **Đóng góp của nhóm so với bản thảo là gì?** Nhóm đã triển khai và đối soát pipeline cục bộ, công bố phễu từ 71 nguồn đến 39 công tơ được chấm ở Q4, so tám phương pháp trên cùng ca và bàn giao demo thay đổi mức che. Con số 57 là quy mô panel bài báo báo cáo, còn các số 71, 51 và 39 có mẫu số riêng của đồ án.
 
-**Nếu làm tiếp thì ưu tiên gì?** Chọn một cửa sổ dữ liệu chưa xem, công bố cách chấm trước và bổ sung ca dài hoặc ca thiếu biên. Khi đã có đủ mẫu và ngân sách, có thể đánh giá BRITS trên cùng phép thử và báo cả chi phí. [Định hướng sau T23](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t23_delivery_r4/report.md)
+**Nếu làm tiếp thì ưu tiên gì?** Chọn một cửa sổ dữ liệu chưa xem, công bố cách chấm trước và bổ sung ca dài hoặc ca thiếu biên. Khi đã có đủ mẫu và ngân sách, có thể đánh giá BRITS trên cùng phép thử và báo cả chi phí. [Định hướng sau T23](../results/report.md)
 
 ## Chuẩn bị trước khi vào phòng
 
-- Tập nói trọn mạch trong 8 phút và biết vị trí hai bảng cần mở khi bị hỏi sâu. [Bảng điểm và độ nhạy Q4](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t23_delivery_r4/report.md) · [Chi phí Big Data](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t15_delivery/report.md)
+- Tập nói trọn mạch trong 8 phút và biết vị trí hai bảng cần mở khi bị hỏi sâu. [Bảng điểm và độ nhạy Q4](../results/report.md) · [Chi phí Big Data](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t15_delivery/report.md)
 - Chép ZIP và ảnh demo sang đúng máy trình chiếu. Chạy `verify_demo.py` và thử thao tác đổi mức che trước khi vào phòng. [Gói đã kiểm](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t23_delivery_r4/honda-phase3-demo.zip)
 - Đối chiếu rubric, thời lượng và mẫu slide. Khi nêu kết quả trên slide, ghi run, số ca, số công tơ, đơn vị và cách lấy trung bình. [Checklist báo cáo](checklist_bao_cao.md)

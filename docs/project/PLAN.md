@@ -20,7 +20,7 @@ Nguồn P + metadata + nhật ký → kiểm tra và chuẩn hóa UTC → Spark 
 
 **Chỗ bắt đầu đọc.** Bài chính §3.1, §4.1–4.2 giải thích tham chiếu, điện năng và hai baseline. Phụ lục S1–S2, S7–S8 giải thích đơn vị, chia thời gian, cách báo chi phí và phạm vi tái tạo. Hai bản thảo trên máy chuẩn bị là `main_paper.md` và `supplementary_material.md`. Khi chuyển máy, đăng ký lại vị trí tài liệu và nguồn dữ liệu tại T01.
 
-T01–T02 chốt pilot bốn kênh điện trong quý I/2023 UTC trên bản nguồn cục bộ. ETL xử lý tuần tự trong ngân sách Spark local hai luồng và heap 512 MiB. Benchmark báo thời gian trên đúng panel pilot này. Rubric chính thức chưa có trong workspace. Xem [kiểm kê](docs/feasibility.md).
+T01–T02 chốt pilot bốn kênh điện trong quý I/2023 UTC trên bản nguồn cục bộ. ETL xử lý tuần tự trong ngân sách Spark local hai luồng và heap 512 MiB. Benchmark báo thời gian trên đúng panel pilot này. Rubric chính thức chưa có trong workspace. Xem [kiểm kê](feasibility.md).
 
 T06 khóa giai đoạn sau 06-03-2023 UTC cho kỳ đánh giá và để riêng lát phát triển. Mỗi công tơ đóng góp tối đa 30 ca cho mỗi độ dài. Cấu hình và SHA-256 được lưu trước lượt chấm chính.
 
@@ -29,7 +29,7 @@ Kiểm kê theo bảng thiết bị Honda, mở rộng xử lý theo công tơ, 
 
 ## Bản đồ chất lượng · Q01–Q05
 
-Khóa panel T14 và khoảng nhật ký T11. Xác minh đợt chất lượng và kênh hỗ trợ trên fixture với hai công cụ, rồi dựng và đối soát theo thứ tự 4, 16 và 71 kênh trên toàn lịch sử từng kênh. Đo dựng bảng và tra chi tiết riêng trên cùng đầu vào. Đóng gói demo theo tháng sau khi so nội dung của lượt tái tạo. Tiêu chí nghiệm thu theo [đề xuất](docs/de_xuat_ban_do_chat_luong.md).
+Khóa panel T14 và khoảng nhật ký T11. Xác minh đợt chất lượng và kênh hỗ trợ trên fixture với hai công cụ, rồi dựng và đối soát theo thứ tự 4, 16 và 71 kênh trên toàn lịch sử từng kênh. Đo dựng bảng và tra chi tiết riêng trên cùng đầu vào. Đóng gói demo theo tháng sau khi so nội dung của lượt tái tạo. Tiêu chí nghiệm thu theo [đề xuất](../archive/de_xuat_ban_do_chat_luong.md).
 
 Lượt Q03 đầu gặp giới hạn bộ nhớ nội bộ DuckDB khi tính hai cửa sổ cho 71 kênh. Dùng một cửa sổ xác định đợt bằng hiệu giữa mốc UTC và vị trí trong luồng cùng công tơ/trạng thái. Các phép đếm và ngân sách giữ theo Q01. Spark và DuckDB dùng cùng truy vấn logic và kiểm lại fixture.
 
@@ -43,4 +43,4 @@ So bốn phương pháp mới với các phương pháp T20 trên cùng khóa ki
 
 ### E02 · Kiểm tra trên quý IV sau audit E01
 
-T21 chấm bốn phương pháp T20. E02 là lượt riêng cho cả bốn phương pháp E01 so với Linear, dùng nguyên mô hình, tham số và ba mặt nạ. Đăng ký trước khi chấm Q4 để kiểm tra liệu lợi thế 24–72 giờ ở kiểm định có lặp lại. [Giao thức và hash](configs/extension_e02.json)
+T21 chấm bốn phương pháp T20. E02 là lượt riêng cho cả bốn phương pháp E01 so với Linear, dùng nguyên mô hình, tham số và ba mặt nạ. Đăng ký trước khi chấm Q4 để kiểm tra liệu lợi thế 24–72 giờ ở kiểm định có lặp lại. [Giao thức và hash](../../configs/extension_e02.json)

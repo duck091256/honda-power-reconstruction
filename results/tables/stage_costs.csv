@@ -1,0 +1,14 @@
+phase,stage,run_id,status,wall_seconds,peak_rss_mib,peak_rss_source,artifact_mib,artifact_files,within_budget
+original,T17,t17_coverage_r2,OK,55.186,,[chưa đo],0.171,11,True
+original,T18,t18_cases,OK,32.229,,[chưa đo],22.304,8,True
+original,T19,t19_support,OK,19.553,,[chưa đo],8.837,9,True
+original,T20,t20_training,OK,295.175,859.62,manifest_ru_maxrss,938.799,56,True
+original,T21,t21_test_r2,OK,30.089,,[chưa đo],41.461,11,True
+original,E01,e01_methods_r3,OK,31.949,,[chưa đo],41.438,99,True
+original,E02,e02_test,OK,22.711,,[chưa đo],57.172,12,True
+repro,T18,t22_repro_t18,OK,46.547,364.68,psutil_tree_sampler(t22_repro),22.305,8,True
+repro,T19,t22_repro_t19,OK,23.994,333.98,psutil_tree_sampler(t22_repro),8.838,9,True
+repro,T20,t22_repro_t20,OK,309.92,764.47,psutil_tree_sampler(t22_repro),938.8,56,True
+repro,T21,t22_repro_t21,OK,24.548,1361.36,psutil_tree_sampler(t22_repro),41.461,11,True
+repro,E01,t22_repro_e01,OK,34.704,749.02,psutil_tree_sampler(t22_repro),41.439,99,True
+repro,E02,t22_repro_e02,OK,21.987,1366.14,psutil_tree_sampler(t22_repro),57.173,12,True

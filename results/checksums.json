@@ -1,0 +1,17 @@
+{
+  "run": "t23_delivery_r4",
+  "sha256": {
+    "charts/mask_effect_delta_nmae.svg": "ed9be480b230bb22006a477c3220d9432b67ea0eb974de4808667f695d89bb5c",
+    "charts/natural_episodes_and_costs.svg": "74142a6c0c6153527b9ec34aa4cb6d848d71a7b7d87fc0825b858703633c39c6",
+    "charts/nmae_by_duration_mask.svg": "f5a2bbea35ae8c55302f6a54b755e8183be77f16f83817b484b8f38c840cc1e0",
+    "charts/sensitivity_meters_and_val_vs_q4.svg": "34a160c92d48018c5ffc59b03dc392edc9c400900504aa58ec482faa42399e35",
+    "report.md": "52d2b0639c27407f26da60a3a6fb31cd4f82afacc58dd783f6a4353d7411ade2",
+    "reproduction.json": "b12863f5649adbfe61fc71ecce48ab8398d4e56128acab3ec5ac41d93a838b2f",
+    "tables/comparison_all.csv": "da662618d2e7f7929327e1183234add77f579e6da0fa09c80359b4611db2dd24",
+    "tables/mask_effect_all.csv": "27536e725778adb1fd5b464d0ccdfdc49d402bb0f63f029cbda3f1fbfe176bac",
+    "tables/method_costs.csv": "3d68a084bccfc832421abba754f44bb69c7dfbf0431ac729f0c6f60f7274694e",
+    "tables/q03_bucket_summary.csv": "285b202c6608cbfa27d6a53acc98475b445a800ab65bc58bf616e32544c1fc5f",
+    "tables/stage_costs.csv": "02d9a0606c97f5776d39ba4d4e8759a2d39a6f01ba17ed9c7c34ad4fe90d7e76",
+    "tables/summary_all.csv": "ebfe9d396daeab9099825e7ab2be587ba61565464a89fbc40758f30458a2ad3b"
+  }
+}

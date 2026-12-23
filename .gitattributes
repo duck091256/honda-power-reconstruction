@@ -8,3 +8,7 @@ runs/**/*.csv -text whitespace=cr-at-eol
 output/** -text
 # Pandas aligns printed tables with spaces in captured audit logs.
 output/**/*.log whitespace=-blank-at-eol
+
+# Keep published result files identical to the archived run.
+results/** -text
+results/**/*.csv whitespace=cr-at-eol

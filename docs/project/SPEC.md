@@ -43,11 +43,11 @@ Mở rộng như mô hình đa công tơ, khoảng dự báo và triển khai cl
 
 Nguồn là các quan sát trong tệp harmonized của H1.Z11, H1.Z12, H1.Z20, H1.Z24 trong quý I/2023 UTC. Giai đoạn harmonized chuẩn hóa đơn vị và dấu trước khi nhà cung cấp sửa lỗi hoặc điền. Giữ dấu của bản này. Một phút hợp lệ cần timestamp đúng đầu phút UTC và giá trị hữu hạn. Bất kỳ bản ghi lệch giây nào làm ô chứa nó không hợp lệ. Các ô không có hàng vẫn xuất hiện trong panel. Công suất ô là trung bình đại diện của 15 mẫu tức thời. kWh tính từ các ô là điện năng ước lượng có dấu.
 
-Đọc cả danh mục nhật ký tự động và tay. Áp nội dung tham chiếu URN chung hoặc đúng URN.P, với thời điểm đầu/cuối bao hàm và đệm 15 phút hai phía. Loại mọi ô có giao với đoạn đệm. Nhật ký theo trường năng lượng W hoặc đại lượng khác không được quy thành lỗi riêng của P. Đăng ký tệp và biên ở [sources_v1](configs/sources_v1.json).
+Đọc cả danh mục nhật ký tự động và tay. Áp nội dung tham chiếu URN chung hoặc đúng URN.P, với thời điểm đầu/cuối bao hàm và đệm 15 phút hai phía. Loại mọi ô có giao với đoạn đệm. Nhật ký theo trường năng lượng W hoặc đại lượng khác không được quy thành lỗi riêng của P. Đăng ký tệp và biên ở [sources_v1](../../configs/sources_v1.json).
 
 ## Cấu hình đánh giá v1 đã khóa ở T06
 
-Lịch sử từ 01-01 đến trước 01-03-2023 UTC. Đánh giá từ 06-03 đến trước 01-04-2023 UTC. Để riêng lát T02–T04 khỏi kỳ chấm. Chọn tối đa 30 ca mỗi công tơ mỗi độ dài theo thứ tự SHA-256 seed 42. Các ô che trong cùng công tơ và cùng độ dài không trùng nhau. Các độ dài khác nhau có thể dùng chung thời điểm. Áp quy tắc, dung sai và ngân sách trong [evaluation_v1](configs/evaluation_v1.json). Spark đọc và dựng panel. Phần sinh ca, dự đoán, chấm và xuất bảng nhỏ dùng Python trên pilot đã giới hạn.
+Lịch sử từ 01-01 đến trước 01-03-2023 UTC. Đánh giá từ 06-03 đến trước 01-04-2023 UTC. Để riêng lát T02–T04 khỏi kỳ chấm. Chọn tối đa 30 ca mỗi công tơ mỗi độ dài theo thứ tự SHA-256 seed 42. Các ô che trong cùng công tơ và cùng độ dài không trùng nhau. Các độ dài khác nhau có thể dùng chung thời điểm. Áp quy tắc, dung sai và ngân sách trong [evaluation_v1](../../configs/evaluation_v1.json). Spark đọc và dựng panel. Phần sinh ca, dự đoán, chấm và xuất bảng nhỏ dùng Python trên pilot đã giới hạn.
 
 Giai đoạn 2 dùng bảng 2 và 4 của Engel và cộng sự để xác định URN điện và đơn vị W. Nhật ký H1.Z19 ghi sai reference, nhật ký H3.ZE50/H3.ZE51 ghi sai tiền tố tòa nhà. Mục Manual specification của tác giả xác định đích tương ứng H1.Z19, H4.ZE50 và H4.ZE51; bảng nguồn chạy giữ hash các YAML gốc. Khi dùng timestamp harmonized, loại khỏi tham chiếu thời kỳ trước 01-04-2020 UTC của thiết bị ABB có rủi ro trôi đồng hồ gateway; giữ các hàng và thống kê lý do.
 
@@ -57,7 +57,7 @@ T14 ghi lưới UTC theo biên quan sát của từng tệp kênh, làm tròn ra
 
 - Khóa panel theo công tơ và UTC microsecond. Dùng phạm vi riêng của từng công tơ trong T14. Mẫu số tại mốc là số kênh có ô trong phạm vi. Đợt là chuỗi tối đại các ô không hợp lệ liền nhau, có khóa `(meter_id, start_us, end_us)` với hai biên UTC dạng [đầu, cuối). Tính trước khi lọc theo tháng. Mỗi ô có một lý do chính theo T14.
 - Bản đồ gồm năm bảng Parquet Snappy, mỗi bảng một tệp dữ liệu. `episodes` lưu khóa và số ô, `episode_reasons` lưu số ô theo lý do, `timeline` lưu số kênh trong phạm vi, hợp lệ và không hợp lệ tại từng mốc, `support` lưu mẫu số, số ô có kênh khác hợp lệ và số kênh khác hợp lệ suốt đợt. `log_links` lưu khóa đợt, chỉ số khoảng (từ 0) trong `channels[meter_id].intervals` đã khóa ở T11 và hai biên bao hàm của khoảng. Đợt [s,e) giao khoảng [l,r] khi l < e và r ≥ s. Lời mô tả sự kiện chỉ được trích nếu truy về nguồn theo hash.
-- Truy vấn chi tiết đọc bảng đã dựng và chiếu panel cùng phạm vi để đếm số ô hợp lệ của từng kênh khác. Mẫu số số ô hỗ trợ luôn là số ô toàn đợt. Các kênh hợp lệ suốt đợt là tập có số ô hợp lệ bằng mẫu số. Trùng thời điểm là quan sát về độ phủ. Các phép đo theo [đề xuất Q04](docs/de_xuat_ban_do_chat_luong.md) và cấu hình khóa ở Q01. Các tỷ lệ dùng số đếm nguyên trước khi làm tròn khi hiển thị.
+- Truy vấn chi tiết đọc bảng đã dựng và chiếu panel cùng phạm vi để đếm số ô hợp lệ của từng kênh khác. Mẫu số số ô hỗ trợ luôn là số ô toàn đợt. Các kênh hợp lệ suốt đợt là tập có số ô hợp lệ bằng mẫu số. Trùng thời điểm là quan sát về độ phủ. Các phép đo theo [đề xuất Q04](../archive/de_xuat_ban_do_chat_luong.md) và cấu hình khóa ở Q01. Các tỷ lệ dùng số đếm nguyên trước khi làm tròn khi hiển thị.
 
 <a id="giai-doan-3"></a>
 
@@ -75,7 +75,7 @@ Dùng bảng công suất 15 phút của T14 và các bảng chất lượng Q03
 | 01/04/2023 đến 24/09/2023 | Chọn trọng số Blend và so cấu hình ExtraTrees trên dữ liệu kiểm định. |
 | 01/10/2023 đến 01/01/2024 | Chấm cấu hình đã khóa. Quý này đã được xem ở T14 nên kết quả có tính khám phá. |
 
-T18 khóa phương án Q2–Q3 của T17 trước khi chấm. Ở 72 giờ, số ca kiểm định tăng từ 8 lên 231 và số ca fit giảm từ 988 còn 969. [So sánh hai phương án](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t17_coverage_r2/split_comparison.csv) · [Cấu hình v3.1](configs/evaluation_v3_1.json)
+T18 khóa phương án Q2–Q3 của T17 trước khi chấm. Ở 72 giờ, số ca kiểm định tăng từ 8 lên 231 và số ca fit giảm từ 988 còn 969. [So sánh hai phương án](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t17_coverage_r2/split_comparison.csv) · [Cấu hình v3.1](../../configs/evaluation_v3_1.json)
 
 Hai khoảng đệm bảy ngày nằm giữa các miền. Giữ đáp án, hai ô sát biên và mọi ngữ cảnh dùng cho một ca trong cùng miền. Dùng lịch UTC cho đặc trưng thứ và ô giờ để đối chiếu cách dựng Seasonal của đồ án. T17 kiểm độ phủ và lưu cấu hình cùng SHA-256. Nếu phải đổi biên theo độ phủ hay ngân sách, ghi lý do và phiên bản trước khi chấm. Cả bốn phương pháp dùng chung miền huấn luyện.
 
@@ -109,7 +109,7 @@ BRITS là hướng sau T23. Quyết định thử dựa trên sai số còn lạ
 
 ### E01 · Thử nghiệm bổ sung trên miền kiểm định
 
-E01 là lượt thăm dò mở sau khi đã xem điểm kiểm định T20. Dùng nguyên các ca T18, ba mặt nạ T19, thang fit và phép tính nMAE T20. Đóng băng tham số và hai phép kiểm độ nhạy trước khi chạy. PCHIP dùng các ô đích còn quan sát trong ngữ cảnh T18. SeasonalAdjusted nội suy phần dư quanh hồ sơ tuần UTC học từ fit rồi cộng lại hồ sơ bên trong khoảng. Ridge và gradient boosting học (đáp án − Linear)/thang fit theo công tơ trên đúng mẫu mốc và mức che của T20. Sai khác được chấm trên cùng ca với Linear. [Cấu hình E01](configs/extension_e01.json)
+E01 là lượt thăm dò mở sau khi đã xem điểm kiểm định T20. Dùng nguyên các ca T18, ba mặt nạ T19, thang fit và phép tính nMAE T20. Đóng băng tham số và hai phép kiểm độ nhạy trước khi chạy. PCHIP dùng các ô đích còn quan sát trong ngữ cảnh T18. SeasonalAdjusted nội suy phần dư quanh hồ sơ tuần UTC học từ fit rồi cộng lại hồ sơ bên trong khoảng. Ridge và gradient boosting học (đáp án − Linear)/thang fit theo công tơ trên đúng mẫu mốc và mức che của T20. Sai khác được chấm trên cùng ca với Linear. [Cấu hình E01](../../configs/extension_e01.json)
 
 ### E02 · Đánh giá chuyển kỳ
 
