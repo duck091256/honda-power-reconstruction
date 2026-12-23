@@ -106,11 +106,18 @@ def package(run, bundle, evidence):
     workspace = Path(__file__).resolve().parents[2]
     evidence_file = run.path / "verification.json"
     write_json(evidence_file, evidence)
-    deliverables = [workspace / p for p in ("README.md", "SPEC.md", "PLAN.md", "requirements.txt",
-                                           "requirements-demo.txt", "app/main.py")]
-    for folder in ("src", "configs", "docs", "tests"):
+    deliverables = [workspace / p for p in ("README.md", "requirements.txt", "src/requirements.txt",
+                                           "app/requirements.txt", "app/main.py", "app/quality.py")]
+    for folder in ("src", "configs", "docs", "tests", "scripts"):
         deliverables.extend(p for p in (workspace / folder).rglob("*")
                             if p.is_file() and p.suffix in (".py", ".md", ".json"))
+    results = workspace / "results"
+    deliverables.extend(results / name for name in ("README.md", "checksums.json"))
+    for name in read_json(results / "checksums.json")["sha256"]:
+        path = (results / name).resolve()
+        if not path.is_relative_to(results):
+            raise ValueError(f"Invalid result path: {name}")
+        deliverables.append(path)
     with ZipFile(archive, "w", ZIP_DEFLATED) as zip_file:
         for p in sorted(deliverables):
             zip_file.write(p, p.relative_to(workspace))

@@ -1,6 +1,6 @@
 # T01 · Tính khả thi
 
-Kiểm kê ngày 18-11-2026. Có thể thử Honda trong phạm vi pilot. Nguồn đọc là `/run/media/duck/New Volume/Vice - Download/Honda_Dataset`, bản giải nén do người dùng chỉ định. README đi kèm nằm kế bên thư mục này và có SHA-256 `7433ae4227aa9253c3a4c3f007486f5567d7fec2fdcf33b1600799217ff7cdee`.
+Kiểm kê ngày 18-11-2026. Có thể thử Honda trong phạm vi pilot. Nguồn đọc là thư mục `Honda_Dataset` đã giải nén trên máy thực nghiệm. README đi kèm nằm kế bên thư mục này và có SHA-256 `7433ae4227aa9253c3a4c3f007486f5567d7fec2fdcf33b1600799217ff7cdee`.
 
 - [Hồ sơ dữ liệu Dryad](https://datadryad.org/dataset/doi:10.5061/dryad.73n5tb363) ghi bản cập nhật 26-02-2025, sửa downsampling 15 phút và 1 giờ. README tại máy ghi cùng lịch sử phiên bản. Chưa đối chiếu được checksum kho cho toàn bộ bản giải nén. Các run định danh chính xác các tệp thực đọc bằng SHA-256.
 - [NLM Dataset Catalog](https://datasetcatalog.nlm.nih.gov/dataset?q=0000031789) ghi giấy phép CC0-1.0. Báo cáo trích Engel và cộng sự cùng DOI dữ liệu.

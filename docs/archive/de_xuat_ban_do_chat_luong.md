@@ -2,7 +2,7 @@
 
 **Mục tiêu.** Khi một công tơ có sáu giờ số đo thiếu hoặc kém tin cậy, chuyên viên năng lượng chọn đợt đó để xem ba điều. Vì sao các ô bị loại? Công tơ nào còn số đo hợp lệ suốt sáu giờ? Nhật ký có ghi nhận sự kiện cùng lúc không? Đồ án sẽ trả lời trên toàn bộ lịch sử và đo chi phí dựng, tra cứu bản đồ bằng Spark local và DuckDB.
 
-**Điểm xuất phát.** T14 đã xử lý 208.746.721 dòng nguồn của 71 công tơ thành 11.906.542 ô 15 phút. Có 4.717.365 ô hợp lệ. Các nhãn chính còn lại gồm 3.148.629 ô có đồng hồ chưa được xác minh, 2.967.476 ô lệch lưới phút, 802.818 ô thuộc khoảng nhật ký có đệm và 270.254 ô thiếu phút. Đây là số ô, mỗi ô nhận một nhãn chính theo thứ tự ưu tiên của T14. Ở mức 16 công tơ × 12 tháng của T13, Spark dựng bảng trong 2,815 giây và DuckDB trong 7,262 giây. Khi lọc 1.344 dòng của một công tơ, hai thời gian tương ứng là 0,164 và 0,012 giây. Phép đo đề xuất bắt đầu từ Parquet và tính các đợt trên nhiều công tơ. [Độ phủ T14](../runs/t14_full/coverage.csv) · [Phép đo T13](../runs/t13_scaling_r3/scaling.json) · [Đặc tả nguồn](../SPEC.md)
+**Điểm xuất phát.** T14 đã xử lý 208.746.721 dòng nguồn của 71 công tơ thành 11.906.542 ô 15 phút. Có 4.717.365 ô hợp lệ. Các nhãn chính còn lại gồm 3.148.629 ô có đồng hồ chưa được xác minh, 2.967.476 ô lệch lưới phút, 802.818 ô thuộc khoảng nhật ký có đệm và 270.254 ô thiếu phút. Đây là số ô, mỗi ô nhận một nhãn chính theo thứ tự ưu tiên của T14. Ở mức 16 công tơ × 12 tháng của T13, Spark dựng bảng trong 2,815 giây và DuckDB trong 7,262 giây. Khi lọc 1.344 dòng của một công tơ, hai thời gian tương ứng là 0,164 và 0,012 giây. Phép đo đề xuất bắt đầu từ Parquet và tính các đợt trên nhiều công tơ. [Độ phủ T14](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t14_full/coverage.csv) · [Phép đo T13](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t13_scaling_r3/scaling.json) · [Đặc tả nguồn](../project/SPEC.md)
 
 ## Quy tắc tính bản đồ
 
@@ -15,7 +15,7 @@
 
 ## Năm bước và điều kiện qua
 
-Q01–Q05 là mã đề xuất, dành riêng cho phần chất lượng dữ liệu. Khi được giao triển khai, ghi các bước vào [sổ công việc](../TASK.md), cập nhật phạm vi trong [kế hoạch](../PLAN.md) và quy tắc đo trong [đặc tả](../SPEC.md). Thực hiện theo thứ tự dưới đây.
+Q01–Q05 là mã đề xuất, dành riêng cho phần chất lượng dữ liệu. Khi được giao triển khai, ghi các bước vào [sổ công việc](../project/TASK.md), cập nhật phạm vi trong [kế hoạch](../project/PLAN.md) và quy tắc đo trong [đặc tả](../project/SPEC.md). Thực hiện theo thứ tự dưới đây.
 
 ### Q01 · Khóa đầu vào và phép đo
 
@@ -60,7 +60,7 @@ Chạy riêng từng công cụ trên cùng máy với hai luồng ở ba mức 
 
 ## Vòng tự kiểm và chạy lại
 
-1. Chọn bước đầu tiên đủ phụ thuộc và ghi IN_PROGRESS trong TASK.md. Mỗi lần thử tạo một thư mục runs/<run_id>/ mới. Tái dùng Run và completed_input để lưu lệnh, thời gian, hash mã và đầu vào. Ghi thêm hash cấu hình, phạm vi, số hàng, tài nguyên và prior_run khi thử lại. [Cơ chế run hiện có](../src/honda/run.py)
+1. Chọn bước đầu tiên đủ phụ thuộc và ghi IN_PROGRESS trong TASK.md. Mỗi lần thử tạo một thư mục runs/<run_id>/ mới. Tái dùng Run và completed_input để lưu lệnh, thời gian, hash mã và đầu vào. Ghi thêm hash cấu hình, phạm vi, số hàng, tài nguyên và prior_run khi thử lại. [Cơ chế run hiện có](../../src/honda/run.py)
 2. Mỗi bước xuất checks.json, mỗi phép kiểm có tên, giá trị mong đợi, giá trị thực, trạng thái và đường dẫn bằng chứng. Lệnh kiểm trả mã lỗi nếu bất kỳ điều kiện bắt buộc nào trượt. Trạng thái FAILED của lượt đo chạm giới hạn ở Q04 phải được giữ kể cả khi bước Q04 đạt theo quy tắc trên.
 3. Khi sai kết quả, lưu khóa sai đầu tiên, thu nhỏ thành fixture, sửa nguyên nhân rồi chạy lại từ phép kiểm nhỏ nhất. Sau khi fixture qua, chạy lại bước ở đúng quy mô và kiểm lại các bước phụ thuộc với đầu ra mới. Giữ lượt cũ. Nếu đổi phương pháp sau khi xem kết quả, ghi ảnh hưởng, khóa phiên bản mới và chạy lại cả hai công cụ cùng điều kiện.
 4. Với lỗi môi trường hoặc thiếu bộ nhớ có thể khắc phục trong ngân sách, tự sửa rồi thử lại. Nếu hash đã đăng ký bị lệch, cần sửa nguồn hoặc cần tài nguyên ngoài phạm vi, ghi BLOCKED cho phần phụ thuộc, kèm bằng chứng và điều kiện mở lại. Tiếp tục fixture hoặc phần độc lập. Chỉ thử lại khi đã sửa nguyên nhân hoặc điều kiện đầu vào đã thay đổi.

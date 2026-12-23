@@ -88,8 +88,8 @@ def report(run, inventory, full_path, benchmark_path):
     create_report(run.path / "report.md", inventory, full, scaling, read_json(full / "summary.json"))
     archive = run.path / "honda-scale-demo.zip"
     with ZipFile(archive, "w", ZIP_DEFLATED) as zip_file:
-        for name in ("app/main.py", "requirements-demo.txt"):
-            zip_file.write(name)
+        zip_file.write("app/main.py")
+        zip_file.write("app/requirements.txt", "requirements-demo.txt")
         zip_file.write(run.path / "report.md", "report.md")
         zip_file.write(inventory / "inventory.csv", "inventory.csv")
         zip_file.write(benchmark / "measurements.json", "measurements.json")
