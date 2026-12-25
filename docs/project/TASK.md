@@ -2,6 +2,8 @@
 
 **Hiện tại** — T01–T23, E01–E02 và Q01–Q05 hoàn tất. Gói demo cục bộ và báo cáo tổng hợp Giai đoạn 3 nằm tại `runs/t23_delivery_r4`. [Trạng thái](STATUS.md).
 
+**Bảo vệ Big Data · DONE** — Chạy `bash scripts/demo_big_data.sh` trên nhánh `dev`. Mở [kịch bản](../KICH_BAN_DEMO_BIG_DATA.md) hoặc bấm Lời dẫn trong [dashboard](../../app/defense.py).
+
 | ID | Phụ thuộc | Trạng thái | Việc cần làm | Bằng chứng để hoàn tất |
 | --- | --- | --- | --- | --- |
 | T01 | — | DONE | Kiểm kê nguồn Honda có thể đọc, metadata, nhật ký, giấy phép; đối chiếu yêu cầu môn và ngân sách laptop. | docs/project/feasibility.md ghi nguồn/phiên bản, tệp mẫu, bằng chứng đại lượng điện, đơn vị, timezone, quyền truy cập, RAM/đĩa và các mục chưa xác minh. Ghi rõ có thể thử Honda hay chỉ làm fixture. |
@@ -121,3 +123,18 @@ Khi hoàn tất một task, thêm một dòng dưới đây với ngày, ID, l�
 Nhánh `main` giữ mã, cấu hình, kiểm thử và tài liệu. Nhánh `dev` lưu thêm các kết quả đã chọn, bảng điểm, dự đoán, chỉ mục mô hình và [demo T23 r4](https://github.com/duck091256/honda-power-reconstruction/blob/dev/runs/t23_delivery_r4/honda-phase3-demo.zip). Các mô hình `.joblib`, tệp tạm và bản giải nén ở lại máy chạy. E01 r2 được giữ để đối chiếu lỗi PCHIP. Kết quả sử dụng khi báo cáo là E01 r3.
 
 Trong bản kiểm tra `dev` không có mô hình, đã chạy `PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -v` với Java 21 (24/24 đạt). Hai lượt `scripts/audit/q4metrics.py` với `--scores-only` khớp 53.520 dòng điểm T21 và 66.900 dòng E02 trên 4.460 ca. Lệnh `PYTHONPATH=src .venv/bin/python -m honda.phase3 T23 --run runs/t23_verify_submission --prior t23_delivery_r4` đạt 21/21 kiểm tra khi đóng gói lại. Run kiểm tra này được lưu cục bộ trong bản Git dùng để bàn giao. [Hướng dẫn kiểm tra và tái tạo](../reproduce.md)
+
+### 25/12/2026 · Trình bày trực tiếp môn Big Data
+
+**DONE** · [Kịch bản nói](../KICH_BAN_DEMO_BIG_DATA.md) có bản 4 phút và 8 phút, mở đầu bằng lĩnh vực phân tích dữ liệu năng lượng và tình huống thiếu ba ngày số đo. Lời dẫn tách thao tác, lời nói và câu hỏi theo từng màn hình. Đã kiểm tra chuyển từ Tổng quan sang Spark SQL trên Chrome ở 1366 × 768, giữ đúng bản 8 phút. Cả 11 kiểm thử trong `tests/test_defense_dashboard.py` đều đạt, gồm hai bản trên sáu màn hình. Đã xác minh SHA-256 của 12 tệp kết quả T23 r4. Thời lượng là ước tính.
+
+**DONE** · Mục Kết quả và [kịch bản trình bày](../KICH_BAN_DEMO_BIG_DATA.md) đã bổ sung đối chiếu với Linear theo nhóm và theo ca, cùng lý do thử tám phương pháp. Từ 4.460 ca quý IV/2023 trên 39 công tơ trong T23 r4, có phương pháp vượt Linear ở 4/15 nhóm theo nMAE, 6/15 theo MAE (W) và 8/15 theo sai số điện năng (kWh). Mỗi nhóm ứng với một độ dài và một mức che. Giữ nguyên kết quả gốc.
+
+- Sau khi bổ sung phần so sánh, chạy lại `PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -v` với Java 21 đạt 36/36, gồm 10 kiểm thử dashboard và cả T17, T18. `.venv/bin/python scripts/verify_results.py` khớp 12/12 tệp. Đã kiểm tra cả ba chỉ số và bảng tám phương pháp trên Chrome. Nhật ký và ảnh cục bộ nằm trong `output/playwright/compare-all.log` và `output/playwright/compare-*.png`.
+
+**Lần triển khai ban đầu**
+
+- Bổ sung sáu mục Streamlit dùng T13, T14, Q03, Q04 và T23 r4. Giao thức, kết quả, mã demo T23 và tệp đầu vào được giữ nguyên. Chạy bằng `bash scripts/demo_big_data.sh`, bấm **Chạy Spark SQL** để kiểm tra lại độ phủ.
+- Spark local[2] cần cổng loopback. Hai lượt đầu bị sandbox chặn cổng. Sau khi chạy ngoài sandbox, lượt `runs/demo_coverage_20261224T195011_618166` và lượt từ giao diện `runs/demo_coverage_20261224T195504_728769` khớp 8.850 nhóm, 11.906.542 ô và 208.746.721 dòng. Có SQL, kế hoạch thực thi và manifest trong từng lượt thành công.
+- Kiểm tra trên Chrome ở 1366 × 768 và 1280 × 720. Sửa lỗi biểu đồ giữ bộ dữ liệu cũ bằng cách gắn trực tiếp dữ liệu vào lớp Vega-Lite. Đã so từng mốc của Linear, BoostResidual và tham chiếu với Parquet ở cả ba mức che trên ca mẫu 288 ô. Ảnh kiểm tra lưu cục bộ tại `output/playwright/`.
+- `.venv/bin/python scripts/verify_results.py` khớp 12 tệp. `PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -p 'test_defense_dashboard.py'` đạt 6/6. Toàn bộ lệnh `PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -v` đạt 30/32. Hai kiểm thử T17 và T18 dừng tại điều kiện RAM khả dụng tối thiểu 3 GiB, kể cả khi chạy riêng. Giữ nguyên ngưỡng của dự án và chạy lại khi máy đủ bộ nhớ.
